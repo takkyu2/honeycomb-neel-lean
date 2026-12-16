@@ -1,0 +1,46 @@
+module
+
+public import HoneycombLean.Low.WideStack
+public import HoneycombLean.Low.Data.High.H3_2112
+public import HoneycombLean.Low.Data.High.H3_2120
+public import HoneycombLean.Low.Data.High.H3_2128
+
+@[expose] public section
+
+namespace Honeycomb.XXZ.Charge.Cert.High
+
+set_option maxHeartbeats 1200000000
+set_option maxRecDepth 20000
+set_option Elab.async false
+
+open Wide
+noncomputable def t3_2112 : Projection W3 :=
+  (.plus (.plus (.plus (.plus (Batches.step c3_2112)
+  (.plus (Batches.step c3_2113)
+  (Batches.step c3_2114)))
+  (.plus (Batches.step c3_2115)
+  (.plus (Batches.step c3_2116)
+  (Batches.step c3_2117))))
+  (.plus (.plus (Batches.step c3_2118)
+  (.plus (Batches.step c3_2119)
+  (Batches.step c3_2120)))
+  (.plus (Batches.step c3_2121)
+  (.plus (Batches.step c3_2122)
+  (Batches.step c3_2123)))))
+  (.plus (.plus (.plus (Batches.step c3_2124)
+  (.plus (Batches.step c3_2125)
+  (Batches.step c3_2126)))
+  (.plus (Batches.step c3_2127)
+  (.plus (Batches.step c3_2128)
+  (Batches.step c3_2129))))
+  (.plus (.plus (Batches.step c3_2130)
+  (.plus (Batches.step c3_2131)
+  (Batches.step c3_2132)))
+  (.plus (Batches.step c3_2133)
+  (.plus (Batches.step c3_2134)
+  (Batches.step c3_2135))))))
+noncomputable def y3_2112 : ℕ := hcWideStack t3_2112
+theorem d3_2112 : Enclosed W3 (t3_2112.tally Packing.Roll.gather).1 (t3_2112.tally Packing.Roll.gather).2 y3_2112 :=
+  projected t3_2112 (by decide +kernel)
+
+end Honeycomb.XXZ.Charge.Cert.High

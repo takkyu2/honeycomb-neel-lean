@@ -1,0 +1,33 @@
+module
+
+public import HoneycombLean.Low.WidePattern
+public import HoneycombLean.Low.Data.High.Plan1
+public import HoneycombLean.Low.Data.High.Plan2
+public import HoneycombLean.Low.Data.High.H0_3192
+
+@[expose] public section
+
+namespace Honeycomb.XXZ.Charge.Cert.High
+
+set_option maxHeartbeats 700000000
+set_option maxRecDepth 16000
+set_option Elab.async false
+
+hcCheckedProduct x1_3192 c1_3192 W1 1 31392689532362492 z3192 f3192 3 M3192
+hcCheckedProduct x2_3192 c2_3192 W2 2 31392689532362492 z3192 f3192 3 M3192
+hcCheckedProduct x1_3193 c1_3193 W1 1 31392723351166716 z3193 f3193 3 M3193
+hcCheckedProduct x2_3193 c2_3193 W2 2 31392723351166716 z3193 f3193 3 M3193
+hcCheckedProduct x1_3194 c1_3194 W1 1 31392723351166716 z3194 f3194 5 M3194
+hcCheckedProduct x2_3194 c2_3194 W2 2 31392723351166716 z3194 f3194 5 M3194
+hcCheckedProduct x1_3195 c1_3195 W1 1 31392723351166716 z3195 f3195 4 M3195
+hcCheckedProduct x2_3195 c2_3195 W2 2 31392723351166716 z3195 f3195 4 M3195
+hcCheckedProduct x1_3196 c1_3196 W1 1 31392723351167220 z3196 f3196 3 M3196
+hcCheckedProduct x2_3196 c2_3196 W2 2 31392723351167220 z3196 f3196 3 M3196
+hcCheckedProduct x1_3197 c1_3197 W1 1 31392723351167220 z3197 f3197 3 M3197
+hcCheckedProduct x2_3197 c2_3197 W2 2 31392723351167220 z3197 f3197 3 M3197
+hcCheckedProduct x1_3198 c1_3198 W1 1 109541187276526034677 z3198 f3198 24 M3198
+hcCheckedProduct x2_3198 c2_3198 W2 2 109541187276526034677 z3198 f3198 24 M3198
+hcCheckedProduct x1_3199 c1_3199 W1 1 109541187276526034677 z3199 f3199 7 M3199
+hcCheckedProduct x2_3199 c2_3199 W2 2 109541187276526034677 z3199 f3199 7 M3199
+
+end Honeycomb.XXZ.Charge.Cert.High

@@ -1,0 +1,42 @@
+module
+
+public import HoneycombLean.Low.WidePattern
+public import HoneycombLean.Low.Data.High.Plan3
+public import HoneycombLean.Low.Data.High.Plan4
+public import HoneycombLean.Low.Data.High.Plan5
+public import HoneycombLean.Low.Data.High.H0_1592
+
+@[expose] public section
+
+namespace Honeycomb.XXZ.Charge.Cert.High
+
+set_option maxHeartbeats 700000000
+set_option maxRecDepth 16000
+set_option Elab.async false
+
+hcCheckedProduct x3_1592 c3_1592 W3 3 1598053014779 z1592 f1592 7 M1592
+hcCheckedProduct x4_1592 c4_1592 W4 4 1598053014779 z1592 f1592 7 M1592
+hcCheckedProduct x5_1592 c5_1592 W5 5 1598053014779 z1592 f1592 7 M1592
+hcCheckedProduct x3_1593 c3_1593 W3 3 1598053014779 z1593 f1593 14 M1593
+hcCheckedProduct x4_1593 c4_1593 W4 4 1598053014779 z1593 f1593 14 M1593
+hcCheckedProduct x5_1593 c5_1593 W5 5 1598053014779 z1593 f1593 14 M1593
+hcCheckedProduct x3_1594 c3_1594 W3 3 1598053014779 z1594 f1594 13 M1594
+hcCheckedProduct x4_1594 c4_1594 W4 4 1598053014779 z1594 f1594 13 M1594
+hcCheckedProduct x5_1594 c5_1594 W5 5 1598053014779 z1594 f1594 13 M1594
+hcCheckedProduct x3_1595 c3_1595 W3 3 1598053014779 z1595 f1595 15 M1595
+hcCheckedProduct x4_1595 c4_1595 W4 4 1598053014779 z1595 f1595 15 M1595
+hcCheckedProduct x5_1595 c5_1595 W5 5 1598053014779 z1595 f1595 15 M1595
+hcCheckedProduct x3_1596 c3_1596 W3 3 1598057045739 z1596 f1596 18 M1596
+hcCheckedProduct x4_1596 c4_1596 W4 4 1598057045739 z1596 f1596 18 M1596
+hcCheckedProduct x5_1596 c5_1596 W5 5 1598057045739 z1596 f1596 18 M1596
+hcCheckedProduct x3_1597 c3_1597 W3 3 1598057045739 z1597 f1597 10 M1597
+hcCheckedProduct x4_1597 c4_1597 W4 4 1598057045739 z1597 f1597 10 M1597
+hcCheckedProduct x5_1597 c5_1597 W5 5 1598057045739 z1597 f1597 10 M1597
+hcCheckedProduct x3_1598 c3_1598 W3 3 1598057062123 z1598 f1598 18 M1598
+hcCheckedProduct x4_1598 c4_1598 W4 4 1598057062123 z1598 f1598 18 M1598
+hcCheckedProduct x5_1598 c5_1598 W5 5 1598057062123 z1598 f1598 18 M1598
+hcCheckedProduct x3_1599 c3_1599 W3 3 1598057062123 z1599 f1599 10 M1599
+hcCheckedProduct x4_1599 c4_1599 W4 4 1598057062123 z1599 f1599 10 M1599
+hcCheckedProduct x5_1599 c5_1599 W5 5 1598057062123 z1599 f1599 10 M1599
+
+end Honeycomb.XXZ.Charge.Cert.High

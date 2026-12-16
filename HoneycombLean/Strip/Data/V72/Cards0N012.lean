@@ -1,0 +1,43 @@
+module
+
+public import HoneycombLean.Strip.Data.V72.DotGrid
+public import HoneycombLean.Inset.MiddleEmit
+public import HoneycombLean.Strip.Data.V72.Backing0
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V72
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option Elab.async false
+set_option exponentiation.threshold 4194304
+
+noncomputable def Deck0V012 : Rows := middleDeck Backing0 12
+noncomputable def Deck0S012 : ℕ := shortBias 208 Deck0V012
+theorem Deck0V012_eq : Middle.emitLeaf Backing0 12 = (Deck0V012,Deck0S012) := by decide +kernel
+
+noncomputable def Deck0V013 : Rows := middleDeck Backing0 13
+noncomputable def Deck0S013 : ℕ := shortBias 208 Deck0V013
+theorem Deck0V013_eq : Middle.emitLeaf Backing0 13 = (Deck0V013,Deck0S013) := by decide +kernel
+
+noncomputable def Deck0V014 : Rows := middleDeck Backing0 14
+noncomputable def Deck0S014 : ℕ := shortBias 208 Deck0V014
+theorem Deck0V014_eq : Middle.emitLeaf Backing0 14 = (Deck0V014,Deck0S014) := by decide +kernel
+
+noncomputable def Deck0V015 : Rows := middleDeck Backing0 15
+noncomputable def Deck0S015 : ℕ := shortBias 208 Deck0V015
+theorem Deck0V015_eq : Middle.emitLeaf Backing0 15 = (Deck0V015,Deck0S015) := by decide +kernel
+
+noncomputable def Deck0V016 : Rows := middleDeck Backing0 16
+noncomputable def Deck0S016 : ℕ := shortBias 208 Deck0V016
+theorem Deck0V016_eq : Middle.emitLeaf Backing0 16 = (Deck0V016,Deck0S016) := by decide +kernel
+
+noncomputable def Deck0V017 : Rows := middleDeck Backing0 17
+noncomputable def Deck0S017 : ℕ := shortBias 208 Deck0V017
+theorem Deck0V017_eq : Middle.emitLeaf Backing0 17 = (Deck0V017,Deck0S017) := by decide +kernel
+
+end Honeycomb.Strip.Data.V72

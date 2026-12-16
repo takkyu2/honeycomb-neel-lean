@@ -1,0 +1,302 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+project:
+  name: "Ground-State Néel Order and Ballistic Spin Transport in the Spin-1/2 Honeycomb Heisenberg and XXZ Antiferromagnets"
+  description: >-
+    Spin-1/2 nearest-neighbor antiferromagnet on a single honeycomb layer at
+    zero temperature and zero field. For each fixed anisotropy 0 <= eta <= 1
+    in H/J = sum_edges (Sx_i Sx_j + Sy_i Sy_j + eta Sz_i Sz_j), we treat all
+    local limits of normalized periodic ground vectors as the shortest period
+    tends to infinity. The transverse Bragg weight b_X exceeds 112694/10^9
+    and the optical ratio D = D_alpha/J satisfies D >= 3 b_X/2 > 169041/10^9
+    in every in-plane unit direction. The isotropic point has a stronger
+    bound. The longitudinal weight b_Z vanishes for 0 <= eta < 1.
+  authors: ["Kou Misaki"]
+  responsible_maintainers: ["takkyu2"]
+  license: "Apache-2.0"
+  affiliation: "Sakana AI"
+  orcid: "0009-0002-7439-7066"
+sources:
+  - title: "Ground-State Néel Order and Ballistic Spin Transport in the Spin-1/2 Honeycomb Heisenberg and XXZ Antiferromagnets"
+    authors: ["Kou Misaki"]
+    type: "preprint"
+    location: "Companion HexagonMath preprint (Proposition 1 and Theorems 1–3)"
+    relationship: "formalizes"
+    note: >-
+      The optical result concerns the ordered limits of the
+      imaginary-frequency response.
+related_formalizations: []
+classification:
+  arxiv: ["math-ph", "cond-mat.str-el"]
+  msc2020: ["82B20", "82B10"]
+status:
+  scope: >-
+    The two specifications cover 6 isotropic and 10 XXZ declarations.
+    Seven additional theorems are included below. The counts refer to
+    the proofs and exclude the deliberate placeholders in the two
+    specification files. No solution imports a specification.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Honeycomb.nonvacuity"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.bragg_limit"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.window_iff_bulk"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.neel_window"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.neel_bulk"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.optical_drude"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.ground_and_limit"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.spatial_limits"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.easy_plane"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.linear_drude"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.order"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.high_order"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.isotropic_order"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.drude"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.high_drude"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.isotropic_drude"
+      file: "XXZSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    # Additional theorems beyond the two specification files.
+    - declaration: "Honeycomb.strong_order"
+      file: "HoneycombLean/Isotropic.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.strong_window"
+      file: "HoneycombLean/Isotropic.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.strong_fixed_window"
+      file: "HoneycombLean/Isotropic.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.windows_iff"
+      file: "HoneycombLean/XXZ/Windows.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.uniform_order"
+      file: "HoneycombLean/XXZ/Certificate.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.uniform_window"
+      file: "HoneycombLean/XXZ/Certificate.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+    - declaration: "Honeycomb.XXZ.uniform_optical"
+      file: "HoneycombLean/XXZ/Certificate.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      literature_dependencies: []
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra"]
+      framework: "Codex"
+      tool_setup: "Lean 4.36.0, Lake, Mathlib v4.36.0, multi-worker proof build and integer witness converters"
+      prompting_notes: >-
+        Author-directed formalization using Codex (GPT-6.3 Astra) for Lean 4
+        proof implementation, witness encoding, and verification scripts, with
+        independent specification definitions and Lean kernel axiom checks.
+  notes: >-
+    Lean 4.36.0 checked the solution proofs without native_decide or external
+    solver calls. The proof inputs are included as integer data checked by
+    Lean. Neither conversion scripts nor build measurements are hypotheses.
+fidelity:
+  divergences: >-
+    Energies use J as the unit. The isotropic specification uses B = 1/100000
+    in Challenge.lean. The sharper isotropic bounds are proved in
+    HoneycombLean/Isotropic.lean and XXZSolution.lean. The quantitative
+    bounds on the entire closed interval are proved in
+    HoneycombLean/XXZ/Certificate.lean. The alignment below maps the
+    physical statements to these declarations.
+  observables: >-
+    For a nonempty finite set F of two-site cells, m_a(F) is the sum of
+    S^a_A - S^a_B over F divided by 2|F|. The weight b_a is the infimum
+    over F of the bulk expectation of m_a(F)^2. Here b_X = b_x is one
+    component and b_Z = b_z. Q_F is the finite-volume expectation of m_x(F)^2.
+    A fixed-window bound at b with tolerance means Q_F >= b - epsilon for
+    every ground vector once the shortest period exceeds a threshold that
+    may depend on F, eta and epsilon > 0.
+  optical_scope: >-
+    For each bulk state and unit direction alpha, D is the dimensionless
+    limit of the S^z density response. Take the thermodynamic limit, remove
+    the square cutoff, take the positive wave number to zero and finally
+    take the positive imaginary frequency to zero. The limiting frequency
+    response is D plus the integral of nu^2/(nu^2+E^2) against a finite
+    nonnegative measure giving zero mass to E <= 0.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    A clean build with Lean 4.36.0 checked all 23 proofs using the standard
+    kernel. The repository command bash scripts/verify.sh --lean checked
+    1,582 axiom reports, re-elaborated all 16 specification statements
+    in a fresh namespace and checked both local interfaces in a read-only
+    sandbox. See docs/Reproduce.md and docs/Resources.md.
+alignment:
+  namespace: "Honeycomb"
+  conventions: >-
+    Optical conclusions apply separately to each bulk state and each
+    in-plane unit direction. The fixed-window statements concern Q_F.
+    Their period thresholds may depend on the fixed anisotropy and window.
+  statements:
+    - source: "At eta = 1 every quotient has a ground vector, arbitrarily long shortest periods occur and a bulk limit exists."
+      lean: "Honeycomb.nonvacuity"
+      module: "Solution"
+      status: "proved"
+    - source: "At eta = 1 the transverse second moment converges to b_X along every Følner sequence."
+      lean: "Honeycomb.bragg_limit"
+      module: "Solution"
+      status: "proved"
+    - source: "At eta = 1 the fixed-window condition with tolerance at b is equivalent to b_X >= b for every bulk state, for every real b."
+      lean: "Honeycomb.window_iff_bulk"
+      module: "Solution"
+      status: "proved"
+    - source: "At eta = 1 the threshold B = 1/100000 is positive and the fixed-window condition with tolerance holds at B."
+      lean: "Honeycomb.neel_window"
+      module: "Solution"
+      status: "proved"
+    - source: "At eta = 1 all bulk states satisfy b_X >= B = 1/100000 > 0."
+      lean: "Honeycomb.neel_bulk"
+      module: "Solution"
+      status: "proved"
+    - source: "At eta = 1 a unique D exists and D >= 3 b_X/2 >= 3 B/2 > 0."
+      lean: "Honeycomb.optical_drude"
+      module: "Solution"
+      status: "proved"
+    - source: "For every real eta each finite quotient has a ground vector and a bulk limit exists."
+      lean: "Honeycomb.XXZ.ground_and_limit"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 0 <= eta <= 1 the x and z second moments converge to b_X and b_Z along every Følner sequence."
+      lean: "Honeycomb.XXZ.spatial_limits"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 0 <= eta < 1 the longitudinal weight b_Z is zero."
+      lean: "Honeycomb.XXZ.easy_plane"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 0 <= eta <= 1 a unique D exists and D >= 3 b_X/2."
+      lean: "Honeycomb.XXZ.linear_drude"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 0 <= eta <= 1 every bulk state satisfies b_X > 0."
+      lean: "Honeycomb.XXZ.order"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 7/8 <= eta <= 1 every bulk state satisfies b_X > 112694/10^9."
+      lean: "Honeycomb.XXZ.high_order"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "At eta = 1 all bulk states satisfy b_X >= 794441/1850200110 > 429381/10^9."
+      lean: "Honeycomb.XXZ.isotropic_order"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 0 <= eta <= 1 a unique D exists and D >= 3 b_X/2 > 0."
+      lean: "Honeycomb.XXZ.drude"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "For 7/8 <= eta <= 1 a unique D exists and D >= 3 b_X/2 > 169041/10^9."
+      lean: "Honeycomb.XXZ.high_drude"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "At eta = 1 a unique D exists and D >= 3 b_X/2 > 1288143/(2 * 10^9)."
+      lean: "Honeycomb.XXZ.isotropic_drude"
+      module: "XXZSolution"
+      status: "proved"
+    - source: "At eta = 1 every bulk state satisfies b_X >= 794441/1850200110."
+      lean: "Honeycomb.strong_order"
+      module: "HoneycombLean.Isotropic"
+      status: "proved"
+    - source: "At eta = 1 the fixed-window condition with tolerance holds at 794441/1850200110."
+      lean: "Honeycomb.strong_window"
+      module: "HoneycombLean.Isotropic"
+      status: "proved"
+    - source: "At eta = 1 each fixed nonempty window eventually satisfies Q_F > 429381/10^9 for all ground vectors."
+      lean: "Honeycomb.strong_fixed_window"
+      module: "HoneycombLean.Isotropic"
+      status: "proved"
+    - source: "For each real eta and real b, the fixed-window condition with tolerance is equivalent to b_X >= b for all bulk states at that eta."
+      lean: "Honeycomb.XXZ.windows_iff"
+      module: "HoneycombLean.XXZ.Windows"
+      status: "proved"
+    - source: "For 0 <= eta <= 1 all bulk states satisfy b_X > 112694/10^9."
+      lean: "Honeycomb.XXZ.uniform_order"
+      module: "HoneycombLean.XXZ.Certificate"
+      status: "proved"
+    - source: "For each fixed 0 <= eta <= 1 and nonempty F, eventually Q_F > 112694/10^9 for all ground vectors."
+      lean: "Honeycomb.XXZ.uniform_window"
+      module: "HoneycombLean.XXZ.Certificate"
+      status: "proved"
+    - source: "For 0 <= eta <= 1 a unique D exists and D >= 3 b_X/2 > 169041/10^9."
+      lean: "Honeycomb.XXZ.uniform_optical"
+      module: "HoneycombLean.XXZ.Certificate"
+      status: "proved"

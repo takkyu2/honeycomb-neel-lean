@@ -1,0 +1,21 @@
+{
+  "challenge_module": "XXZChallenge",
+  "solution_module": "XXZSolution",
+  "theorem_names": [
+    "Honeycomb.XXZ.ground_and_limit",
+    "Honeycomb.XXZ.spatial_limits",
+    "Honeycomb.XXZ.easy_plane",
+    "Honeycomb.XXZ.linear_drude",
+    "Honeycomb.XXZ.order",
+    "Honeycomb.XXZ.high_order",
+    "Honeycomb.XXZ.isotropic_order",
+    "Honeycomb.XXZ.drude",
+    "Honeycomb.XXZ.high_drude",
+    "Honeycomb.XXZ.isotropic_drude"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,68 @@
+module
+
+public import HoneycombLean.Inset.Emit
+public import HoneycombLean.Strip.Data.V72.Px1D20
+public import HoneycombLean.Strip.Data.V72.AtomsB00
+public import HoneycombLean.Strip.Data.V72.AtomsB01
+public import HoneycombLean.Strip.Data.V72.AtomsB02
+public import HoneycombLean.Strip.Data.V72.AtomsB03
+public import HoneycombLean.Strip.Data.V72.AtomsB04
+public import HoneycombLean.Strip.Data.V72.AtomsB05
+public import HoneycombLean.Strip.Data.V72.AtomsB06
+public import HoneycombLean.Strip.Data.V72.AtomsB07
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V72
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option Elab.async false
+set_option exponentiation.threshold 4194304
+
+noncomputable def Px1E204W : Rows := input 72 16 11 Px1D20
+
+noncomputable def Px1E204F00 : Rows := front 72 16 11 SB16 Px1E204W
+
+theorem Px1E204F00_mid : Mid 72 16 11 Px1D20 SB16 Px1E204F00 :=
+  front_mid (by decide) (by decide) SB16_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F01 : Rows := front 72 16 11 SB20 Px1E204W
+
+theorem Px1E204F01_mid : Mid 72 16 11 Px1D20 SB20 Px1E204F01 :=
+  front_mid (by decide) (by decide) SB20_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F02 : Rows := front 72 16 11 SB24 Px1E204W
+
+theorem Px1E204F02_mid : Mid 72 16 11 Px1D20 SB24 Px1E204F02 :=
+  front_mid (by decide) (by decide) SB24_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F03 : Rows := front 72 16 11 SB28 Px1E204W
+
+theorem Px1E204F03_mid : Mid 72 16 11 Px1D20 SB28 Px1E204F03 :=
+  front_mid (by decide) (by decide) SB28_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F04 : Rows := front 72 16 11 SB48 Px1E204W
+
+theorem Px1E204F04_mid : Mid 72 16 11 Px1D20 SB48 Px1E204F04 :=
+  front_mid (by decide) (by decide) SB48_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F05 : Rows := front 72 16 11 SB52 Px1E204W
+
+theorem Px1E204F05_mid : Mid 72 16 11 Px1D20 SB52 Px1E204F05 :=
+  front_mid (by decide) (by decide) SB52_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F06 : Rows := front 72 16 11 SB56 Px1E204W
+
+theorem Px1E204F06_mid : Mid 72 16 11 Px1D20 SB56 Px1E204F06 :=
+  front_mid (by decide) (by decide) SB56_len Px1D20_len rfl rfl
+
+noncomputable def Px1E204F07 : Rows := front 72 16 11 SB60 Px1E204W
+
+theorem Px1E204F07_mid : Mid 72 16 11 Px1D20 SB60 Px1E204F07 :=
+  front_mid (by decide) (by decide) SB60_len Px1D20_len rfl rfl
+
+end Honeycomb.Strip.Data.V72

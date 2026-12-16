@@ -1,0 +1,84 @@
+module
+
+public import HoneycombLean.Pencil.High.Bill
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1024_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1024_2_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1024_2_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1024_3_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1024_3_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1048576_0_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1048576_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q1048576_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q131072_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q131072_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q16384_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q16384_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q2048_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q2048_2_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q2048_2_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q2048_3_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q2048_3_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q262144_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q262144_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q32768_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q32768_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q4096_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q4096_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q4096_2_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q4096_2_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q4096_3_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q4096_3_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_2_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_2_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_2_2
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_3_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_3_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_3_2
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q512_3_3
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q524288_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q524288_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q65536_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q65536_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q8192_1_0
+public import HoneycombLean.Pencil.High.Data.Shared.Prices.Q8192_1_1
+public import HoneycombLean.Pencil.High.Data.Shared.Tree.P128_0_0
+
+@[expose] public section
+
+namespace Honeycomb.HighSpectrum.Data.Shared
+
+open Honeycomb.Pencil
+
+set_option maxHeartbeats 36000000
+set_option maxRecDepth 16000
+
+def paid128_0_0 : List Int := [
+  3169009476757503970428583069280700332449134676861601089323008,
+  0,
+  0,
+  3093797988012536615807455011341799423165239079826310023036666906306291698737871031896098030022050819191083333587022025985195710287322602799104,
+  3011562025314161925208174568265035064858713721432238611758711173921764432688941735380653092868045907288987485913449216969972974817688112070656,
+  -504017463814643318264472799707756355694776695800440695614455217980055346220324973028725684393337061118781486742376493709353308863189946990592,
+  -518169325216902429063186315252517773726886600452112277764669127759615565402178515452473174976792759320873494796945149042747339103619191406592,
+  -518127725407276249517214790749707712244730310066503754448757833290489231070617103739218103533352753840947115858981833782198687497373893001216,
+  -503977449866286245691232067706599954770081664453785007500464205407789849188187227704631135598060279611382759866308178907747324359740842049536,
+  -518086118441837202948556668899132570305651444607949301184671283556959905682807537694836225352133180520539824547716530903769606258251658166272,
+  21919431582400002170602705752348353697047655759747148597405769030689724410588559496243559897515852743393937008615136434285625010789256527872,
+  21908136536537583743425512063050757933182396788574860662565549972362073925091576840637509371356262165392877892178699884359025329597935779840,
+  21906370321335124840583486239034798912432010500409575991775415695103586106985011351443714754539849663618446781574913652411589479393600208896,
+  21917664276532166083527840232820098855257881996929975270632491827702303098842540826321711160588097624077495200884505854606584345527865835520,
+  21904603780372450001098411270914537978256972935071702482213058734782776194423787878463502472250526673339720541980904685589803194417770659840,
+  21901072404763865356170709425149419065358773021317554334062689247934208548958849302929751333510851349373828731456906236061627808229185552384,
+  21914130029529839650389307056760310103817230031293454664236052939343786211072309777071387242310397066599766149006203985115602025183048630272,
+  21912363088379255248483350157388116324451309956623717048197298139520428112600141657265021758658888375341111089287880646582294133627823325184,
+  21899304886663014795964576741244692525709404712219699546300269214833846411159308566546163971733973224970087354067590942301575299799971790848,
+  21897539726208630369060713789037812130684231063205735372783073847227103987984520339001702027508236740446456328675321367439946502357857075200,
+  377006102710638111647984116441865301000192,
+  63195378725743806196915413416040342749184,
+  2674448337737646045203319067312341909504]
+
+theorem V128_0_0_ok : Verified P128_0_0 paid128_0_0 :=
+  Verified.replace (Verified.tri (m := 128) (i := 0) (Verified.tri (m := 256) (i := 0) (Verified.tri (m := 512) (i := 0) (Verified.tri (m := 1024) (i := 0) (Verified.tri (m := 2048) (i := 0) (Verified.tri (m := 4096) (i := 0) (Verified.tri (m := 8192) (i := 0) (Verified.tri (m := 16384) (i := 0) (Verified.tri (m := 32768) (i := 0) (Verified.tri (m := 65536) (i := 0) (Verified.tri (m := 131072) (i := 0) (Verified.tri (m := 262144) (i := 0) (Verified.tri (m := 524288) (i := 0) Q1048576_0_0_ok Q1048576_1_0_ok Q1048576_1_1_ok) Q524288_1_0_ok Q524288_1_1_ok) Q262144_1_0_ok Q262144_1_1_ok) Q131072_1_0_ok Q131072_1_1_ok) Q65536_1_0_ok Q65536_1_1_ok) Q32768_1_0_ok Q32768_1_1_ok) Q16384_1_0_ok Q16384_1_1_ok) Q8192_1_0_ok Q8192_1_1_ok) Q4096_1_0_ok Q4096_1_1_ok) (Verified.box (m := 2048) (i := 1) (j := 0) (by decide +kernel) Q4096_2_0_ok Q4096_3_0_ok Q4096_2_1_ok Q4096_3_1_ok) Q2048_1_1_ok) (Verified.box (m := 1024) (i := 1) (j := 0) (by decide +kernel) Q2048_2_0_ok Q2048_3_0_ok Q2048_2_1_ok Q2048_3_1_ok) Q1024_1_1_ok) (Verified.box (m := 512) (i := 1) (j := 0) (by decide +kernel) Q1024_2_0_ok Q1024_3_0_ok Q1024_2_1_ok Q1024_3_1_ok) Q512_1_1_ok) (Verified.box (m := 256) (i := 1) (j := 0) (by decide +kernel) Q512_2_0_ok Q512_3_0_ok Q512_2_1_ok Q512_3_1_ok) (Verified.tri (m := 256) (i := 1) Q512_2_2_ok Q512_3_2_ok Q512_3_3_ok)) (by decide +kernel)
+
+end Honeycomb.HighSpectrum.Data.Shared

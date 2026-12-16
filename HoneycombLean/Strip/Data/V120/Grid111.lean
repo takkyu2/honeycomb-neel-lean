@@ -1,0 +1,536 @@
+module
+
+public import HoneycombLean.Strip.Data.V120.DotGrid
+public import HoneycombLean.Strip.EmitIndexed
+public import HoneycombLean.Strip.Data.V120.Dot111N0000
+public import HoneycombLean.Strip.Data.V120.Dot111N0001
+public import HoneycombLean.Strip.Data.V120.Dot111N0002
+public import HoneycombLean.Strip.Data.V120.Dot111N0003
+public import HoneycombLean.Strip.Data.V120.Dot111N0010
+public import HoneycombLean.Strip.Data.V120.Dot111N0011
+public import HoneycombLean.Strip.Data.V120.Dot111N0012
+public import HoneycombLean.Strip.Data.V120.Dot111N0013
+public import HoneycombLean.Strip.Data.V120.Dot111N0020
+public import HoneycombLean.Strip.Data.V120.Dot111N0021
+public import HoneycombLean.Strip.Data.V120.Dot111N0022
+public import HoneycombLean.Strip.Data.V120.Dot111N0023
+public import HoneycombLean.Strip.Data.V120.Dot111N0030
+public import HoneycombLean.Strip.Data.V120.Dot111N0031
+public import HoneycombLean.Strip.Data.V120.Dot111N0032
+public import HoneycombLean.Strip.Data.V120.Dot111N0033
+public import HoneycombLean.Strip.Data.V120.Dot111N0100
+public import HoneycombLean.Strip.Data.V120.Dot111N0101
+public import HoneycombLean.Strip.Data.V120.Dot111N0102
+public import HoneycombLean.Strip.Data.V120.Dot111N0103
+public import HoneycombLean.Strip.Data.V120.Dot111N0110
+public import HoneycombLean.Strip.Data.V120.Dot111N0111
+public import HoneycombLean.Strip.Data.V120.Dot111N0112
+public import HoneycombLean.Strip.Data.V120.Dot111N0113
+public import HoneycombLean.Strip.Data.V120.Dot111N0120
+public import HoneycombLean.Strip.Data.V120.Dot111N0121
+public import HoneycombLean.Strip.Data.V120.Dot111N0122
+public import HoneycombLean.Strip.Data.V120.Dot111N0123
+public import HoneycombLean.Strip.Data.V120.Dot111N0130
+public import HoneycombLean.Strip.Data.V120.Dot111N0131
+public import HoneycombLean.Strip.Data.V120.Dot111N0132
+public import HoneycombLean.Strip.Data.V120.Dot111N0133
+public import HoneycombLean.Strip.Data.V120.Dot111N0200
+public import HoneycombLean.Strip.Data.V120.Dot111N0201
+public import HoneycombLean.Strip.Data.V120.Dot111N0202
+public import HoneycombLean.Strip.Data.V120.Dot111N0203
+public import HoneycombLean.Strip.Data.V120.Dot111N0210
+public import HoneycombLean.Strip.Data.V120.Dot111N0211
+public import HoneycombLean.Strip.Data.V120.Dot111N0212
+public import HoneycombLean.Strip.Data.V120.Dot111N0213
+public import HoneycombLean.Strip.Data.V120.Dot111N0220
+public import HoneycombLean.Strip.Data.V120.Dot111N0221
+public import HoneycombLean.Strip.Data.V120.Dot111N0222
+public import HoneycombLean.Strip.Data.V120.Dot111N0223
+public import HoneycombLean.Strip.Data.V120.Dot111N0230
+public import HoneycombLean.Strip.Data.V120.Dot111N0231
+public import HoneycombLean.Strip.Data.V120.Dot111N0232
+public import HoneycombLean.Strip.Data.V120.Dot111N0233
+public import HoneycombLean.Strip.Data.V120.Dot111N0300
+public import HoneycombLean.Strip.Data.V120.Dot111N0301
+public import HoneycombLean.Strip.Data.V120.Dot111N0302
+public import HoneycombLean.Strip.Data.V120.Dot111N0303
+public import HoneycombLean.Strip.Data.V120.Dot111N0310
+public import HoneycombLean.Strip.Data.V120.Dot111N0311
+public import HoneycombLean.Strip.Data.V120.Dot111N0312
+public import HoneycombLean.Strip.Data.V120.Dot111N0313
+public import HoneycombLean.Strip.Data.V120.Dot111N0320
+public import HoneycombLean.Strip.Data.V120.Dot111N0321
+public import HoneycombLean.Strip.Data.V120.Dot111N0322
+public import HoneycombLean.Strip.Data.V120.Dot111N0323
+public import HoneycombLean.Strip.Data.V120.Dot111N0330
+public import HoneycombLean.Strip.Data.V120.Dot111N0331
+public import HoneycombLean.Strip.Data.V120.Dot111N0332
+public import HoneycombLean.Strip.Data.V120.Dot111N0333
+public import HoneycombLean.Strip.Data.V120.Dot111N1000
+public import HoneycombLean.Strip.Data.V120.Dot111N1001
+public import HoneycombLean.Strip.Data.V120.Dot111N1002
+public import HoneycombLean.Strip.Data.V120.Dot111N1003
+public import HoneycombLean.Strip.Data.V120.Dot111N1010
+public import HoneycombLean.Strip.Data.V120.Dot111N1011
+public import HoneycombLean.Strip.Data.V120.Dot111N1012
+public import HoneycombLean.Strip.Data.V120.Dot111N1013
+public import HoneycombLean.Strip.Data.V120.Dot111N1020
+public import HoneycombLean.Strip.Data.V120.Dot111N1021
+public import HoneycombLean.Strip.Data.V120.Dot111N1022
+public import HoneycombLean.Strip.Data.V120.Dot111N1023
+public import HoneycombLean.Strip.Data.V120.Dot111N1030
+public import HoneycombLean.Strip.Data.V120.Dot111N1031
+public import HoneycombLean.Strip.Data.V120.Dot111N1032
+public import HoneycombLean.Strip.Data.V120.Dot111N1033
+public import HoneycombLean.Strip.Data.V120.Dot111N1100
+public import HoneycombLean.Strip.Data.V120.Dot111N1101
+public import HoneycombLean.Strip.Data.V120.Dot111N1102
+public import HoneycombLean.Strip.Data.V120.Dot111N1103
+public import HoneycombLean.Strip.Data.V120.Dot111N1110
+public import HoneycombLean.Strip.Data.V120.Dot111N1111
+public import HoneycombLean.Strip.Data.V120.Dot111N1112
+public import HoneycombLean.Strip.Data.V120.Dot111N1113
+public import HoneycombLean.Strip.Data.V120.Dot111N1120
+public import HoneycombLean.Strip.Data.V120.Dot111N1121
+public import HoneycombLean.Strip.Data.V120.Dot111N1122
+public import HoneycombLean.Strip.Data.V120.Dot111N1123
+public import HoneycombLean.Strip.Data.V120.Dot111N1130
+public import HoneycombLean.Strip.Data.V120.Dot111N1131
+public import HoneycombLean.Strip.Data.V120.Dot111N1132
+public import HoneycombLean.Strip.Data.V120.Dot111N1133
+public import HoneycombLean.Strip.Data.V120.Dot111N1200
+public import HoneycombLean.Strip.Data.V120.Dot111N1201
+public import HoneycombLean.Strip.Data.V120.Dot111N1202
+public import HoneycombLean.Strip.Data.V120.Dot111N1203
+public import HoneycombLean.Strip.Data.V120.Dot111N1210
+public import HoneycombLean.Strip.Data.V120.Dot111N1211
+public import HoneycombLean.Strip.Data.V120.Dot111N1212
+public import HoneycombLean.Strip.Data.V120.Dot111N1213
+public import HoneycombLean.Strip.Data.V120.Dot111N1220
+public import HoneycombLean.Strip.Data.V120.Dot111N1221
+public import HoneycombLean.Strip.Data.V120.Dot111N1222
+public import HoneycombLean.Strip.Data.V120.Dot111N1223
+public import HoneycombLean.Strip.Data.V120.Dot111N1230
+public import HoneycombLean.Strip.Data.V120.Dot111N1231
+public import HoneycombLean.Strip.Data.V120.Dot111N1232
+public import HoneycombLean.Strip.Data.V120.Dot111N1233
+public import HoneycombLean.Strip.Data.V120.Dot111N1300
+public import HoneycombLean.Strip.Data.V120.Dot111N1301
+public import HoneycombLean.Strip.Data.V120.Dot111N1302
+public import HoneycombLean.Strip.Data.V120.Dot111N1303
+public import HoneycombLean.Strip.Data.V120.Dot111N1310
+public import HoneycombLean.Strip.Data.V120.Dot111N1311
+public import HoneycombLean.Strip.Data.V120.Dot111N1312
+public import HoneycombLean.Strip.Data.V120.Dot111N1313
+public import HoneycombLean.Strip.Data.V120.Dot111N1320
+public import HoneycombLean.Strip.Data.V120.Dot111N1321
+public import HoneycombLean.Strip.Data.V120.Dot111N1322
+public import HoneycombLean.Strip.Data.V120.Dot111N1323
+public import HoneycombLean.Strip.Data.V120.Dot111N1330
+public import HoneycombLean.Strip.Data.V120.Dot111N1331
+public import HoneycombLean.Strip.Data.V120.Dot111N1332
+public import HoneycombLean.Strip.Data.V120.Dot111N1333
+public import HoneycombLean.Strip.Data.V120.Dot111N2000
+public import HoneycombLean.Strip.Data.V120.Dot111N2001
+public import HoneycombLean.Strip.Data.V120.Dot111N2002
+public import HoneycombLean.Strip.Data.V120.Dot111N2003
+public import HoneycombLean.Strip.Data.V120.Dot111N2010
+public import HoneycombLean.Strip.Data.V120.Dot111N2011
+public import HoneycombLean.Strip.Data.V120.Dot111N2012
+public import HoneycombLean.Strip.Data.V120.Dot111N2013
+public import HoneycombLean.Strip.Data.V120.Dot111N2020
+public import HoneycombLean.Strip.Data.V120.Dot111N2021
+public import HoneycombLean.Strip.Data.V120.Dot111N2022
+public import HoneycombLean.Strip.Data.V120.Dot111N2023
+public import HoneycombLean.Strip.Data.V120.Dot111N2030
+public import HoneycombLean.Strip.Data.V120.Dot111N2031
+public import HoneycombLean.Strip.Data.V120.Dot111N2032
+public import HoneycombLean.Strip.Data.V120.Dot111N2033
+public import HoneycombLean.Strip.Data.V120.Dot111N2100
+public import HoneycombLean.Strip.Data.V120.Dot111N2101
+public import HoneycombLean.Strip.Data.V120.Dot111N2102
+public import HoneycombLean.Strip.Data.V120.Dot111N2103
+public import HoneycombLean.Strip.Data.V120.Dot111N2110
+public import HoneycombLean.Strip.Data.V120.Dot111N2111
+public import HoneycombLean.Strip.Data.V120.Dot111N2112
+public import HoneycombLean.Strip.Data.V120.Dot111N2113
+public import HoneycombLean.Strip.Data.V120.Dot111N2120
+public import HoneycombLean.Strip.Data.V120.Dot111N2121
+public import HoneycombLean.Strip.Data.V120.Dot111N2122
+public import HoneycombLean.Strip.Data.V120.Dot111N2123
+public import HoneycombLean.Strip.Data.V120.Dot111N2130
+public import HoneycombLean.Strip.Data.V120.Dot111N2131
+public import HoneycombLean.Strip.Data.V120.Dot111N2132
+public import HoneycombLean.Strip.Data.V120.Dot111N2133
+public import HoneycombLean.Strip.Data.V120.Dot111N2200
+public import HoneycombLean.Strip.Data.V120.Dot111N2201
+public import HoneycombLean.Strip.Data.V120.Dot111N2202
+public import HoneycombLean.Strip.Data.V120.Dot111N2203
+public import HoneycombLean.Strip.Data.V120.Dot111N2210
+public import HoneycombLean.Strip.Data.V120.Dot111N2211
+public import HoneycombLean.Strip.Data.V120.Dot111N2212
+public import HoneycombLean.Strip.Data.V120.Dot111N2213
+public import HoneycombLean.Strip.Data.V120.Dot111N2220
+public import HoneycombLean.Strip.Data.V120.Dot111N2221
+public import HoneycombLean.Strip.Data.V120.Dot111N2222
+public import HoneycombLean.Strip.Data.V120.Dot111N2223
+public import HoneycombLean.Strip.Data.V120.Dot111N2230
+public import HoneycombLean.Strip.Data.V120.Dot111N2231
+public import HoneycombLean.Strip.Data.V120.Dot111N2232
+public import HoneycombLean.Strip.Data.V120.Dot111N2233
+public import HoneycombLean.Strip.Data.V120.Dot111N2300
+public import HoneycombLean.Strip.Data.V120.Dot111N2301
+public import HoneycombLean.Strip.Data.V120.Dot111N2302
+public import HoneycombLean.Strip.Data.V120.Dot111N2303
+public import HoneycombLean.Strip.Data.V120.Dot111N2310
+public import HoneycombLean.Strip.Data.V120.Dot111N2311
+public import HoneycombLean.Strip.Data.V120.Dot111N2312
+public import HoneycombLean.Strip.Data.V120.Dot111N2313
+public import HoneycombLean.Strip.Data.V120.Dot111N2320
+public import HoneycombLean.Strip.Data.V120.Dot111N2321
+public import HoneycombLean.Strip.Data.V120.Dot111N2322
+public import HoneycombLean.Strip.Data.V120.Dot111N2323
+public import HoneycombLean.Strip.Data.V120.Dot111N2330
+public import HoneycombLean.Strip.Data.V120.Dot111N2331
+public import HoneycombLean.Strip.Data.V120.Dot111N2332
+public import HoneycombLean.Strip.Data.V120.Dot111N2333
+public import HoneycombLean.Strip.Data.V120.Dot111N3000
+public import HoneycombLean.Strip.Data.V120.Dot111N3001
+public import HoneycombLean.Strip.Data.V120.Dot111N3002
+public import HoneycombLean.Strip.Data.V120.Dot111N3003
+public import HoneycombLean.Strip.Data.V120.Dot111N3010
+public import HoneycombLean.Strip.Data.V120.Dot111N3011
+public import HoneycombLean.Strip.Data.V120.Dot111N3012
+public import HoneycombLean.Strip.Data.V120.Dot111N3013
+public import HoneycombLean.Strip.Data.V120.Dot111N3020
+public import HoneycombLean.Strip.Data.V120.Dot111N3021
+public import HoneycombLean.Strip.Data.V120.Dot111N3022
+public import HoneycombLean.Strip.Data.V120.Dot111N3023
+public import HoneycombLean.Strip.Data.V120.Dot111N3030
+public import HoneycombLean.Strip.Data.V120.Dot111N3031
+public import HoneycombLean.Strip.Data.V120.Dot111N3032
+public import HoneycombLean.Strip.Data.V120.Dot111N3033
+public import HoneycombLean.Strip.Data.V120.Dot111N3100
+public import HoneycombLean.Strip.Data.V120.Dot111N3101
+public import HoneycombLean.Strip.Data.V120.Dot111N3102
+public import HoneycombLean.Strip.Data.V120.Dot111N3103
+public import HoneycombLean.Strip.Data.V120.Dot111N3110
+public import HoneycombLean.Strip.Data.V120.Dot111N3111
+public import HoneycombLean.Strip.Data.V120.Dot111N3112
+public import HoneycombLean.Strip.Data.V120.Dot111N3113
+public import HoneycombLean.Strip.Data.V120.Dot111N3120
+public import HoneycombLean.Strip.Data.V120.Dot111N3121
+public import HoneycombLean.Strip.Data.V120.Dot111N3122
+public import HoneycombLean.Strip.Data.V120.Dot111N3123
+public import HoneycombLean.Strip.Data.V120.Dot111N3130
+public import HoneycombLean.Strip.Data.V120.Dot111N3131
+public import HoneycombLean.Strip.Data.V120.Dot111N3132
+public import HoneycombLean.Strip.Data.V120.Dot111N3133
+public import HoneycombLean.Strip.Data.V120.Dot111N3200
+public import HoneycombLean.Strip.Data.V120.Dot111N3201
+public import HoneycombLean.Strip.Data.V120.Dot111N3202
+public import HoneycombLean.Strip.Data.V120.Dot111N3203
+public import HoneycombLean.Strip.Data.V120.Dot111N3210
+public import HoneycombLean.Strip.Data.V120.Dot111N3211
+public import HoneycombLean.Strip.Data.V120.Dot111N3212
+public import HoneycombLean.Strip.Data.V120.Dot111N3213
+public import HoneycombLean.Strip.Data.V120.Dot111N3220
+public import HoneycombLean.Strip.Data.V120.Dot111N3221
+public import HoneycombLean.Strip.Data.V120.Dot111N3222
+public import HoneycombLean.Strip.Data.V120.Dot111N3223
+public import HoneycombLean.Strip.Data.V120.Dot111N3230
+public import HoneycombLean.Strip.Data.V120.Dot111N3231
+public import HoneycombLean.Strip.Data.V120.Dot111N3232
+public import HoneycombLean.Strip.Data.V120.Dot111N3233
+public import HoneycombLean.Strip.Data.V120.Dot111N3300
+public import HoneycombLean.Strip.Data.V120.Dot111N3301
+public import HoneycombLean.Strip.Data.V120.Dot111N3302
+public import HoneycombLean.Strip.Data.V120.Dot111N3303
+public import HoneycombLean.Strip.Data.V120.Dot111N3310
+public import HoneycombLean.Strip.Data.V120.Dot111N3311
+public import HoneycombLean.Strip.Data.V120.Dot111N3312
+public import HoneycombLean.Strip.Data.V120.Dot111N3313
+public import HoneycombLean.Strip.Data.V120.Dot111N3320
+public import HoneycombLean.Strip.Data.V120.Dot111N3321
+public import HoneycombLean.Strip.Data.V120.Dot111N3322
+public import HoneycombLean.Strip.Data.V120.Dot111N3323
+public import HoneycombLean.Strip.Data.V120.Dot111N3330
+public import HoneycombLean.Strip.Data.V120.Dot111N3331
+public import HoneycombLean.Strip.Data.V120.Dot111N3332
+public import HoneycombLean.Strip.Data.V120.Dot111N3333
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V120
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option Elab.async false
+set_option exponentiation.threshold 4194304
+
+noncomputable def Grid111 : Slices := [Dot111N0000,Dot111N0001,Dot111N0002,Dot111N0003,Dot111N0010,Dot111N0011,Dot111N0012,Dot111N0013,Dot111N0020,Dot111N0021,Dot111N0022,Dot111N0023,Dot111N0030,Dot111N0031,Dot111N0032,Dot111N0033,Dot111N0100,Dot111N0101,Dot111N0102,Dot111N0103,Dot111N0110,Dot111N0111,Dot111N0112,Dot111N0113,Dot111N0120,Dot111N0121,Dot111N0122,Dot111N0123,Dot111N0130,Dot111N0131,Dot111N0132,Dot111N0133,Dot111N0200,Dot111N0201,Dot111N0202,Dot111N0203,Dot111N0210,Dot111N0211,Dot111N0212,Dot111N0213,Dot111N0220,Dot111N0221,Dot111N0222,Dot111N0223,Dot111N0230,Dot111N0231,Dot111N0232,Dot111N0233,Dot111N0300,Dot111N0301,Dot111N0302,Dot111N0303,Dot111N0310,Dot111N0311,Dot111N0312,Dot111N0313,Dot111N0320,Dot111N0321,Dot111N0322,Dot111N0323,Dot111N0330,Dot111N0331,Dot111N0332,Dot111N0333,Dot111N1000,Dot111N1001,Dot111N1002,Dot111N1003,Dot111N1010,Dot111N1011,Dot111N1012,Dot111N1013,Dot111N1020,Dot111N1021,Dot111N1022,Dot111N1023,Dot111N1030,Dot111N1031,Dot111N1032,Dot111N1033,Dot111N1100,Dot111N1101,Dot111N1102,Dot111N1103,Dot111N1110,Dot111N1111,Dot111N1112,Dot111N1113,Dot111N1120,Dot111N1121,Dot111N1122,Dot111N1123,Dot111N1130,Dot111N1131,Dot111N1132,Dot111N1133,Dot111N1200,Dot111N1201,Dot111N1202,Dot111N1203,Dot111N1210,Dot111N1211,Dot111N1212,Dot111N1213,Dot111N1220,Dot111N1221,Dot111N1222,Dot111N1223,Dot111N1230,Dot111N1231,Dot111N1232,Dot111N1233,Dot111N1300,Dot111N1301,Dot111N1302,Dot111N1303,Dot111N1310,Dot111N1311,Dot111N1312,Dot111N1313,Dot111N1320,Dot111N1321,Dot111N1322,Dot111N1323,Dot111N1330,Dot111N1331,Dot111N1332,Dot111N1333,Dot111N2000,Dot111N2001,Dot111N2002,Dot111N2003,Dot111N2010,Dot111N2011,Dot111N2012,Dot111N2013,Dot111N2020,Dot111N2021,Dot111N2022,Dot111N2023,Dot111N2030,Dot111N2031,Dot111N2032,Dot111N2033,Dot111N2100,Dot111N2101,Dot111N2102,Dot111N2103,Dot111N2110,Dot111N2111,Dot111N2112,Dot111N2113,Dot111N2120,Dot111N2121,Dot111N2122,Dot111N2123,Dot111N2130,Dot111N2131,Dot111N2132,Dot111N2133,Dot111N2200,Dot111N2201,Dot111N2202,Dot111N2203,Dot111N2210,Dot111N2211,Dot111N2212,Dot111N2213,Dot111N2220,Dot111N2221,Dot111N2222,Dot111N2223,Dot111N2230,Dot111N2231,Dot111N2232,Dot111N2233,Dot111N2300,Dot111N2301,Dot111N2302,Dot111N2303,Dot111N2310,Dot111N2311,Dot111N2312,Dot111N2313,Dot111N2320,Dot111N2321,Dot111N2322,Dot111N2323,Dot111N2330,Dot111N2331,Dot111N2332,Dot111N2333,Dot111N3000,Dot111N3001,Dot111N3002,Dot111N3003,Dot111N3010,Dot111N3011,Dot111N3012,Dot111N3013,Dot111N3020,Dot111N3021,Dot111N3022,Dot111N3023,Dot111N3030,Dot111N3031,Dot111N3032,Dot111N3033,Dot111N3100,Dot111N3101,Dot111N3102,Dot111N3103,Dot111N3110,Dot111N3111,Dot111N3112,Dot111N3113,Dot111N3120,Dot111N3121,Dot111N3122,Dot111N3123,Dot111N3130,Dot111N3131,Dot111N3132,Dot111N3133,Dot111N3200,Dot111N3201,Dot111N3202,Dot111N3203,Dot111N3210,Dot111N3211,Dot111N3212,Dot111N3213,Dot111N3220,Dot111N3221,Dot111N3222,Dot111N3223,Dot111N3230,Dot111N3231,Dot111N3232,Dot111N3233,Dot111N3300,Dot111N3301,Dot111N3302,Dot111N3303,Dot111N3310,Dot111N3311,Dot111N3312,Dot111N3313,Dot111N3320,Dot111N3321,Dot111N3322,Dot111N3323,Dot111N3330,Dot111N3331,Dot111N3332,Dot111N3333]
+theorem Grid111_ok : DotGrid true 1 1 Grid111 := by
+  refine ⟨rfl,?_⟩
+  intro c d
+  fin_cases c <;> fin_cases d
+  · exact Dot111N0000_rows
+  · exact Dot111N0001_rows
+  · exact Dot111N0002_rows
+  · exact Dot111N0003_rows
+  · exact Dot111N0010_rows
+  · exact Dot111N0011_rows
+  · exact Dot111N0012_rows
+  · exact Dot111N0013_rows
+  · exact Dot111N0020_rows
+  · exact Dot111N0021_rows
+  · exact Dot111N0022_rows
+  · exact Dot111N0023_rows
+  · exact Dot111N0030_rows
+  · exact Dot111N0031_rows
+  · exact Dot111N0032_rows
+  · exact Dot111N0033_rows
+  · exact Dot111N0100_rows
+  · exact Dot111N0101_rows
+  · exact Dot111N0102_rows
+  · exact Dot111N0103_rows
+  · exact Dot111N0110_rows
+  · exact Dot111N0111_rows
+  · exact Dot111N0112_rows
+  · exact Dot111N0113_rows
+  · exact Dot111N0120_rows
+  · exact Dot111N0121_rows
+  · exact Dot111N0122_rows
+  · exact Dot111N0123_rows
+  · exact Dot111N0130_rows
+  · exact Dot111N0131_rows
+  · exact Dot111N0132_rows
+  · exact Dot111N0133_rows
+  · exact Dot111N0200_rows
+  · exact Dot111N0201_rows
+  · exact Dot111N0202_rows
+  · exact Dot111N0203_rows
+  · exact Dot111N0210_rows
+  · exact Dot111N0211_rows
+  · exact Dot111N0212_rows
+  · exact Dot111N0213_rows
+  · exact Dot111N0220_rows
+  · exact Dot111N0221_rows
+  · exact Dot111N0222_rows
+  · exact Dot111N0223_rows
+  · exact Dot111N0230_rows
+  · exact Dot111N0231_rows
+  · exact Dot111N0232_rows
+  · exact Dot111N0233_rows
+  · exact Dot111N0300_rows
+  · exact Dot111N0301_rows
+  · exact Dot111N0302_rows
+  · exact Dot111N0303_rows
+  · exact Dot111N0310_rows
+  · exact Dot111N0311_rows
+  · exact Dot111N0312_rows
+  · exact Dot111N0313_rows
+  · exact Dot111N0320_rows
+  · exact Dot111N0321_rows
+  · exact Dot111N0322_rows
+  · exact Dot111N0323_rows
+  · exact Dot111N0330_rows
+  · exact Dot111N0331_rows
+  · exact Dot111N0332_rows
+  · exact Dot111N0333_rows
+  · exact Dot111N1000_rows
+  · exact Dot111N1001_rows
+  · exact Dot111N1002_rows
+  · exact Dot111N1003_rows
+  · exact Dot111N1010_rows
+  · exact Dot111N1011_rows
+  · exact Dot111N1012_rows
+  · exact Dot111N1013_rows
+  · exact Dot111N1020_rows
+  · exact Dot111N1021_rows
+  · exact Dot111N1022_rows
+  · exact Dot111N1023_rows
+  · exact Dot111N1030_rows
+  · exact Dot111N1031_rows
+  · exact Dot111N1032_rows
+  · exact Dot111N1033_rows
+  · exact Dot111N1100_rows
+  · exact Dot111N1101_rows
+  · exact Dot111N1102_rows
+  · exact Dot111N1103_rows
+  · exact Dot111N1110_rows
+  · exact Dot111N1111_rows
+  · exact Dot111N1112_rows
+  · exact Dot111N1113_rows
+  · exact Dot111N1120_rows
+  · exact Dot111N1121_rows
+  · exact Dot111N1122_rows
+  · exact Dot111N1123_rows
+  · exact Dot111N1130_rows
+  · exact Dot111N1131_rows
+  · exact Dot111N1132_rows
+  · exact Dot111N1133_rows
+  · exact Dot111N1200_rows
+  · exact Dot111N1201_rows
+  · exact Dot111N1202_rows
+  · exact Dot111N1203_rows
+  · exact Dot111N1210_rows
+  · exact Dot111N1211_rows
+  · exact Dot111N1212_rows
+  · exact Dot111N1213_rows
+  · exact Dot111N1220_rows
+  · exact Dot111N1221_rows
+  · exact Dot111N1222_rows
+  · exact Dot111N1223_rows
+  · exact Dot111N1230_rows
+  · exact Dot111N1231_rows
+  · exact Dot111N1232_rows
+  · exact Dot111N1233_rows
+  · exact Dot111N1300_rows
+  · exact Dot111N1301_rows
+  · exact Dot111N1302_rows
+  · exact Dot111N1303_rows
+  · exact Dot111N1310_rows
+  · exact Dot111N1311_rows
+  · exact Dot111N1312_rows
+  · exact Dot111N1313_rows
+  · exact Dot111N1320_rows
+  · exact Dot111N1321_rows
+  · exact Dot111N1322_rows
+  · exact Dot111N1323_rows
+  · exact Dot111N1330_rows
+  · exact Dot111N1331_rows
+  · exact Dot111N1332_rows
+  · exact Dot111N1333_rows
+  · exact Dot111N2000_rows
+  · exact Dot111N2001_rows
+  · exact Dot111N2002_rows
+  · exact Dot111N2003_rows
+  · exact Dot111N2010_rows
+  · exact Dot111N2011_rows
+  · exact Dot111N2012_rows
+  · exact Dot111N2013_rows
+  · exact Dot111N2020_rows
+  · exact Dot111N2021_rows
+  · exact Dot111N2022_rows
+  · exact Dot111N2023_rows
+  · exact Dot111N2030_rows
+  · exact Dot111N2031_rows
+  · exact Dot111N2032_rows
+  · exact Dot111N2033_rows
+  · exact Dot111N2100_rows
+  · exact Dot111N2101_rows
+  · exact Dot111N2102_rows
+  · exact Dot111N2103_rows
+  · exact Dot111N2110_rows
+  · exact Dot111N2111_rows
+  · exact Dot111N2112_rows
+  · exact Dot111N2113_rows
+  · exact Dot111N2120_rows
+  · exact Dot111N2121_rows
+  · exact Dot111N2122_rows
+  · exact Dot111N2123_rows
+  · exact Dot111N2130_rows
+  · exact Dot111N2131_rows
+  · exact Dot111N2132_rows
+  · exact Dot111N2133_rows
+  · exact Dot111N2200_rows
+  · exact Dot111N2201_rows
+  · exact Dot111N2202_rows
+  · exact Dot111N2203_rows
+  · exact Dot111N2210_rows
+  · exact Dot111N2211_rows
+  · exact Dot111N2212_rows
+  · exact Dot111N2213_rows
+  · exact Dot111N2220_rows
+  · exact Dot111N2221_rows
+  · exact Dot111N2222_rows
+  · exact Dot111N2223_rows
+  · exact Dot111N2230_rows
+  · exact Dot111N2231_rows
+  · exact Dot111N2232_rows
+  · exact Dot111N2233_rows
+  · exact Dot111N2300_rows
+  · exact Dot111N2301_rows
+  · exact Dot111N2302_rows
+  · exact Dot111N2303_rows
+  · exact Dot111N2310_rows
+  · exact Dot111N2311_rows
+  · exact Dot111N2312_rows
+  · exact Dot111N2313_rows
+  · exact Dot111N2320_rows
+  · exact Dot111N2321_rows
+  · exact Dot111N2322_rows
+  · exact Dot111N2323_rows
+  · exact Dot111N2330_rows
+  · exact Dot111N2331_rows
+  · exact Dot111N2332_rows
+  · exact Dot111N2333_rows
+  · exact Dot111N3000_rows
+  · exact Dot111N3001_rows
+  · exact Dot111N3002_rows
+  · exact Dot111N3003_rows
+  · exact Dot111N3010_rows
+  · exact Dot111N3011_rows
+  · exact Dot111N3012_rows
+  · exact Dot111N3013_rows
+  · exact Dot111N3020_rows
+  · exact Dot111N3021_rows
+  · exact Dot111N3022_rows
+  · exact Dot111N3023_rows
+  · exact Dot111N3030_rows
+  · exact Dot111N3031_rows
+  · exact Dot111N3032_rows
+  · exact Dot111N3033_rows
+  · exact Dot111N3100_rows
+  · exact Dot111N3101_rows
+  · exact Dot111N3102_rows
+  · exact Dot111N3103_rows
+  · exact Dot111N3110_rows
+  · exact Dot111N3111_rows
+  · exact Dot111N3112_rows
+  · exact Dot111N3113_rows
+  · exact Dot111N3120_rows
+  · exact Dot111N3121_rows
+  · exact Dot111N3122_rows
+  · exact Dot111N3123_rows
+  · exact Dot111N3130_rows
+  · exact Dot111N3131_rows
+  · exact Dot111N3132_rows
+  · exact Dot111N3133_rows
+  · exact Dot111N3200_rows
+  · exact Dot111N3201_rows
+  · exact Dot111N3202_rows
+  · exact Dot111N3203_rows
+  · exact Dot111N3210_rows
+  · exact Dot111N3211_rows
+  · exact Dot111N3212_rows
+  · exact Dot111N3213_rows
+  · exact Dot111N3220_rows
+  · exact Dot111N3221_rows
+  · exact Dot111N3222_rows
+  · exact Dot111N3223_rows
+  · exact Dot111N3230_rows
+  · exact Dot111N3231_rows
+  · exact Dot111N3232_rows
+  · exact Dot111N3233_rows
+  · exact Dot111N3300_rows
+  · exact Dot111N3301_rows
+  · exact Dot111N3302_rows
+  · exact Dot111N3303_rows
+  · exact Dot111N3310_rows
+  · exact Dot111N3311_rows
+  · exact Dot111N3312_rows
+  · exact Dot111N3313_rows
+  · exact Dot111N3320_rows
+  · exact Dot111N3321_rows
+  · exact Dot111N3322_rows
+  · exact Dot111N3323_rows
+  · exact Dot111N3330_rows
+  · exact Dot111N3331_rows
+  · exact Dot111N3332_rows
+  · exact Dot111N3333_rows
+
+end Honeycomb.Strip.Data.V120

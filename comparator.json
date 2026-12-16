@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Honeycomb.nonvacuity",
+    "Honeycomb.bragg_limit",
+    "Honeycomb.window_iff_bulk",
+    "Honeycomb.neel_window",
+    "Honeycomb.neel_bulk",
+    "Honeycomb.optical_drude"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

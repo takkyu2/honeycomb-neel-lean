@@ -1,0 +1,54 @@
+module
+
+public import HoneycombLean.Low.Data.A2.Paths
+public import HoneycombLean.Low.Data.A2.Book5
+public import HoneycombLean.Low.Data.A2.T0_096
+
+@[expose] public section
+
+namespace Honeycomb.XXZ.Charge.Cert.A2
+
+set_option maxHeartbeats 180000000
+set_option maxRecDepth 16000
+set_option Elab.async false
+
+open Packing
+
+noncomputable def x5_96 : ℕ := hcLadderLots W5 5 l96 f0_96
+theorem c5_96 : Enclosed W5 46 M96 x5_96 :=
+  lot_enclosed (gs:=l96) (z:=f0_96) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_97 : ℕ := hcLadderLots W5 5 l97 f0_97
+theorem c5_97 : Enclosed W5 46 M97 x5_97 :=
+  lot_enclosed (gs:=l97) (z:=f0_97) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_98 : ℕ := hcLadderLots W5 5 l98 f0_98
+theorem c5_98 : Enclosed W5 46 M98 x5_98 :=
+  lot_enclosed (gs:=l98) (z:=f0_98) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_99 : ℕ := hcLadderLots W5 5 l99 f0_99
+theorem c5_99 : Enclosed W5 46 M99 x5_99 :=
+  lot_enclosed (gs:=l99) (z:=f0_99) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_100 : ℕ := hcLadderLots W5 5 l100 f0_100
+theorem c5_100 : Enclosed W5 46 M100 x5_100 :=
+  lot_enclosed (gs:=l100) (z:=f0_100) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_101 : ℕ := hcLadderLots W5 5 l101 f0_101
+theorem c5_101 : Enclosed W5 46 M101 x5_101 :=
+  lot_enclosed (gs:=l101) (z:=f0_101) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_102 : ℕ := hcLadderLots W5 5 l102 f0_102
+theorem c5_102 : Enclosed W5 46 M102 x5_102 :=
+  lot_enclosed (gs:=l102) (z:=f0_102) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_103 : ℕ := hcLadderLots W5 5 l103 f0_103
+theorem c5_103 : Enclosed W5 46 M103 x5_103 :=
+  lot_enclosed (gs:=l103) (z:=f0_103) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_104 : ℕ := hcLadderLots W5 5 l104 f0_104
+theorem c5_104 : Enclosed W5 46 M104 x5_104 :=
+  lot_enclosed (gs:=l104) (z:=f0_104) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_105 : ℕ := hcLadderLots W5 5 l105 f0_105
+theorem c5_105 : Enclosed W5 46 M105 x5_105 :=
+  lot_enclosed (gs:=l105) (z:=f0_105) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_106 : ℕ := hcLadderLots W5 5 l106 f0_106
+theorem c5_106 : Enclosed W5 46 M106 x5_106 :=
+  lot_enclosed (gs:=l106) (z:=f0_106) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+noncomputable def x5_107 : ℕ := hcLadderLots W5 5 l107 f0_107
+theorem c5_107 : Enclosed W5 46 M107 x5_107 :=
+  lot_enclosed (gs:=l107) (z:=f0_107) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+end Honeycomb.XXZ.Charge.Cert.A2

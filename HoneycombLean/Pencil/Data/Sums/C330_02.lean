@@ -1,0 +1,223 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC330_02_0 : List ℕ := [8563440967, 9923931463, 9981144386, 10547535175, 11620547911, 6527786311, 7888596295, 7945809218, 8566586695, 9927077191]
+noncomputable def SC330_02_0 : ℕ := hcSortRow 15 IC330_02_0
+theorem AC330_02_0 : Good localData 408715389764363100293 IC330_02_0 SC330_02_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_1 : List ℕ := [9984290114, 10550680903, 11623693639, 6530932039, 7891742023, 7948954946, 8569732423, 9930222919, 9987435842, 10553826631]
+noncomputable def SC330_02_1 : ℕ := hcSortRow 15 IC330_02_1
+theorem AC330_02_1 : Good localData 408715389764363100293 IC330_02_1 SC330_02_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_2 : List ℕ := [11626839367, 6534077767, 7894887751, 7952100674, 8572878151, 9933368647, 9990581570, 11629985095, 7898033479, 7955246402]
+noncomputable def SC330_02_2 : ℕ := hcSortRow 15 IC330_02_2
+theorem AC330_02_2 : Good localData 408715389764363100293 IC330_02_2 SC330_02_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_3 : List ℕ := [9936514375, 9993727298, 7901179207, 7958392130, 9939660103, 9996873026, 7904324935, 7961537858, 9942805831, 10000018754]
+noncomputable def SC330_02_3 : ℕ := hcSortRow 15 IC330_02_3
+theorem AC330_02_3 : Good localData 408715389764363100293 IC330_02_3 SC330_02_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_4 : List ℕ := [7907470663, 7964683586, 9945951559, 10003164482, 7910616391, 7967829314, 9949097287, 10006310210, 7913762119, 7970975042]
+noncomputable def SC330_02_4 : ℕ := hcSortRow 15 IC330_02_4
+theorem AC330_02_4 : Good localData 408715389764363100293 IC330_02_4 SC330_02_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_5 : List ℕ := [9952243015, 10009455938, 7974120770, 10012601666, 17668234567, 17725852994, 17836309832, 19706162503, 19763780930, 19820723528, 17671380295, 17728998722, 17839455560, 19709308231, 19766926658, 19823869256, 17674526023, 17732144450, 17842601288, 19712453959, 19770072386, 19827014984, 17677671751, 17735290178, 17845747016, 19715599687, 19773218114, 19830160712, 17680817479, 17738435906, 17848892744, 19718745415, 19776363842, 19833306440, 17683963207, 17741581634, 17852038472, 19721891143, 19779509570, 19836452168, 17687108935, 17744727362, 17855184200, 19725036871]
+noncomputable def SC330_02_5 : ℕ := hcSortRow 15 IC330_02_5
+theorem AC330_02_5 : Good localData 408715389764363100293 IC330_02_5 SC330_02_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_6 : List ℕ := [19782655298, 19839597896, 17747873090, 17858329928, 19785801026, 19842743624, 17861475656, 19845889352, 17864621384, 6512535760, 7873345744, 7929157837, 8551336144, 9911826640, 9967638733, 10588907728, 11608443088, 6515681488]
+noncomputable def SC330_02_6 : ℕ := hcSortRow 15 IC330_02_6
+theorem AC330_02_6 : Good localData 408715389764363100293 IC330_02_6 SC330_02_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_7 : List ℕ := [7876491472, 7932303565, 8554481872, 9914972368, 9970784461, 10592053456, 11611588816, 6518827216, 7879637200, 7935449293]
+noncomputable def SC330_02_7 : ℕ := hcSortRow 15 IC330_02_7
+theorem AC330_02_7 : Good localData 408715389764363100293 IC330_02_7 SC330_02_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_8 : List ℕ := [8557627600, 9918118096, 9973930189, 10595199184, 11614734544, 6521972944, 7882782928, 7938595021, 8560773328, 9921263824]
+noncomputable def SC330_02_8 : ℕ := hcSortRow 15 IC330_02_8
+theorem AC330_02_8 : Good localData 408715389764363100293 IC330_02_8 SC330_02_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_9 : List ℕ := [9977075917, 10598344912, 11617880272, 6525118672, 7885928656, 7941740749, 8563919056, 9924409552, 9980221645, 10601490640]
+noncomputable def SC330_02_9 : ℕ := hcSortRow 15 IC330_02_9
+theorem AC330_02_9 : Good localData 408715389764363100293 IC330_02_9 SC330_02_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_10 : List ℕ := [11621026000, 6528264400, 7889074384, 7944886477, 8567064784, 9927555280, 9983367373, 10604636368, 11624171728, 6531410128]
+noncomputable def SC330_02_10 : ℕ := hcSortRow 15 IC330_02_10
+theorem AC330_02_10 : Good localData 408715389764363100293 IC330_02_10 SC330_02_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_11 : List ℕ := [7892220112, 7948032205, 8570210512, 9930701008, 9986513101, 10607782096, 11627317456, 6534555856, 7895365840, 7951177933]
+noncomputable def SC330_02_11 : ℕ := hcSortRow 15 IC330_02_11
+theorem AC330_02_11 : Good localData 408715389764363100293 IC330_02_11 SC330_02_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_12 : List ℕ := [8573356240, 9933846736, 9989658829, 10610927824, 11630463184, 7898511568, 7954323661, 9936992464, 9992804557, 7901657296]
+noncomputable def SC330_02_12 : ℕ := hcSortRow 15 IC330_02_12
+theorem AC330_02_12 : Good localData 408715389764363100293 IC330_02_12 SC330_02_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_13 : List ℕ := [7957469389, 9940138192, 9995950285, 7904803024, 7960615117, 9943283920, 9999096013, 7907948752, 7963760845, 9946429648]
+noncomputable def SC330_02_13 : ℕ := hcSortRow 15 IC330_02_13
+theorem AC330_02_13 : Good localData 408715389764363100293 IC330_02_13 SC330_02_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_14 : List ℕ := [10002241741, 7911094480, 7966906573, 9949575376, 10005387469, 7914240208, 7970052301, 9952721104, 10008533197, 7973198029]
+noncomputable def SC330_02_14 : ℕ := hcSortRow 15 IC330_02_14
+theorem AC330_02_14 : Good localData 408715389764363100293 IC330_02_14 SC330_02_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_15 : List ℕ := [10011678925, 17668712656, 17724524749, 19706640592, 19762452685, 17671858384, 17727670477, 19709786320, 19765598413, 17675004112, 17730816205, 19712932048, 19768744141, 17678149840, 17733961933, 19716077776, 19771889869, 17681295568, 17737107661, 19719223504, 19775035597, 17684441296, 17740253389, 19722369232, 19778181325, 17687587024, 17743399117, 19725514960, 19781327053, 17746544845, 19784472781, 6570031701, 8043571797, 8097491532, 8608832085]
+noncomputable def SC330_02_15 : ℕ := hcSortRow 15 IC330_02_15
+theorem AC330_02_15 : Good localData 408715389764363100293 IC330_02_15 SC330_02_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_16 : List ℕ := [10082052693, 10135972428, 10646305365, 11665840725, 6573177429, 8046717525, 8100637260, 8611977813, 10085198421, 10139118156]
+noncomputable def SC330_02_16 : ℕ := hcSortRow 15 IC330_02_16
+theorem AC330_02_16 : Good localData 408715389764363100293 IC330_02_16 SC330_02_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_17 : List ℕ := [10649451093, 11668986453, 6576323157, 8049863253, 8103782988, 8615123541, 10088344149, 10142263884, 10652596821, 11672132181]
+noncomputable def SC330_02_17 : ℕ := hcSortRow 15 IC330_02_17
+theorem AC330_02_17 : Good localData 408715389764363100293 IC330_02_17 SC330_02_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_18 : List ℕ := [6579468885, 8053008981, 8106928716, 8618269269, 10091489877, 10145409612, 10655742549, 11675277909, 6582614613, 8056154709]
+noncomputable def SC330_02_18 : ℕ := hcSortRow 15 IC330_02_18
+theorem AC330_02_18 : Good localData 408715389764363100293 IC330_02_18 SC330_02_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_19 : List ℕ := [8110074444, 8621414997, 10094635605, 10148555340, 10658888277, 11678423637, 6585760341, 8059300437, 8113220172, 8624560725]
+noncomputable def SC330_02_19 : ℕ := hcSortRow 15 IC330_02_19
+theorem AC330_02_19 : Good localData 408715389764363100293 IC330_02_19 SC330_02_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02_20 : List ℕ := [10097781333, 10151701068, 10662034005, 11681569365, 6588906069, 8062446165, 8116365900, 8627706453, 10100927061, 10154846796]
+noncomputable def SC330_02_20 : ℕ := hcSortRow 15 IC330_02_20
+theorem AC330_02_20 : Good localData 408715389764363100293 IC330_02_20 SC330_02_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC330_02aaa : List ℕ := IC330_02_0 ++ IC330_02_1
+noncomputable def SC330_02aaa : ℕ := hcSortJoin SC330_02_0 SC330_02_1
+theorem AC330_02aaa : Good localData 408715389764363100293 IC330_02aaa SC330_02aaa :=
+  Net.plus AC330_02_0 AC330_02_1 (by decide +kernel)
+
+def IC330_02aabb : List ℕ := IC330_02_3 ++ IC330_02_4
+noncomputable def SC330_02aabb : ℕ := hcSortJoin SC330_02_3 SC330_02_4
+theorem AC330_02aabb : Good localData 408715389764363100293 IC330_02aabb SC330_02aabb :=
+  Net.plus AC330_02_3 AC330_02_4 (by decide +kernel)
+
+def IC330_02aab : List ℕ := IC330_02_2 ++ IC330_02aabb
+noncomputable def SC330_02aab : ℕ := hcSortJoin SC330_02_2 SC330_02aabb
+theorem AC330_02aab : Good localData 408715389764363100293 IC330_02aab SC330_02aab :=
+  Net.plus AC330_02_2 AC330_02aabb (by decide +kernel)
+
+def IC330_02aa : List ℕ := IC330_02aaa ++ IC330_02aab
+noncomputable def SC330_02aa : ℕ := hcSortJoin SC330_02aaa SC330_02aab
+theorem AC330_02aa : Good localData 408715389764363100293 IC330_02aa SC330_02aa :=
+  Net.plus AC330_02aaa AC330_02aab (by decide +kernel)
+
+def IC330_02aba : List ℕ := IC330_02_5 ++ IC330_02_6
+noncomputable def SC330_02aba : ℕ := hcSortJoin SC330_02_5 SC330_02_6
+theorem AC330_02aba : Good localData 408715389764363100293 IC330_02aba SC330_02aba :=
+  Net.plus AC330_02_5 AC330_02_6 (by decide +kernel)
+
+def IC330_02abbb : List ℕ := IC330_02_8 ++ IC330_02_9
+noncomputable def SC330_02abbb : ℕ := hcSortJoin SC330_02_8 SC330_02_9
+theorem AC330_02abbb : Good localData 408715389764363100293 IC330_02abbb SC330_02abbb :=
+  Net.plus AC330_02_8 AC330_02_9 (by decide +kernel)
+
+def IC330_02abb : List ℕ := IC330_02_7 ++ IC330_02abbb
+noncomputable def SC330_02abb : ℕ := hcSortJoin SC330_02_7 SC330_02abbb
+theorem AC330_02abb : Good localData 408715389764363100293 IC330_02abb SC330_02abb :=
+  Net.plus AC330_02_7 AC330_02abbb (by decide +kernel)
+
+def IC330_02ab : List ℕ := IC330_02aba ++ IC330_02abb
+noncomputable def SC330_02ab : ℕ := hcSortJoin SC330_02aba SC330_02abb
+theorem AC330_02ab : Good localData 408715389764363100293 IC330_02ab SC330_02ab :=
+  Net.plus AC330_02aba AC330_02abb (by decide +kernel)
+
+def IC330_02a : List ℕ := IC330_02aa ++ IC330_02ab
+noncomputable def SC330_02a : ℕ := hcSortJoin SC330_02aa SC330_02ab
+theorem AC330_02a : Good localData 408715389764363100293 IC330_02a SC330_02a :=
+  Net.plus AC330_02aa AC330_02ab (by decide +kernel)
+
+def IC330_02baa : List ℕ := IC330_02_10 ++ IC330_02_11
+noncomputable def SC330_02baa : ℕ := hcSortJoin SC330_02_10 SC330_02_11
+theorem AC330_02baa : Good localData 408715389764363100293 IC330_02baa SC330_02baa :=
+  Net.plus AC330_02_10 AC330_02_11 (by decide +kernel)
+
+def IC330_02babb : List ℕ := IC330_02_13 ++ IC330_02_14
+noncomputable def SC330_02babb : ℕ := hcSortJoin SC330_02_13 SC330_02_14
+theorem AC330_02babb : Good localData 408715389764363100293 IC330_02babb SC330_02babb :=
+  Net.plus AC330_02_13 AC330_02_14 (by decide +kernel)
+
+def IC330_02bab : List ℕ := IC330_02_12 ++ IC330_02babb
+noncomputable def SC330_02bab : ℕ := hcSortJoin SC330_02_12 SC330_02babb
+theorem AC330_02bab : Good localData 408715389764363100293 IC330_02bab SC330_02bab :=
+  Net.plus AC330_02_12 AC330_02babb (by decide +kernel)
+
+def IC330_02ba : List ℕ := IC330_02baa ++ IC330_02bab
+noncomputable def SC330_02ba : ℕ := hcSortJoin SC330_02baa SC330_02bab
+theorem AC330_02ba : Good localData 408715389764363100293 IC330_02ba SC330_02ba :=
+  Net.plus AC330_02baa AC330_02bab (by decide +kernel)
+
+def IC330_02bbab : List ℕ := IC330_02_16 ++ IC330_02_17
+noncomputable def SC330_02bbab : ℕ := hcSortJoin SC330_02_16 SC330_02_17
+theorem AC330_02bbab : Good localData 408715389764363100293 IC330_02bbab SC330_02bbab :=
+  Net.plus AC330_02_16 AC330_02_17 (by decide +kernel)
+
+def IC330_02bba : List ℕ := IC330_02_15 ++ IC330_02bbab
+noncomputable def SC330_02bba : ℕ := hcSortJoin SC330_02_15 SC330_02bbab
+theorem AC330_02bba : Good localData 408715389764363100293 IC330_02bba SC330_02bba :=
+  Net.plus AC330_02_15 AC330_02bbab (by decide +kernel)
+
+def IC330_02bbbb : List ℕ := IC330_02_19 ++ IC330_02_20
+noncomputable def SC330_02bbbb : ℕ := hcSortJoin SC330_02_19 SC330_02_20
+theorem AC330_02bbbb : Good localData 408715389764363100293 IC330_02bbbb SC330_02bbbb :=
+  Net.plus AC330_02_19 AC330_02_20 (by decide +kernel)
+
+def IC330_02bbb : List ℕ := IC330_02_18 ++ IC330_02bbbb
+noncomputable def SC330_02bbb : ℕ := hcSortJoin SC330_02_18 SC330_02bbbb
+theorem AC330_02bbb : Good localData 408715389764363100293 IC330_02bbb SC330_02bbb :=
+  Net.plus AC330_02_18 AC330_02bbbb (by decide +kernel)
+
+def IC330_02bb : List ℕ := IC330_02bba ++ IC330_02bbb
+noncomputable def SC330_02bb : ℕ := hcSortJoin SC330_02bba SC330_02bbb
+theorem AC330_02bb : Good localData 408715389764363100293 IC330_02bb SC330_02bb :=
+  Net.plus AC330_02bba AC330_02bbb (by decide +kernel)
+
+def IC330_02b : List ℕ := IC330_02ba ++ IC330_02bb
+noncomputable def SC330_02b : ℕ := hcSortJoin SC330_02ba SC330_02bb
+theorem AC330_02b : Good localData 408715389764363100293 IC330_02b SC330_02b :=
+  Net.plus AC330_02ba AC330_02bb (by decide +kernel)
+
+def IC330_02 : List ℕ := IC330_02a ++ IC330_02b
+noncomputable def SC330_02 : ℕ := hcSortJoin SC330_02a SC330_02b
+theorem AC330_02 : Good localData 408715389764363100293 IC330_02 SC330_02 :=
+  Net.plus AC330_02a AC330_02b (by decide +kernel)
+
+def MC330_02 : ℕ := hcMask [IC330_02_0, IC330_02_1, IC330_02_2, IC330_02_3, IC330_02_4, IC330_02_5, IC330_02_6, IC330_02_7, IC330_02_8, IC330_02_9, IC330_02_10, IC330_02_11, IC330_02_12, IC330_02_13, IC330_02_14, IC330_02_15, IC330_02_16, IC330_02_17, IC330_02_18, IC330_02_19, IC330_02_20]
+theorem FC330_02 : flags IC330_02 = MC330_02 := by decide +kernel
+theorem NC330_02 : IC330_02.length = 277 := by decide +kernel
+
+end Honeycomb.Pencil.Large

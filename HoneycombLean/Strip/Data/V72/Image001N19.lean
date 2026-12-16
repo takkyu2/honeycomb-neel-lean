@@ -1,0 +1,30 @@
+module
+
+public import HoneycombLean.Inset.MiddleLoad
+public import HoneycombLean.Strip.Data.V72.PortPrice
+public import HoneycombLean.Strip.Data.V72.Grid001
+public import HoneycombLean.Strip.Data.V72.MapU0
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V72
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option Elab.async false
+set_option exponentiation.threshold 4194304
+
+noncomputable def Entry001N19 : Rows := middleFlatReorder Grid001 19
+theorem Entry001N19_order : Middle.reshuffle Grid001 19 = Entry001N19 := by decide +kernel
+
+noncomputable def Image001N19 : Rows := middlePiece 96 52 96 MapU0Sum Entry001N19 MapU0V
+theorem Image001N19_checked : Middle.checkPiece 96 52 96 MapU0Sum Entry001N19 MapU0V Image001N19 = true := by decide +kernel
+
+noncomputable def Image001N19Tag : Rows := middlePack 96 Image001N19
+noncomputable def Image001N19Sum : ℕ := shortBias 160 Image001N19Tag
+theorem Image001N19_packed : Middle.projectPack 96 Image001N19 = (Image001N19Tag,Image001N19Sum) := by decide +kernel
+
+end Honeycomb.Strip.Data.V72

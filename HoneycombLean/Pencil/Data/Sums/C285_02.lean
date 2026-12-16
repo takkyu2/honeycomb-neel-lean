@@ -1,0 +1,233 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC285_02_0 : List ℕ := [8559754567, 9919876423, 9977740610, 10543885639, 11563420999, 6470622535, 7884541255, 7942405442, 8562900295, 9923022151]
+noncomputable def SC285_02_0 : ℕ := hcSortRow 15 IC285_02_0
+theorem AC285_02_0 : Good localData 407580344119666417797 IC285_02_0 SC285_02_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_1 : List ℕ := [9980886338, 10547031367, 11566566727, 6473768263, 7887686983, 7945551170, 8566046023, 9926167879, 9984032066, 10550177095]
+noncomputable def SC285_02_1 : ℕ := hcSortRow 15 IC285_02_1
+theorem AC285_02_1 : Good localData 407580344119666417797 IC285_02_1 SC285_02_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_2 : List ℕ := [11569712455, 6476913991, 7890832711, 7948696898, 8569191751, 9929313607, 9987177794, 10553322823, 11572858183, 7893978439]
+noncomputable def SC285_02_2 : ℕ := hcSortRow 15 IC285_02_2
+theorem AC285_02_2 : Good localData 407580344119666417797 IC285_02_2 SC285_02_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_3 : List ℕ := [7951842626, 8572337479, 9932459335, 9990323522, 7897124167, 7954988354, 9935605063, 9993469250, 7900269895, 7958134082]
+noncomputable def SC285_02_3 : ℕ := hcSortRow 15 IC285_02_3
+theorem AC285_02_3 : Good localData 407580344119666417797 IC285_02_3 SC285_02_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_4 : List ℕ := [9938750791, 9996614978, 7903415623, 7961279810, 9941896519, 9999760706, 7906561351, 7964425538, 9945042247, 10002906434]
+noncomputable def SC285_02_4 : ℕ := hcSortRow 15 IC285_02_4
+theorem AC285_02_4 : Good localData 407580344119666417797 IC285_02_4 SC285_02_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_5 : List ℕ := [7909707079, 7967571266, 9948187975, 10006052162, 7912852807, 7970716994, 9951333703, 10009197890, 7973862722, 10012343618, 17667325255, 17725484354, 17725545800, 19705290055]
+noncomputable def SC285_02_5 : ℕ := hcSortRow 15 IC285_02_5
+theorem AC285_02_5 : Good localData 407580344119666417797 IC285_02_5 SC285_02_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_6 : List ℕ := [19763412290, 19763473736, 17670470983, 17728630082, 17728691528, 19708435783, 19766558018, 19766619464, 17673616711, 17731775810, 17731837256, 19711581511, 19769703746, 19769765192, 17676762439, 17734921538, 17734982984, 19714727239, 19772849474, 19772910920, 17679908167, 17738067266, 17738128712, 19717872967, 19775995202, 19776056648, 17683053895, 17741212994, 17741274440, 19721018695, 19779140930, 19779202376, 17686199623, 17744358722, 17744420168, 19724164423, 19782286658, 19782348104, 17747504450, 17747565896, 19785432386, 19785493832, 6514280656, 7984883920, 7985252557]
+noncomputable def SC285_02_6 : ℕ := hcSortRow 15 IC285_02_6
+theorem AC285_02_6 : Good localData 407580344119666417797 IC285_02_6 SC285_02_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_7 : List ℕ := [8553081040, 10023364816, 10023733453, 10590615760, 11610151120, 6517426384, 7988029648, 7988398285, 8556226768, 10026510544]
+noncomputable def SC285_02_7 : ℕ := hcSortRow 15 IC285_02_7
+theorem AC285_02_7 : Good localData 407580344119666417797 IC285_02_7 SC285_02_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_8 : List ℕ := [10026879181, 10593761488, 11613296848, 6520572112, 7991175376, 7991544013, 8559372496, 10029656272, 10030024909, 10596907216]
+noncomputable def SC285_02_8 : ℕ := hcSortRow 15 IC285_02_8
+theorem AC285_02_8 : Good localData 407580344119666417797 IC285_02_8 SC285_02_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_9 : List ℕ := [11616442576, 6523717840, 7994321104, 7994689741, 8562518224, 10032802000, 10033170637, 10600052944, 11619588304, 6526863568]
+noncomputable def SC285_02_9 : ℕ := hcSortRow 15 IC285_02_9
+theorem AC285_02_9 : Good localData 407580344119666417797 IC285_02_9 SC285_02_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_10 : List ℕ := [7997466832, 7997835469, 8565663952, 10035947728, 10036316365, 10603198672, 11622734032, 6530009296, 8000612560, 8000981197]
+noncomputable def SC285_02_10 : ℕ := hcSortRow 15 IC285_02_10
+theorem AC285_02_10 : Good localData 407580344119666417797 IC285_02_10 SC285_02_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_11 : List ℕ := [8568809680, 10039093456, 10039462093, 10606344400, 11625879760, 6533155024, 8003758288, 8004126925, 8571955408, 10042239184]
+noncomputable def SC285_02_11 : ℕ := hcSortRow 15 IC285_02_11
+theorem AC285_02_11 : Good localData 407580344119666417797 IC285_02_11 SC285_02_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_12 : List ℕ := [10042607821, 10609490128, 11629025488, 6536300752, 8006904016, 8007272653, 8575101136, 10045384912, 10045753549, 10612635856]
+noncomputable def SC285_02_12 : ℕ := hcSortRow 15 IC285_02_12
+theorem AC285_02_12 : Good localData 407580344119666417797 IC285_02_12 SC285_02_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_13 : List ℕ := [11632171216, 8010049744, 8010418381, 10048530640, 10048899277, 8013195472, 8013564109, 10051676368, 10052045005, 8016341200]
+noncomputable def SC285_02_13 : ℕ := hcSortRow 15 IC285_02_13
+theorem AC285_02_13 : Good localData 407580344119666417797 IC285_02_13 SC285_02_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_14 : List ℕ := [8016709837, 10054822096, 10055190733, 8019486928, 8019855565, 10057967824, 10058336461, 8022632656, 8023001293, 10061113552]
+noncomputable def SC285_02_14 : ℕ := hcSortRow 15 IC285_02_14
+theorem AC285_02_14 : Good localData 407580344119666417797 IC285_02_14 SC285_02_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_15 : List ℕ := [10061482189, 8025778384, 8026147021, 10064259280, 10064627917, 8028924112, 8029292749, 10067405008, 10067773645, 8032069840]
+noncomputable def SC285_02_15 : ℕ := hcSortRow 15 IC285_02_15
+theorem AC285_02_15 : Good localData 407580344119666417797 IC285_02_15 SC285_02_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_16 : List ℕ := [8032438477, 10070550736, 10070919373, 17780361424, 17780730061, 19818252496, 19818621133, 17783507152, 17783875789, 19821398224, 19821766861, 17786652880, 17787021517, 19824543952, 19824912589, 17789798608, 17790167245, 19827689680, 19828058317, 17792944336, 17793312973, 19830835408, 19831204045, 17796090064, 17796458701, 19833981136, 19834349773, 17799235792, 17799604429, 19837126864, 19837495501, 17802381520, 17802750157, 19840272592, 19840641229, 17805527248, 17805895885, 19843418320, 19843786957, 6570117717]
+noncomputable def SC285_02_16 : ℕ := hcSortRow 15 IC285_02_16
+theorem AC285_02_16 : Good localData 407580344119666417797 IC285_02_16 SC285_02_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_17 : List ℕ := [8097196629, 8097380940, 8608918101, 10135677525, 10135861836, 10646354517, 11665889877, 6573263445, 8100342357, 8100526668]
+noncomputable def SC285_02_17 : ℕ := hcSortRow 15 IC285_02_17
+theorem AC285_02_17 : Good localData 407580344119666417797 IC285_02_17 SC285_02_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_18 : List ℕ := [8612063829, 10138823253, 10139007564, 10649500245, 11669035605, 6576409173, 8103488085, 8103672396, 8615209557, 10141968981]
+noncomputable def SC285_02_18 : ℕ := hcSortRow 15 IC285_02_18
+theorem AC285_02_18 : Good localData 407580344119666417797 IC285_02_18 SC285_02_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_19 : List ℕ := [10142153292, 10652645973, 11672181333, 6579554901, 8106633813, 8106818124, 8618355285, 10145114709, 10145299020, 10655791701]
+noncomputable def SC285_02_19 : ℕ := hcSortRow 15 IC285_02_19
+theorem AC285_02_19 : Good localData 407580344119666417797 IC285_02_19 SC285_02_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_20 : List ℕ := [11675327061, 6582700629, 8109779541, 8109963852, 8621501013, 10148260437, 10148444748, 10658937429, 11678472789, 6585846357]
+noncomputable def SC285_02_20 : ℕ := hcSortRow 15 IC285_02_20
+theorem AC285_02_20 : Good localData 407580344119666417797 IC285_02_20 SC285_02_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02_21 : List ℕ := [8112925269, 8113109580, 8624646741, 10151406165, 10151590476, 10662083157, 11681618517, 6588992085, 8116070997, 8116255308]
+noncomputable def SC285_02_21 : ℕ := hcSortRow 15 IC285_02_21
+theorem AC285_02_21 : Good localData 407580344119666417797 IC285_02_21 SC285_02_21 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC285_02aaa : List ℕ := IC285_02_0 ++ IC285_02_1
+noncomputable def SC285_02aaa : ℕ := hcSortJoin SC285_02_0 SC285_02_1
+theorem AC285_02aaa : Good localData 407580344119666417797 IC285_02aaa SC285_02aaa :=
+  Net.plus AC285_02_0 AC285_02_1 (by decide +kernel)
+
+def IC285_02aabb : List ℕ := IC285_02_3 ++ IC285_02_4
+noncomputable def SC285_02aabb : ℕ := hcSortJoin SC285_02_3 SC285_02_4
+theorem AC285_02aabb : Good localData 407580344119666417797 IC285_02aabb SC285_02aabb :=
+  Net.plus AC285_02_3 AC285_02_4 (by decide +kernel)
+
+def IC285_02aab : List ℕ := IC285_02_2 ++ IC285_02aabb
+noncomputable def SC285_02aab : ℕ := hcSortJoin SC285_02_2 SC285_02aabb
+theorem AC285_02aab : Good localData 407580344119666417797 IC285_02aab SC285_02aab :=
+  Net.plus AC285_02_2 AC285_02aabb (by decide +kernel)
+
+def IC285_02aa : List ℕ := IC285_02aaa ++ IC285_02aab
+noncomputable def SC285_02aa : ℕ := hcSortJoin SC285_02aaa SC285_02aab
+theorem AC285_02aa : Good localData 407580344119666417797 IC285_02aa SC285_02aa :=
+  Net.plus AC285_02aaa AC285_02aab (by decide +kernel)
+
+def IC285_02abab : List ℕ := IC285_02_6 ++ IC285_02_7
+noncomputable def SC285_02abab : ℕ := hcSortJoin SC285_02_6 SC285_02_7
+theorem AC285_02abab : Good localData 407580344119666417797 IC285_02abab SC285_02abab :=
+  Net.plus AC285_02_6 AC285_02_7 (by decide +kernel)
+
+def IC285_02aba : List ℕ := IC285_02_5 ++ IC285_02abab
+noncomputable def SC285_02aba : ℕ := hcSortJoin SC285_02_5 SC285_02abab
+theorem AC285_02aba : Good localData 407580344119666417797 IC285_02aba SC285_02aba :=
+  Net.plus AC285_02_5 AC285_02abab (by decide +kernel)
+
+def IC285_02abbb : List ℕ := IC285_02_9 ++ IC285_02_10
+noncomputable def SC285_02abbb : ℕ := hcSortJoin SC285_02_9 SC285_02_10
+theorem AC285_02abbb : Good localData 407580344119666417797 IC285_02abbb SC285_02abbb :=
+  Net.plus AC285_02_9 AC285_02_10 (by decide +kernel)
+
+def IC285_02abb : List ℕ := IC285_02_8 ++ IC285_02abbb
+noncomputable def SC285_02abb : ℕ := hcSortJoin SC285_02_8 SC285_02abbb
+theorem AC285_02abb : Good localData 407580344119666417797 IC285_02abb SC285_02abb :=
+  Net.plus AC285_02_8 AC285_02abbb (by decide +kernel)
+
+def IC285_02ab : List ℕ := IC285_02aba ++ IC285_02abb
+noncomputable def SC285_02ab : ℕ := hcSortJoin SC285_02aba SC285_02abb
+theorem AC285_02ab : Good localData 407580344119666417797 IC285_02ab SC285_02ab :=
+  Net.plus AC285_02aba AC285_02abb (by decide +kernel)
+
+def IC285_02a : List ℕ := IC285_02aa ++ IC285_02ab
+noncomputable def SC285_02a : ℕ := hcSortJoin SC285_02aa SC285_02ab
+theorem AC285_02a : Good localData 407580344119666417797 IC285_02a SC285_02a :=
+  Net.plus AC285_02aa AC285_02ab (by decide +kernel)
+
+def IC285_02baa : List ℕ := IC285_02_11 ++ IC285_02_12
+noncomputable def SC285_02baa : ℕ := hcSortJoin SC285_02_11 SC285_02_12
+theorem AC285_02baa : Good localData 407580344119666417797 IC285_02baa SC285_02baa :=
+  Net.plus AC285_02_11 AC285_02_12 (by decide +kernel)
+
+def IC285_02babb : List ℕ := IC285_02_14 ++ IC285_02_15
+noncomputable def SC285_02babb : ℕ := hcSortJoin SC285_02_14 SC285_02_15
+theorem AC285_02babb : Good localData 407580344119666417797 IC285_02babb SC285_02babb :=
+  Net.plus AC285_02_14 AC285_02_15 (by decide +kernel)
+
+def IC285_02bab : List ℕ := IC285_02_13 ++ IC285_02babb
+noncomputable def SC285_02bab : ℕ := hcSortJoin SC285_02_13 SC285_02babb
+theorem AC285_02bab : Good localData 407580344119666417797 IC285_02bab SC285_02bab :=
+  Net.plus AC285_02_13 AC285_02babb (by decide +kernel)
+
+def IC285_02ba : List ℕ := IC285_02baa ++ IC285_02bab
+noncomputable def SC285_02ba : ℕ := hcSortJoin SC285_02baa SC285_02bab
+theorem AC285_02ba : Good localData 407580344119666417797 IC285_02ba SC285_02ba :=
+  Net.plus AC285_02baa AC285_02bab (by decide +kernel)
+
+def IC285_02bbab : List ℕ := IC285_02_17 ++ IC285_02_18
+noncomputable def SC285_02bbab : ℕ := hcSortJoin SC285_02_17 SC285_02_18
+theorem AC285_02bbab : Good localData 407580344119666417797 IC285_02bbab SC285_02bbab :=
+  Net.plus AC285_02_17 AC285_02_18 (by decide +kernel)
+
+def IC285_02bba : List ℕ := IC285_02_16 ++ IC285_02bbab
+noncomputable def SC285_02bba : ℕ := hcSortJoin SC285_02_16 SC285_02bbab
+theorem AC285_02bba : Good localData 407580344119666417797 IC285_02bba SC285_02bba :=
+  Net.plus AC285_02_16 AC285_02bbab (by decide +kernel)
+
+def IC285_02bbbb : List ℕ := IC285_02_20 ++ IC285_02_21
+noncomputable def SC285_02bbbb : ℕ := hcSortJoin SC285_02_20 SC285_02_21
+theorem AC285_02bbbb : Good localData 407580344119666417797 IC285_02bbbb SC285_02bbbb :=
+  Net.plus AC285_02_20 AC285_02_21 (by decide +kernel)
+
+def IC285_02bbb : List ℕ := IC285_02_19 ++ IC285_02bbbb
+noncomputable def SC285_02bbb : ℕ := hcSortJoin SC285_02_19 SC285_02bbbb
+theorem AC285_02bbb : Good localData 407580344119666417797 IC285_02bbb SC285_02bbb :=
+  Net.plus AC285_02_19 AC285_02bbbb (by decide +kernel)
+
+def IC285_02bb : List ℕ := IC285_02bba ++ IC285_02bbb
+noncomputable def SC285_02bb : ℕ := hcSortJoin SC285_02bba SC285_02bbb
+theorem AC285_02bb : Good localData 407580344119666417797 IC285_02bb SC285_02bb :=
+  Net.plus AC285_02bba AC285_02bbb (by decide +kernel)
+
+def IC285_02b : List ℕ := IC285_02ba ++ IC285_02bb
+noncomputable def SC285_02b : ℕ := hcSortJoin SC285_02ba SC285_02bb
+theorem AC285_02b : Good localData 407580344119666417797 IC285_02b SC285_02b :=
+  Net.plus AC285_02ba AC285_02bb (by decide +kernel)
+
+def IC285_02 : List ℕ := IC285_02a ++ IC285_02b
+noncomputable def SC285_02 : ℕ := hcSortJoin SC285_02a SC285_02b
+theorem AC285_02 : Good localData 407580344119666417797 IC285_02 SC285_02 :=
+  Net.plus AC285_02a AC285_02b (by decide +kernel)
+
+def MC285_02 : ℕ := hcMask [IC285_02_0, IC285_02_1, IC285_02_2, IC285_02_3, IC285_02_4, IC285_02_5, IC285_02_6, IC285_02_7, IC285_02_8, IC285_02_9, IC285_02_10, IC285_02_11, IC285_02_12, IC285_02_13, IC285_02_14, IC285_02_15, IC285_02_16, IC285_02_17, IC285_02_18, IC285_02_19, IC285_02_20, IC285_02_21]
+theorem FC285_02 : flags IC285_02 = MC285_02 := by decide +kernel
+theorem NC285_02 : IC285_02.length = 289 := by decide +kernel
+
+end Honeycomb.Pencil.Large

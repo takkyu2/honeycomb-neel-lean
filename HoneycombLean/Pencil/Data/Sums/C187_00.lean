@@ -1,0 +1,223 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC187_00_0 : List ℕ := [6457596860, 7871515580, 7928433593, 8496397244, 9909996476, 9966914489, 10534005692, 11553541052, 6460742588, 7874661308]
+noncomputable def SC187_00_0 : ℕ := hcSortRow 15 IC187_00_0
+theorem AC187_00_0 : Good localData 406427420399122784643 IC187_00_0 SC187_00_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_1 : List ℕ := [7931579321, 8499542972, 9913142204, 9970060217, 10537151420, 11556686780, 6463888316, 7877807036, 7934725049, 8502688700]
+noncomputable def SC187_00_1 : ℕ := hcSortRow 15 IC187_00_1
+theorem AC187_00_1 : Good localData 406427420399122784643 IC187_00_1 SC187_00_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_2 : List ℕ := [9916287932, 9973205945, 10540297148, 11559832508, 6467034044, 7880952764, 7937870777, 8505834428, 9919433660, 9976351673]
+noncomputable def SC187_00_2 : ℕ := hcSortRow 15 IC187_00_2
+theorem AC187_00_2 : Good localData 406427420399122784643 IC187_00_2 SC187_00_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_3 : List ℕ := [10543442876, 11562978236, 6470179772, 7884098492, 7941016505, 8508980156, 9922579388, 9979497401, 10546588604, 11566123964]
+noncomputable def SC187_00_3 : ℕ := hcSortRow 15 IC187_00_3
+theorem AC187_00_3 : Good localData 406427420399122784643 IC187_00_3 SC187_00_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_4 : List ℕ := [6473325500, 7887244220, 7944162233, 8512125884, 9925725116, 9982643129, 10549734332, 11569269692, 6476471228, 7890389948]
+noncomputable def SC187_00_4 : ℕ := hcSortRow 15 IC187_00_4
+theorem AC187_00_4 : Good localData 406427420399122784643 IC187_00_4 SC187_00_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_5 : List ℕ := [7947307961, 8515271612, 9928870844, 9985788857, 10552880060, 11572415420, 7893535676, 7950453689, 9932016572, 9988934585]
+noncomputable def SC187_00_5 : ℕ := hcSortRow 15 IC187_00_5
+theorem AC187_00_5 : Good localData 406427420399122784643 IC187_00_5 SC187_00_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_6 : List ℕ := [7896681404, 7953599417, 9935162300, 9992080313, 7899827132, 7956745145, 9938308028, 9995226041, 7902972860, 7959890873]
+noncomputable def SC187_00_6 : ℕ := hcSortRow 15 IC187_00_6
+theorem AC187_00_6 : Good localData 406427420399122784643 IC187_00_6 SC187_00_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_7 : List ℕ := [9941453756, 9998371769, 7906118588, 7963036601, 9944599484, 10001517497, 7909264316, 7966182329, 9947745212, 10004663225]
+noncomputable def SC187_00_7 : ℕ := hcSortRow 15 IC187_00_7
+theorem AC187_00_7 : Good localData 406427420399122784643 IC187_00_7 SC187_00_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_8 : List ℕ := [7912410044, 7969328057, 9950890940, 10007808953, 7972473785, 10010954681, 17666882492, 17723800505, 19704847292, 19761728441, 17670028220, 17726946233, 19707993020, 19764874169, 17673173948, 17730091961, 19711138748, 19768019897, 17676319676, 17733237689, 19714284476, 19771165625, 17679465404, 17736383417, 19717430204, 19774311353, 17682611132, 17739529145, 19720575932, 19777457081, 17685756860, 17742674873, 19723721660, 19780602809]
+noncomputable def SC187_00_8 : ℕ := hcSortRow 15 IC187_00_8
+theorem AC187_00_8 : Good localData 406427420399122784643 IC187_00_8 SC187_00_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_9 : List ℕ := [17745820601, 19783748537, 6513408193, 7927695553, 7930202314, 8552208577, 9966176449, 9968683210, 10589780161, 11609315521, 6516553921, 7930841281]
+noncomputable def SC187_00_9 : ℕ := hcSortRow 15 IC187_00_9
+theorem AC187_00_9 : Good localData 406427420399122784643 IC187_00_9 SC187_00_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_10 : List ℕ := [7933348042, 8555354305, 9969322177, 9971828938, 10592925889, 11612461249, 6519699649, 7933987009, 7936493770, 8558500033]
+noncomputable def SC187_00_10 : ℕ := hcSortRow 15 IC187_00_10
+theorem AC187_00_10 : Good localData 406427420399122784643 IC187_00_10 SC187_00_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_11 : List ℕ := [9972467905, 9974974666, 10596071617, 11615606977, 6522845377, 7937132737, 7939639498, 8561645761, 9975613633, 9978120394]
+noncomputable def SC187_00_11 : ℕ := hcSortRow 15 IC187_00_11
+theorem AC187_00_11 : Good localData 406427420399122784643 IC187_00_11 SC187_00_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_12 : List ℕ := [10599217345, 11618752705, 6525991105, 7940278465, 7942785226, 8564791489, 9978759361, 9981266122, 10602363073, 11621898433]
+noncomputable def SC187_00_12 : ℕ := hcSortRow 15 IC187_00_12
+theorem AC187_00_12 : Good localData 406427420399122784643 IC187_00_12 SC187_00_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_13 : List ℕ := [6529136833, 7943424193, 7945930954, 8567937217, 9981905089, 9984411850, 10605508801, 11625044161, 6532282561, 7946569921]
+noncomputable def SC187_00_13 : ℕ := hcSortRow 15 IC187_00_13
+theorem AC187_00_13 : Good localData 406427420399122784643 IC187_00_13 SC187_00_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_14 : List ℕ := [7949076682, 8571082945, 9985050817, 9987557578, 10608654529, 11628189889, 6535428289, 7949715649, 7952222410, 8574228673]
+noncomputable def SC187_00_14 : ℕ := hcSortRow 15 IC187_00_14
+theorem AC187_00_14 : Good localData 406427420399122784643 IC187_00_14 SC187_00_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_15 : List ℕ := [9988196545, 9990703306, 10611800257, 11631335617, 7952861377, 7955368138, 9991342273, 9993849034, 7956007105, 7958513866]
+noncomputable def SC187_00_15 : ℕ := hcSortRow 15 IC187_00_15
+theorem AC187_00_15 : Good localData 406427420399122784643 IC187_00_15 SC187_00_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_16 : List ℕ := [9994488001, 9996994762, 7959152833, 7961659594, 9997633729, 10000140490, 7962298561, 7964805322, 10000779457, 10003286218]
+noncomputable def SC187_00_16 : ℕ := hcSortRow 15 IC187_00_16
+theorem AC187_00_16 : Good localData 406427420399122784643 IC187_00_16 SC187_00_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_17 : List ℕ := [7965444289, 7967951050, 10003925185, 10006431946, 7968590017, 7971096778, 10007070913, 10009577674, 7971735745, 7974242506]
+noncomputable def SC187_00_17 : ℕ := hcSortRow 15 IC187_00_17
+theorem AC187_00_17 : Good localData 406427420399122784643 IC187_00_17 SC187_00_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_18 : List ℕ := [10010216641, 10012723402, 17723062465, 17725974730, 17836284100, 19707513025, 19763902666, 19820697796, 17726208193, 17729120458, 17839429828, 19710658753, 19767048394, 19823843524, 17729353921, 17732266186, 17842575556, 19713804481, 19770194122, 19826989252, 17732499649, 17735411914, 17845721284, 19716950209, 19773339850, 19830134980, 17735645377, 17738557642, 17848867012, 19720095937, 19776485578, 19833280708, 17738791105, 17741703370, 17852012740, 19723241665, 19779631306, 19836426436, 17741936833, 17744849098, 17855158468, 19726387393, 19782777034, 19839572164, 17745082561, 17747994826, 17858304196, 19785922762, 19842717892, 17861449924, 19845863620, 17864595652]
+noncomputable def SC187_00_18 : ℕ := hcSortRow 15 IC187_00_18
+theorem AC187_00_18 : Good localData 406427420399122784643 IC187_00_18 SC187_00_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_19 : List ℕ := [6568544842, 7986666058, 8041212483, 8607345226, 10025146954, 10079693379, 10591402570, 11664415306, 6571690570, 7989811786]
+noncomputable def SC187_00_19 : ℕ := hcSortRow 15 IC187_00_19
+theorem AC187_00_19 : Good localData 406427420399122784643 IC187_00_19 SC187_00_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00_20 : List ℕ := [8044358211, 8610490954, 10028292682, 10082839107, 10594548298, 11667561034, 6574836298, 7992957514, 8047503939, 8613636682]
+noncomputable def SC187_00_20 : ℕ := hcSortRow 15 IC187_00_20
+theorem AC187_00_20 : Good localData 406427420399122784643 IC187_00_20 SC187_00_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC187_00aaa : List ℕ := IC187_00_0 ++ IC187_00_1
+noncomputable def SC187_00aaa : ℕ := hcSortJoin SC187_00_0 SC187_00_1
+theorem AC187_00aaa : Good localData 406427420399122784643 IC187_00aaa SC187_00aaa :=
+  Net.plus AC187_00_0 AC187_00_1 (by decide +kernel)
+
+def IC187_00aabb : List ℕ := IC187_00_3 ++ IC187_00_4
+noncomputable def SC187_00aabb : ℕ := hcSortJoin SC187_00_3 SC187_00_4
+theorem AC187_00aabb : Good localData 406427420399122784643 IC187_00aabb SC187_00aabb :=
+  Net.plus AC187_00_3 AC187_00_4 (by decide +kernel)
+
+def IC187_00aab : List ℕ := IC187_00_2 ++ IC187_00aabb
+noncomputable def SC187_00aab : ℕ := hcSortJoin SC187_00_2 SC187_00aabb
+theorem AC187_00aab : Good localData 406427420399122784643 IC187_00aab SC187_00aab :=
+  Net.plus AC187_00_2 AC187_00aabb (by decide +kernel)
+
+def IC187_00aa : List ℕ := IC187_00aaa ++ IC187_00aab
+noncomputable def SC187_00aa : ℕ := hcSortJoin SC187_00aaa SC187_00aab
+theorem AC187_00aa : Good localData 406427420399122784643 IC187_00aa SC187_00aa :=
+  Net.plus AC187_00aaa AC187_00aab (by decide +kernel)
+
+def IC187_00aba : List ℕ := IC187_00_5 ++ IC187_00_6
+noncomputable def SC187_00aba : ℕ := hcSortJoin SC187_00_5 SC187_00_6
+theorem AC187_00aba : Good localData 406427420399122784643 IC187_00aba SC187_00aba :=
+  Net.plus AC187_00_5 AC187_00_6 (by decide +kernel)
+
+def IC187_00abbb : List ℕ := IC187_00_8 ++ IC187_00_9
+noncomputable def SC187_00abbb : ℕ := hcSortJoin SC187_00_8 SC187_00_9
+theorem AC187_00abbb : Good localData 406427420399122784643 IC187_00abbb SC187_00abbb :=
+  Net.plus AC187_00_8 AC187_00_9 (by decide +kernel)
+
+def IC187_00abb : List ℕ := IC187_00_7 ++ IC187_00abbb
+noncomputable def SC187_00abb : ℕ := hcSortJoin SC187_00_7 SC187_00abbb
+theorem AC187_00abb : Good localData 406427420399122784643 IC187_00abb SC187_00abb :=
+  Net.plus AC187_00_7 AC187_00abbb (by decide +kernel)
+
+def IC187_00ab : List ℕ := IC187_00aba ++ IC187_00abb
+noncomputable def SC187_00ab : ℕ := hcSortJoin SC187_00aba SC187_00abb
+theorem AC187_00ab : Good localData 406427420399122784643 IC187_00ab SC187_00ab :=
+  Net.plus AC187_00aba AC187_00abb (by decide +kernel)
+
+def IC187_00a : List ℕ := IC187_00aa ++ IC187_00ab
+noncomputable def SC187_00a : ℕ := hcSortJoin SC187_00aa SC187_00ab
+theorem AC187_00a : Good localData 406427420399122784643 IC187_00a SC187_00a :=
+  Net.plus AC187_00aa AC187_00ab (by decide +kernel)
+
+def IC187_00baa : List ℕ := IC187_00_10 ++ IC187_00_11
+noncomputable def SC187_00baa : ℕ := hcSortJoin SC187_00_10 SC187_00_11
+theorem AC187_00baa : Good localData 406427420399122784643 IC187_00baa SC187_00baa :=
+  Net.plus AC187_00_10 AC187_00_11 (by decide +kernel)
+
+def IC187_00babb : List ℕ := IC187_00_13 ++ IC187_00_14
+noncomputable def SC187_00babb : ℕ := hcSortJoin SC187_00_13 SC187_00_14
+theorem AC187_00babb : Good localData 406427420399122784643 IC187_00babb SC187_00babb :=
+  Net.plus AC187_00_13 AC187_00_14 (by decide +kernel)
+
+def IC187_00bab : List ℕ := IC187_00_12 ++ IC187_00babb
+noncomputable def SC187_00bab : ℕ := hcSortJoin SC187_00_12 SC187_00babb
+theorem AC187_00bab : Good localData 406427420399122784643 IC187_00bab SC187_00bab :=
+  Net.plus AC187_00_12 AC187_00babb (by decide +kernel)
+
+def IC187_00ba : List ℕ := IC187_00baa ++ IC187_00bab
+noncomputable def SC187_00ba : ℕ := hcSortJoin SC187_00baa SC187_00bab
+theorem AC187_00ba : Good localData 406427420399122784643 IC187_00ba SC187_00ba :=
+  Net.plus AC187_00baa AC187_00bab (by decide +kernel)
+
+def IC187_00bbab : List ℕ := IC187_00_16 ++ IC187_00_17
+noncomputable def SC187_00bbab : ℕ := hcSortJoin SC187_00_16 SC187_00_17
+theorem AC187_00bbab : Good localData 406427420399122784643 IC187_00bbab SC187_00bbab :=
+  Net.plus AC187_00_16 AC187_00_17 (by decide +kernel)
+
+def IC187_00bba : List ℕ := IC187_00_15 ++ IC187_00bbab
+noncomputable def SC187_00bba : ℕ := hcSortJoin SC187_00_15 SC187_00bbab
+theorem AC187_00bba : Good localData 406427420399122784643 IC187_00bba SC187_00bba :=
+  Net.plus AC187_00_15 AC187_00bbab (by decide +kernel)
+
+def IC187_00bbbb : List ℕ := IC187_00_19 ++ IC187_00_20
+noncomputable def SC187_00bbbb : ℕ := hcSortJoin SC187_00_19 SC187_00_20
+theorem AC187_00bbbb : Good localData 406427420399122784643 IC187_00bbbb SC187_00bbbb :=
+  Net.plus AC187_00_19 AC187_00_20 (by decide +kernel)
+
+def IC187_00bbb : List ℕ := IC187_00_18 ++ IC187_00bbbb
+noncomputable def SC187_00bbb : ℕ := hcSortJoin SC187_00_18 SC187_00bbbb
+theorem AC187_00bbb : Good localData 406427420399122784643 IC187_00bbb SC187_00bbb :=
+  Net.plus AC187_00_18 AC187_00bbbb (by decide +kernel)
+
+def IC187_00bb : List ℕ := IC187_00bba ++ IC187_00bbb
+noncomputable def SC187_00bb : ℕ := hcSortJoin SC187_00bba SC187_00bbb
+theorem AC187_00bb : Good localData 406427420399122784643 IC187_00bb SC187_00bb :=
+  Net.plus AC187_00bba AC187_00bbb (by decide +kernel)
+
+def IC187_00b : List ℕ := IC187_00ba ++ IC187_00bb
+noncomputable def SC187_00b : ℕ := hcSortJoin SC187_00ba SC187_00bb
+theorem AC187_00b : Good localData 406427420399122784643 IC187_00b SC187_00b :=
+  Net.plus AC187_00ba AC187_00bb (by decide +kernel)
+
+def IC187_00 : List ℕ := IC187_00a ++ IC187_00b
+noncomputable def SC187_00 : ℕ := hcSortJoin SC187_00a SC187_00b
+theorem AC187_00 : Good localData 406427420399122784643 IC187_00 SC187_00 :=
+  Net.plus AC187_00a AC187_00b (by decide +kernel)
+
+def MC187_00 : ℕ := hcMask [IC187_00_0, IC187_00_1, IC187_00_2, IC187_00_3, IC187_00_4, IC187_00_5, IC187_00_6, IC187_00_7, IC187_00_8, IC187_00_9, IC187_00_10, IC187_00_11, IC187_00_12, IC187_00_13, IC187_00_14, IC187_00_15, IC187_00_16, IC187_00_17, IC187_00_18, IC187_00_19, IC187_00_20]
+theorem FC187_00 : flags IC187_00 = MC187_00 := by decide +kernel
+theorem NC187_00 : IC187_00.length = 278 := by decide +kernel
+
+end Honeycomb.Pencil.Large

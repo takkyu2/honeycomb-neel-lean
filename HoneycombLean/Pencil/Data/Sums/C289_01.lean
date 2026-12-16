@@ -1,0 +1,233 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC289_01_0 : List ℕ := [11560188097, 6467389633, 7881308353, 7939233988, 8559667393, 9919789249, 9977714884, 10543798465, 11563333825, 6470535361]
+noncomputable def SC289_01_0 : ℕ := hcSortRow 15 IC289_01_0
+theorem AC289_01_0 : Good localData 407580481558617809027 IC289_01_0 SC289_01_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_1 : List ℕ := [7884454081, 7942379716, 8562813121, 9922934977, 9980860612, 10546944193, 11566479553, 6473681089, 7887599809, 7945525444]
+noncomputable def SC289_01_1 : ℕ := hcSortRow 15 IC289_01_1
+theorem AC289_01_1 : Good localData 407580481558617809027 IC289_01_1 SC289_01_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_2 : List ℕ := [8565958849, 9926080705, 9984006340, 10550089921, 11569625281, 6476826817, 7890745537, 7948671172, 8569104577, 9929226433]
+noncomputable def SC289_01_2 : ℕ := hcSortRow 15 IC289_01_2
+theorem AC289_01_2 : Good localData 407580481558617809027 IC289_01_2 SC289_01_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_3 : List ℕ := [9987152068, 10553235649, 11572771009, 7893891265, 7951816900, 8572250305, 9932372161, 9990297796, 7897036993, 7954962628]
+noncomputable def SC289_01_3 : ℕ := hcSortRow 15 IC289_01_3
+theorem AC289_01_3 : Good localData 407580481558617809027 IC289_01_3 SC289_01_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_4 : List ℕ := [9935517889, 9993443524, 7900182721, 7958108356, 9938663617, 9996589252, 7903328449, 7961254084, 9941809345, 9999734980]
+noncomputable def SC289_01_4 : ℕ := hcSortRow 15 IC289_01_4
+theorem AC289_01_4 : Good localData 407580481558617809027 IC289_01_4 SC289_01_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_5 : List ℕ := [7906474177, 7964399812, 9944955073, 10002880708, 7909619905, 7967545540, 9948100801, 10006026436, 7912765633, 7970691268]
+noncomputable def SC289_01_5 : ℕ := hcSortRow 15 IC289_01_5
+theorem AC289_01_5 : Good localData 407580481558617809027 IC289_01_5 SC289_01_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_6 : List ℕ := [9951246529, 10009172164, 7973836996, 10012317892, 17667238081, 17725274308, 17782585546, 19705202881, 19763202244, 19820476618, 17670383809, 17728420036, 17785731274, 19708348609, 19766347972, 19823622346, 17673529537, 17731565764, 17788877002, 19711494337, 19769493700, 19826768074, 17676675265, 17734711492, 17792022730, 19714640065, 19772639428, 19829913802, 17679820993, 17737857220, 17795168458, 19717785793, 19775785156, 19833059530, 17682966721, 17741002948, 17798314186, 19720931521, 19778930884, 19836205258, 17686112449, 17744148676, 17801459914, 19724077249]
+noncomputable def SC289_01_6 : ℕ := hcSortRow 15 IC289_01_6
+theorem AC289_01_6 : Good localData 407580481558617809027 IC289_01_6 SC289_01_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_7 : List ℕ := [19782076612, 19839350986, 17747294404, 17804605642, 19785222340, 19842496714, 17807751370, 19845642442, 6569921096, 8042625608, 8097368645, 8608721480, 10081106504, 10135849541, 10646194760, 11665730120, 6573066824]
+noncomputable def SC289_01_7 : ℕ := hcSortRow 15 IC289_01_7
+theorem AC289_01_7 : Good localData 407580481558617809027 IC289_01_7 SC289_01_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_8 : List ℕ := [8045771336, 8100514373, 8611867208, 10084252232, 10138995269, 10649340488, 11668875848, 6576212552, 8048917064, 8103660101]
+noncomputable def SC289_01_8 : ℕ := hcSortRow 15 IC289_01_8
+theorem AC289_01_8 : Good localData 407580481558617809027 IC289_01_8 SC289_01_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_9 : List ℕ := [8615012936, 10087397960, 10142140997, 10652486216, 11672021576, 6579358280, 8052062792, 8106805829, 8618158664, 10090543688]
+noncomputable def SC289_01_9 : ℕ := hcSortRow 15 IC289_01_9
+theorem AC289_01_9 : Good localData 407580481558617809027 IC289_01_9 SC289_01_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_10 : List ℕ := [10145286725, 10655631944, 11675167304, 6582504008, 8055208520, 8109951557, 8621304392, 10093689416, 10148432453, 10658777672]
+noncomputable def SC289_01_10 : ℕ := hcSortRow 15 IC289_01_10
+theorem AC289_01_10 : Good localData 407580481558617809027 IC289_01_10 SC289_01_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_11 : List ℕ := [11678313032, 6585649736, 8058354248, 8113097285, 8624450120, 10096835144, 10151578181, 10661923400, 11681458760, 6588795464]
+noncomputable def SC289_01_11 : ℕ := hcSortRow 15 IC289_01_11
+theorem AC289_01_11 : Good localData 407580481558617809027 IC289_01_11 SC289_01_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_12 : List ℕ := [8061499976, 8116243013, 8627595848, 10099980872, 10154723909, 10665069128, 11684604488, 6591941192, 8064645704, 8119388741]
+noncomputable def SC289_01_12 : ℕ := hcSortRow 15 IC289_01_12
+theorem AC289_01_12 : Good localData 407580481558617809027 IC289_01_12 SC289_01_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_13 : List ℕ := [8630741576, 10103126600, 10157869637, 10668214856, 11687750216, 6595086920, 8067791432, 8122534469, 8633887304, 10106272328, 10161015365]
+noncomputable def SC289_01_13 : ℕ := hcSortRow 15 IC289_01_13
+theorem AC289_01_13 : Good localData 407580481558617809027 IC289_01_13 SC289_01_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_14 : List ℕ := [10671360584, 11690895944, 8070937160, 8125680197, 10109418056, 10164161093, 8074082888, 8128825925, 10112563784, 10167306821, 8077228616]
+noncomputable def SC289_01_14 : ℕ := hcSortRow 15 IC289_01_14
+theorem AC289_01_14 : Good localData 407580481558617809027 IC289_01_14 SC289_01_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_15 : List ℕ := [8131971653, 10115709512, 10170452549, 8080374344, 8135117381, 10118855240, 10173598277, 8083520072, 8138263109, 10122000968]
+noncomputable def SC289_01_15 : ℕ := hcSortRow 15 IC289_01_15
+theorem AC289_01_15 : Good localData 407580481558617809027 IC289_01_15 SC289_01_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_16 : List ℕ := [10176744005, 8086665800, 8141408837, 10125146696, 10179889733, 8089811528, 8144554565, 10128292424, 10183035461, 8092957256]
+noncomputable def SC289_01_16 : ℕ := hcSortRow 15 IC289_01_16
+theorem AC289_01_16 : Good localData 407580481558617809027 IC289_01_16 SC289_01_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_17 : List ℕ := [8147700293, 10131438152, 10186181189, 8150846021, 10189326917, 17837169224, 19875060296, 17840314952, 19878206024, 17843460680, 19881351752, 17846606408, 19884497480, 17849752136, 19887643208, 17852897864, 19890788936, 17856043592, 19893934664, 17859189320, 19897080392, 17862335048, 19900226120, 17865480776, 19903371848, 6568324039, 7986445255, 8041274306, 8607124423]
+noncomputable def SC289_01_17 : ℕ := hcSortRow 15 IC289_01_17
+theorem AC289_01_17 : Good localData 407580481558617809027 IC289_01_17 SC289_01_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_18 : List ℕ := [10024926151, 10079755202, 10591181767, 11610717127, 6571469767, 7989590983, 8044420034, 8610270151, 10028071879, 10082900930]
+noncomputable def SC289_01_18 : ℕ := hcSortRow 15 IC289_01_18
+theorem AC289_01_18 : Good localData 407580481558617809027 IC289_01_18 SC289_01_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_19 : List ℕ := [10594327495, 11613862855, 6574615495, 7992736711, 8047565762, 8613415879, 10031217607, 10086046658, 10597473223, 11617008583]
+noncomputable def SC289_01_19 : ℕ := hcSortRow 15 IC289_01_19
+theorem AC289_01_19 : Good localData 407580481558617809027 IC289_01_19 SC289_01_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_20 : List ℕ := [6577761223, 7995882439, 8050711490, 8616561607, 10034363335, 10089192386, 10600618951, 11620154311, 6580906951, 7999028167]
+noncomputable def SC289_01_20 : ℕ := hcSortRow 15 IC289_01_20
+theorem AC289_01_20 : Good localData 407580481558617809027 IC289_01_20 SC289_01_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01_21 : List ℕ := [8053857218, 8619707335, 10037509063, 10092338114, 10603764679, 11623300039, 6584052679, 8002173895, 8057002946, 8622853063]
+noncomputable def SC289_01_21 : ℕ := hcSortRow 15 IC289_01_21
+theorem AC289_01_21 : Good localData 407580481558617809027 IC289_01_21 SC289_01_21 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC289_01aaa : List ℕ := IC289_01_0 ++ IC289_01_1
+noncomputable def SC289_01aaa : ℕ := hcSortJoin SC289_01_0 SC289_01_1
+theorem AC289_01aaa : Good localData 407580481558617809027 IC289_01aaa SC289_01aaa :=
+  Net.plus AC289_01_0 AC289_01_1 (by decide +kernel)
+
+def IC289_01aabb : List ℕ := IC289_01_3 ++ IC289_01_4
+noncomputable def SC289_01aabb : ℕ := hcSortJoin SC289_01_3 SC289_01_4
+theorem AC289_01aabb : Good localData 407580481558617809027 IC289_01aabb SC289_01aabb :=
+  Net.plus AC289_01_3 AC289_01_4 (by decide +kernel)
+
+def IC289_01aab : List ℕ := IC289_01_2 ++ IC289_01aabb
+noncomputable def SC289_01aab : ℕ := hcSortJoin SC289_01_2 SC289_01aabb
+theorem AC289_01aab : Good localData 407580481558617809027 IC289_01aab SC289_01aab :=
+  Net.plus AC289_01_2 AC289_01aabb (by decide +kernel)
+
+def IC289_01aa : List ℕ := IC289_01aaa ++ IC289_01aab
+noncomputable def SC289_01aa : ℕ := hcSortJoin SC289_01aaa SC289_01aab
+theorem AC289_01aa : Good localData 407580481558617809027 IC289_01aa SC289_01aa :=
+  Net.plus AC289_01aaa AC289_01aab (by decide +kernel)
+
+def IC289_01abab : List ℕ := IC289_01_6 ++ IC289_01_7
+noncomputable def SC289_01abab : ℕ := hcSortJoin SC289_01_6 SC289_01_7
+theorem AC289_01abab : Good localData 407580481558617809027 IC289_01abab SC289_01abab :=
+  Net.plus AC289_01_6 AC289_01_7 (by decide +kernel)
+
+def IC289_01aba : List ℕ := IC289_01_5 ++ IC289_01abab
+noncomputable def SC289_01aba : ℕ := hcSortJoin SC289_01_5 SC289_01abab
+theorem AC289_01aba : Good localData 407580481558617809027 IC289_01aba SC289_01aba :=
+  Net.plus AC289_01_5 AC289_01abab (by decide +kernel)
+
+def IC289_01abbb : List ℕ := IC289_01_9 ++ IC289_01_10
+noncomputable def SC289_01abbb : ℕ := hcSortJoin SC289_01_9 SC289_01_10
+theorem AC289_01abbb : Good localData 407580481558617809027 IC289_01abbb SC289_01abbb :=
+  Net.plus AC289_01_9 AC289_01_10 (by decide +kernel)
+
+def IC289_01abb : List ℕ := IC289_01_8 ++ IC289_01abbb
+noncomputable def SC289_01abb : ℕ := hcSortJoin SC289_01_8 SC289_01abbb
+theorem AC289_01abb : Good localData 407580481558617809027 IC289_01abb SC289_01abb :=
+  Net.plus AC289_01_8 AC289_01abbb (by decide +kernel)
+
+def IC289_01ab : List ℕ := IC289_01aba ++ IC289_01abb
+noncomputable def SC289_01ab : ℕ := hcSortJoin SC289_01aba SC289_01abb
+theorem AC289_01ab : Good localData 407580481558617809027 IC289_01ab SC289_01ab :=
+  Net.plus AC289_01aba AC289_01abb (by decide +kernel)
+
+def IC289_01a : List ℕ := IC289_01aa ++ IC289_01ab
+noncomputable def SC289_01a : ℕ := hcSortJoin SC289_01aa SC289_01ab
+theorem AC289_01a : Good localData 407580481558617809027 IC289_01a SC289_01a :=
+  Net.plus AC289_01aa AC289_01ab (by decide +kernel)
+
+def IC289_01baa : List ℕ := IC289_01_11 ++ IC289_01_12
+noncomputable def SC289_01baa : ℕ := hcSortJoin SC289_01_11 SC289_01_12
+theorem AC289_01baa : Good localData 407580481558617809027 IC289_01baa SC289_01baa :=
+  Net.plus AC289_01_11 AC289_01_12 (by decide +kernel)
+
+def IC289_01babb : List ℕ := IC289_01_14 ++ IC289_01_15
+noncomputable def SC289_01babb : ℕ := hcSortJoin SC289_01_14 SC289_01_15
+theorem AC289_01babb : Good localData 407580481558617809027 IC289_01babb SC289_01babb :=
+  Net.plus AC289_01_14 AC289_01_15 (by decide +kernel)
+
+def IC289_01bab : List ℕ := IC289_01_13 ++ IC289_01babb
+noncomputable def SC289_01bab : ℕ := hcSortJoin SC289_01_13 SC289_01babb
+theorem AC289_01bab : Good localData 407580481558617809027 IC289_01bab SC289_01bab :=
+  Net.plus AC289_01_13 AC289_01babb (by decide +kernel)
+
+def IC289_01ba : List ℕ := IC289_01baa ++ IC289_01bab
+noncomputable def SC289_01ba : ℕ := hcSortJoin SC289_01baa SC289_01bab
+theorem AC289_01ba : Good localData 407580481558617809027 IC289_01ba SC289_01ba :=
+  Net.plus AC289_01baa AC289_01bab (by decide +kernel)
+
+def IC289_01bbab : List ℕ := IC289_01_17 ++ IC289_01_18
+noncomputable def SC289_01bbab : ℕ := hcSortJoin SC289_01_17 SC289_01_18
+theorem AC289_01bbab : Good localData 407580481558617809027 IC289_01bbab SC289_01bbab :=
+  Net.plus AC289_01_17 AC289_01_18 (by decide +kernel)
+
+def IC289_01bba : List ℕ := IC289_01_16 ++ IC289_01bbab
+noncomputable def SC289_01bba : ℕ := hcSortJoin SC289_01_16 SC289_01bbab
+theorem AC289_01bba : Good localData 407580481558617809027 IC289_01bba SC289_01bba :=
+  Net.plus AC289_01_16 AC289_01bbab (by decide +kernel)
+
+def IC289_01bbbb : List ℕ := IC289_01_20 ++ IC289_01_21
+noncomputable def SC289_01bbbb : ℕ := hcSortJoin SC289_01_20 SC289_01_21
+theorem AC289_01bbbb : Good localData 407580481558617809027 IC289_01bbbb SC289_01bbbb :=
+  Net.plus AC289_01_20 AC289_01_21 (by decide +kernel)
+
+def IC289_01bbb : List ℕ := IC289_01_19 ++ IC289_01bbbb
+noncomputable def SC289_01bbb : ℕ := hcSortJoin SC289_01_19 SC289_01bbbb
+theorem AC289_01bbb : Good localData 407580481558617809027 IC289_01bbb SC289_01bbb :=
+  Net.plus AC289_01_19 AC289_01bbbb (by decide +kernel)
+
+def IC289_01bb : List ℕ := IC289_01bba ++ IC289_01bbb
+noncomputable def SC289_01bb : ℕ := hcSortJoin SC289_01bba SC289_01bbb
+theorem AC289_01bb : Good localData 407580481558617809027 IC289_01bb SC289_01bb :=
+  Net.plus AC289_01bba AC289_01bbb (by decide +kernel)
+
+def IC289_01b : List ℕ := IC289_01ba ++ IC289_01bb
+noncomputable def SC289_01b : ℕ := hcSortJoin SC289_01ba SC289_01bb
+theorem AC289_01b : Good localData 407580481558617809027 IC289_01b SC289_01b :=
+  Net.plus AC289_01ba AC289_01bb (by decide +kernel)
+
+def IC289_01 : List ℕ := IC289_01a ++ IC289_01b
+noncomputable def SC289_01 : ℕ := hcSortJoin SC289_01a SC289_01b
+theorem AC289_01 : Good localData 407580481558617809027 IC289_01 SC289_01 :=
+  Net.plus AC289_01a AC289_01b (by decide +kernel)
+
+def MC289_01 : ℕ := hcMask [IC289_01_0, IC289_01_1, IC289_01_2, IC289_01_3, IC289_01_4, IC289_01_5, IC289_01_6, IC289_01_7, IC289_01_8, IC289_01_9, IC289_01_10, IC289_01_11, IC289_01_12, IC289_01_13, IC289_01_14, IC289_01_15, IC289_01_16, IC289_01_17, IC289_01_18, IC289_01_19, IC289_01_20, IC289_01_21]
+theorem FC289_01 : flags IC289_01 = MC289_01 := by decide +kernel
+theorem NC289_01 : IC289_01.length = 282 := by decide +kernel
+
+end Honeycomb.Pencil.Large

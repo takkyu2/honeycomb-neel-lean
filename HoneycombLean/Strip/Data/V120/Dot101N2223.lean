@@ -1,0 +1,90 @@
+module
+
+public import HoneycombLean.Strip.Data.V120.DotGrid
+public import HoneycombLean.Strip.EmitIndexed
+public import HoneycombLean.Strip.Data.V120.Deck1
+public import HoneycombLean.Strip.Data.V120.Px1E22End
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V120
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option Elab.async false
+set_option exponentiation.threshold 4194304
+
+noncomputable def Dot101N2223T00 : ℕ := stripIndexedDot Deck1Sum Px1E2227 0 Deck1
+theorem Dot101N2223T00_eq : inspectDot Deck1Sum Px1E2227 0 Deck1 Dot101N2223T00 = true := by decide +kernel
+
+noncomputable def Dot101N2223T01 : ℕ := stripIndexedDot Deck1Sum Px1E2227 1 Deck1
+theorem Dot101N2223T01_eq : inspectDot Deck1Sum Px1E2227 1 Deck1 Dot101N2223T01 = true := by decide +kernel
+
+noncomputable def Dot101N2223T02 : ℕ := stripIndexedDot Deck1Sum Px1E2227 2 Deck1
+theorem Dot101N2223T02_eq : inspectDot Deck1Sum Px1E2227 2 Deck1 Dot101N2223T02 = true := by decide +kernel
+
+noncomputable def Dot101N2223T03 : ℕ := stripIndexedDot Deck1Sum Px1E2227 3 Deck1
+theorem Dot101N2223T03_eq : inspectDot Deck1Sum Px1E2227 3 Deck1 Dot101N2223T03 = true := by decide +kernel
+
+noncomputable def Dot101N2223T04 : ℕ := stripIndexedDot Deck1Sum Px1E2227 4 Deck1
+theorem Dot101N2223T04_eq : inspectDot Deck1Sum Px1E2227 4 Deck1 Dot101N2223T04 = true := by decide +kernel
+
+noncomputable def Dot101N2223T05 : ℕ := stripIndexedDot Deck1Sum Px1E2227 5 Deck1
+theorem Dot101N2223T05_eq : inspectDot Deck1Sum Px1E2227 5 Deck1 Dot101N2223T05 = true := by decide +kernel
+
+noncomputable def Dot101N2223T06 : ℕ := stripIndexedDot Deck1Sum Px1E2227 6 Deck1
+theorem Dot101N2223T06_eq : inspectDot Deck1Sum Px1E2227 6 Deck1 Dot101N2223T06 = true := by decide +kernel
+
+noncomputable def Dot101N2223T07 : ℕ := stripIndexedDot Deck1Sum Px1E2227 7 Deck1
+theorem Dot101N2223T07_eq : inspectDot Deck1Sum Px1E2227 7 Deck1 Dot101N2223T07 = true := by decide +kernel
+
+noncomputable def Dot101N2223T08 : ℕ := stripIndexedDot Deck1Sum Px1E2227 8 Deck1
+theorem Dot101N2223T08_eq : inspectDot Deck1Sum Px1E2227 8 Deck1 Dot101N2223T08 = true := by decide +kernel
+
+noncomputable def Dot101N2223T09 : ℕ := stripIndexedDot Deck1Sum Px1E2227 9 Deck1
+theorem Dot101N2223T09_eq : inspectDot Deck1Sum Px1E2227 9 Deck1 Dot101N2223T09 = true := by decide +kernel
+
+noncomputable def Dot101N2223T10 : ℕ := stripIndexedDot Deck1Sum Px1E2227 10 Deck1
+theorem Dot101N2223T10_eq : inspectDot Deck1Sum Px1E2227 10 Deck1 Dot101N2223T10 = true := by decide +kernel
+
+noncomputable def Dot101N2223T11 : ℕ := stripIndexedDot Deck1Sum Px1E2227 11 Deck1
+theorem Dot101N2223T11_eq : inspectDot Deck1Sum Px1E2227 11 Deck1 Dot101N2223T11 = true := by decide +kernel
+
+noncomputable def Dot101N2223T12 : ℕ := stripIndexedDot Deck1Sum Px1E2227 12 Deck1
+theorem Dot101N2223T12_eq : inspectDot Deck1Sum Px1E2227 12 Deck1 Dot101N2223T12 = true := by decide +kernel
+
+noncomputable def Dot101N2223T13 : ℕ := stripIndexedDot Deck1Sum Px1E2227 13 Deck1
+theorem Dot101N2223T13_eq : inspectDot Deck1Sum Px1E2227 13 Deck1 Dot101N2223T13 = true := by decide +kernel
+
+noncomputable def Dot101N2223T14 : ℕ := stripIndexedDot Deck1Sum Px1E2227 14 Deck1
+theorem Dot101N2223T14_eq : inspectDot Deck1Sum Px1E2227 14 Deck1 Dot101N2223T14 = true := by decide +kernel
+
+noncomputable def Dot101N2223T15 : ℕ := stripIndexedDot Deck1Sum Px1E2227 15 Deck1
+theorem Dot101N2223T15_eq : inspectDot Deck1Sum Px1E2227 15 Deck1 Dot101N2223T15 = true := by decide +kernel
+
+noncomputable def Dot101N2223 : Rows := [Dot101N2223T00,Dot101N2223T01,Dot101N2223T02,Dot101N2223T03,Dot101N2223T04,Dot101N2223T05,Dot101N2223T06,Dot101N2223T07,Dot101N2223T08,Dot101N2223T09,Dot101N2223T10,Dot101N2223T11,Dot101N2223T12,Dot101N2223T13,Dot101N2223T14,Dot101N2223T15]
+theorem Dot101N2223_rows : BlockRows true 10 2 7 Dot101N2223 := by
+  refine fullRows Backing1_ok Deck1_ok Px1E2227_center Px1E2227_len rfl ?_
+  intro a
+  fin_cases a
+  · exact Dot101N2223T00_eq
+  · exact Dot101N2223T01_eq
+  · exact Dot101N2223T02_eq
+  · exact Dot101N2223T03_eq
+  · exact Dot101N2223T04_eq
+  · exact Dot101N2223T05_eq
+  · exact Dot101N2223T06_eq
+  · exact Dot101N2223T07_eq
+  · exact Dot101N2223T08_eq
+  · exact Dot101N2223T09_eq
+  · exact Dot101N2223T10_eq
+  · exact Dot101N2223T11_eq
+  · exact Dot101N2223T12_eq
+  · exact Dot101N2223T13_eq
+  · exact Dot101N2223T14_eq
+  · exact Dot101N2223T15_eq
+
+end Honeycomb.Strip.Data.V120

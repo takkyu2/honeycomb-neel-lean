@@ -1,0 +1,233 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC256_04_0 : List ℕ := [9943799646, 10001282915, 7908464478, 7965947747, 9946945374, 10004428643, 7911610206, 7969093475, 9950091102, 10007574371]
+noncomputable def SC256_04_0 : ℕ := hcSortRow 15 IC256_04_0
+theorem AC256_04_0 : Good localData 407571474359497269381 IC256_04_0 SC256_04_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_1 : List ℕ := [7972239203, 10010720099, 17612605278, 17723565923, 19650570078, 19761493859, 17615751006, 17726711651, 19653715806, 19764639587, 17618896734, 17729857379, 19656861534, 19767785315, 17622042462, 17733003107, 19660007262, 19770931043, 17625188190, 17736148835, 19663152990, 19774076771, 17628333918, 17739294563, 19666298718, 19777222499, 17742440291, 19780368227, 17745586019, 19783513955, 6513653987, 7984257251, 7985019102, 8552454371]
+noncomputable def SC256_04_1 : ℕ := hcSortRow 15 IC256_04_1
+theorem AC256_04_1 : Good localData 407571474359497269381 IC256_04_1 SC256_04_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_2 : List ℕ := [10022738147, 10023499998, 10589989091, 11609524451, 6516799715, 7987402979, 7988164830, 8555600099, 10025883875, 10026645726]
+noncomputable def SC256_04_2 : ℕ := hcSortRow 15 IC256_04_2
+theorem AC256_04_2 : Good localData 407571474359497269381 IC256_04_2 SC256_04_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_3 : List ℕ := [10593134819, 11612670179, 6519945443, 7990548707, 7991310558, 8558745827, 10029029603, 10029791454, 10596280547, 11615815907]
+noncomputable def SC256_04_3 : ℕ := hcSortRow 15 IC256_04_3
+theorem AC256_04_3 : Good localData 407571474359497269381 IC256_04_3 SC256_04_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_4 : List ℕ := [6523091171, 7993694435, 7994456286, 8561891555, 10032175331, 10032937182, 10599426275, 11618961635, 6526236899, 7996840163]
+noncomputable def SC256_04_4 : ℕ := hcSortRow 15 IC256_04_4
+theorem AC256_04_4 : Good localData 407571474359497269381 IC256_04_4 SC256_04_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_5 : List ℕ := [7997602014, 8565037283, 10035321059, 10036082910, 10602572003, 11622107363, 6529382627, 7999985891, 8000747742, 8568183011]
+noncomputable def SC256_04_5 : ℕ := hcSortRow 15 IC256_04_5
+theorem AC256_04_5 : Good localData 407571474359497269381 IC256_04_5 SC256_04_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_6 : List ℕ := [10038466787, 10039228638, 10605717731, 11625253091, 6532528355, 8003131619, 8003893470, 8571328739, 10041612515, 10042374366]
+noncomputable def SC256_04_6 : ℕ := hcSortRow 15 IC256_04_6
+theorem AC256_04_6 : Good localData 407571474359497269381 IC256_04_6 SC256_04_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_7 : List ℕ := [10608863459, 11628398819, 6535674083, 8006277347, 8007039198, 8574474467, 10044758243, 10045520094, 10612009187, 11631544547]
+noncomputable def SC256_04_7 : ℕ := hcSortRow 15 IC256_04_7
+theorem AC256_04_7 : Good localData 407571474359497269381 IC256_04_7 SC256_04_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_8 : List ℕ := [8009423075, 8010184926, 10047903971, 10048665822, 8012568803, 8013330654, 10051049699, 10051811550, 8015714531, 8016476382]
+noncomputable def SC256_04_8 : ℕ := hcSortRow 15 IC256_04_8
+theorem AC256_04_8 : Good localData 407571474359497269381 IC256_04_8 SC256_04_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_9 : List ℕ := [10054195427, 10054957278, 8018860259, 8019622110, 10057341155, 10058103006, 8022005987, 8022767838, 10060486883, 10061248734]
+noncomputable def SC256_04_9 : ℕ := hcSortRow 15 IC256_04_9
+theorem AC256_04_9 : Good localData 407571474359497269381 IC256_04_9 SC256_04_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_10 : List ℕ := [8025151715, 8025913566, 10063632611, 10064394462, 8028297443, 8029059294, 10066778339, 10067540190, 8031443171, 8032205022]
+noncomputable def SC256_04_10 : ℕ := hcSortRow 15 IC256_04_10
+theorem AC256_04_10 : Good localData 407571474359497269381 IC256_04_10 SC256_04_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_11 : List ℕ := [10069924067, 10070685918, 17779734755, 17780496606, 19764148451, 19818387678, 17782880483, 17783642334, 19767294179, 19821533406, 17786026211, 17786788062, 19770439907, 19824679134, 17789171939, 17789933790, 19773585635, 19827824862, 17792317667, 17793079518, 19776731363, 19830970590, 17795463395, 17796225246, 19779877091, 19834116318, 17798609123, 17799370974, 19783022819, 19837262046, 17801754851, 17802516702, 19786168547, 19840407774, 17804900579, 17805662430, 19843553502, 6512818776, 7873628760]
+noncomputable def SC256_04_11 : ℕ := hcSortRow 15 IC256_04_11
+theorem AC256_04_11 : Good localData 407571474359497269381 IC256_04_11 SC256_04_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_12 : List ℕ := [7928728161, 8551619160, 9912109656, 9967209057, 10589190744, 11608726104, 6515964504, 7876774488, 7931873889, 8554764888]
+noncomputable def SC256_04_12 : ℕ := hcSortRow 15 IC256_04_12
+theorem AC256_04_12 : Good localData 407571474359497269381 IC256_04_12 SC256_04_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_13 : List ℕ := [9915255384, 9970354785, 10592336472, 11611871832, 6519110232, 7879920216, 7935019617, 8557910616, 9918401112, 9973500513]
+noncomputable def SC256_04_13 : ℕ := hcSortRow 15 IC256_04_13
+theorem AC256_04_13 : Good localData 407571474359497269381 IC256_04_13 SC256_04_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_14 : List ℕ := [10595482200, 11615017560, 6522255960, 7883065944, 7938165345, 8561056344, 9921546840, 9976646241, 10598627928, 11618163288]
+noncomputable def SC256_04_14 : ℕ := hcSortRow 15 IC256_04_14
+theorem AC256_04_14 : Good localData 407571474359497269381 IC256_04_14 SC256_04_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_15 : List ℕ := [6525401688, 7886211672, 7941311073, 8564202072, 9924692568, 9979791969, 10601773656, 11621309016, 6528547416, 7889357400]
+noncomputable def SC256_04_15 : ℕ := hcSortRow 15 IC256_04_15
+theorem AC256_04_15 : Good localData 407571474359497269381 IC256_04_15 SC256_04_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_16 : List ℕ := [7944456801, 8567347800, 9927838296, 9982937697, 10604919384, 11624454744, 6531693144, 7892503128, 7947602529, 8570493528]
+noncomputable def SC256_04_16 : ℕ := hcSortRow 15 IC256_04_16
+theorem AC256_04_16 : Good localData 407571474359497269381 IC256_04_16 SC256_04_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_17 : List ℕ := [9930984024, 9986083425, 10608065112, 11627600472, 6534838872, 7895648856, 7950748257, 8573639256, 9934129752, 9989229153]
+noncomputable def SC256_04_17 : ℕ := hcSortRow 15 IC256_04_17
+theorem AC256_04_17 : Good localData 407571474359497269381 IC256_04_17 SC256_04_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_18 : List ℕ := [10611210840, 11630746200, 7898794584, 7953893985, 9937275480, 9992374881, 7901940312, 7957039713, 9940421208, 9995520609]
+noncomputable def SC256_04_18 : ℕ := hcSortRow 15 IC256_04_18
+theorem AC256_04_18 : Good localData 407571474359497269381 IC256_04_18 SC256_04_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_19 : List ℕ := [7905086040, 7960185441, 9943566936, 9998666337, 7908231768, 7963331169, 9946712664, 10001812065, 7911377496, 7966476897]
+noncomputable def SC256_04_19 : ℕ := hcSortRow 15 IC256_04_19
+theorem AC256_04_19 : Good localData 407571474359497269381 IC256_04_19 SC256_04_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_20 : List ℕ := [9949858392, 10004957793, 7914523224, 7969622625, 9953004120, 10008103521, 7972768353, 10011249249, 17668995672, 17724095073, 19706923608, 19762023009, 17672141400, 17727240801, 19710069336, 19765168737, 17675287128, 17730386529, 19713215064, 19768314465, 17678432856, 17733532257, 19716360792, 19771460193]
+noncomputable def SC256_04_20 : ℕ := hcSortRow 15 IC256_04_20
+theorem AC256_04_20 : Good localData 407571474359497269381 IC256_04_20 SC256_04_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC256_04_21 : List ℕ := [17681578584, 17736677985, 19719506520, 19774605921, 17684724312, 17739823713, 19722652248, 19777751649, 17687870040, 17742969441, 19725797976, 19780897377, 17746115169, 19784043105]
+noncomputable def SC256_04_21 : ℕ := hcSortRow 13 IC256_04_21
+theorem AC256_04_21 : Good localData 407571474359497269381 IC256_04_21 SC256_04_21 :=
+  Net.leaf (m := 13) (by decide +kernel)
+
+def IC256_04aaa : List ℕ := IC256_04_0 ++ IC256_04_1
+noncomputable def SC256_04aaa : ℕ := hcSortJoin SC256_04_0 SC256_04_1
+theorem AC256_04aaa : Good localData 407571474359497269381 IC256_04aaa SC256_04aaa :=
+  Net.plus AC256_04_0 AC256_04_1 (by decide +kernel)
+
+def IC256_04aabb : List ℕ := IC256_04_3 ++ IC256_04_4
+noncomputable def SC256_04aabb : ℕ := hcSortJoin SC256_04_3 SC256_04_4
+theorem AC256_04aabb : Good localData 407571474359497269381 IC256_04aabb SC256_04aabb :=
+  Net.plus AC256_04_3 AC256_04_4 (by decide +kernel)
+
+def IC256_04aab : List ℕ := IC256_04_2 ++ IC256_04aabb
+noncomputable def SC256_04aab : ℕ := hcSortJoin SC256_04_2 SC256_04aabb
+theorem AC256_04aab : Good localData 407571474359497269381 IC256_04aab SC256_04aab :=
+  Net.plus AC256_04_2 AC256_04aabb (by decide +kernel)
+
+def IC256_04aa : List ℕ := IC256_04aaa ++ IC256_04aab
+noncomputable def SC256_04aa : ℕ := hcSortJoin SC256_04aaa SC256_04aab
+theorem AC256_04aa : Good localData 407571474359497269381 IC256_04aa SC256_04aa :=
+  Net.plus AC256_04aaa AC256_04aab (by decide +kernel)
+
+def IC256_04abab : List ℕ := IC256_04_6 ++ IC256_04_7
+noncomputable def SC256_04abab : ℕ := hcSortJoin SC256_04_6 SC256_04_7
+theorem AC256_04abab : Good localData 407571474359497269381 IC256_04abab SC256_04abab :=
+  Net.plus AC256_04_6 AC256_04_7 (by decide +kernel)
+
+def IC256_04aba : List ℕ := IC256_04_5 ++ IC256_04abab
+noncomputable def SC256_04aba : ℕ := hcSortJoin SC256_04_5 SC256_04abab
+theorem AC256_04aba : Good localData 407571474359497269381 IC256_04aba SC256_04aba :=
+  Net.plus AC256_04_5 AC256_04abab (by decide +kernel)
+
+def IC256_04abbb : List ℕ := IC256_04_9 ++ IC256_04_10
+noncomputable def SC256_04abbb : ℕ := hcSortJoin SC256_04_9 SC256_04_10
+theorem AC256_04abbb : Good localData 407571474359497269381 IC256_04abbb SC256_04abbb :=
+  Net.plus AC256_04_9 AC256_04_10 (by decide +kernel)
+
+def IC256_04abb : List ℕ := IC256_04_8 ++ IC256_04abbb
+noncomputable def SC256_04abb : ℕ := hcSortJoin SC256_04_8 SC256_04abbb
+theorem AC256_04abb : Good localData 407571474359497269381 IC256_04abb SC256_04abb :=
+  Net.plus AC256_04_8 AC256_04abbb (by decide +kernel)
+
+def IC256_04ab : List ℕ := IC256_04aba ++ IC256_04abb
+noncomputable def SC256_04ab : ℕ := hcSortJoin SC256_04aba SC256_04abb
+theorem AC256_04ab : Good localData 407571474359497269381 IC256_04ab SC256_04ab :=
+  Net.plus AC256_04aba AC256_04abb (by decide +kernel)
+
+def IC256_04a : List ℕ := IC256_04aa ++ IC256_04ab
+noncomputable def SC256_04a : ℕ := hcSortJoin SC256_04aa SC256_04ab
+theorem AC256_04a : Good localData 407571474359497269381 IC256_04a SC256_04a :=
+  Net.plus AC256_04aa AC256_04ab (by decide +kernel)
+
+def IC256_04baa : List ℕ := IC256_04_11 ++ IC256_04_12
+noncomputable def SC256_04baa : ℕ := hcSortJoin SC256_04_11 SC256_04_12
+theorem AC256_04baa : Good localData 407571474359497269381 IC256_04baa SC256_04baa :=
+  Net.plus AC256_04_11 AC256_04_12 (by decide +kernel)
+
+def IC256_04babb : List ℕ := IC256_04_14 ++ IC256_04_15
+noncomputable def SC256_04babb : ℕ := hcSortJoin SC256_04_14 SC256_04_15
+theorem AC256_04babb : Good localData 407571474359497269381 IC256_04babb SC256_04babb :=
+  Net.plus AC256_04_14 AC256_04_15 (by decide +kernel)
+
+def IC256_04bab : List ℕ := IC256_04_13 ++ IC256_04babb
+noncomputable def SC256_04bab : ℕ := hcSortJoin SC256_04_13 SC256_04babb
+theorem AC256_04bab : Good localData 407571474359497269381 IC256_04bab SC256_04bab :=
+  Net.plus AC256_04_13 AC256_04babb (by decide +kernel)
+
+def IC256_04ba : List ℕ := IC256_04baa ++ IC256_04bab
+noncomputable def SC256_04ba : ℕ := hcSortJoin SC256_04baa SC256_04bab
+theorem AC256_04ba : Good localData 407571474359497269381 IC256_04ba SC256_04ba :=
+  Net.plus AC256_04baa AC256_04bab (by decide +kernel)
+
+def IC256_04bbab : List ℕ := IC256_04_17 ++ IC256_04_18
+noncomputable def SC256_04bbab : ℕ := hcSortJoin SC256_04_17 SC256_04_18
+theorem AC256_04bbab : Good localData 407571474359497269381 IC256_04bbab SC256_04bbab :=
+  Net.plus AC256_04_17 AC256_04_18 (by decide +kernel)
+
+def IC256_04bba : List ℕ := IC256_04_16 ++ IC256_04bbab
+noncomputable def SC256_04bba : ℕ := hcSortJoin SC256_04_16 SC256_04bbab
+theorem AC256_04bba : Good localData 407571474359497269381 IC256_04bba SC256_04bba :=
+  Net.plus AC256_04_16 AC256_04bbab (by decide +kernel)
+
+def IC256_04bbbb : List ℕ := IC256_04_20 ++ IC256_04_21
+noncomputable def SC256_04bbbb : ℕ := hcSortJoin SC256_04_20 SC256_04_21
+theorem AC256_04bbbb : Good localData 407571474359497269381 IC256_04bbbb SC256_04bbbb :=
+  Net.plus AC256_04_20 AC256_04_21 (by decide +kernel)
+
+def IC256_04bbb : List ℕ := IC256_04_19 ++ IC256_04bbbb
+noncomputable def SC256_04bbb : ℕ := hcSortJoin SC256_04_19 SC256_04bbbb
+theorem AC256_04bbb : Good localData 407571474359497269381 IC256_04bbb SC256_04bbb :=
+  Net.plus AC256_04_19 AC256_04bbbb (by decide +kernel)
+
+def IC256_04bb : List ℕ := IC256_04bba ++ IC256_04bbb
+noncomputable def SC256_04bb : ℕ := hcSortJoin SC256_04bba SC256_04bbb
+theorem AC256_04bb : Good localData 407571474359497269381 IC256_04bb SC256_04bb :=
+  Net.plus AC256_04bba AC256_04bbb (by decide +kernel)
+
+def IC256_04b : List ℕ := IC256_04ba ++ IC256_04bb
+noncomputable def SC256_04b : ℕ := hcSortJoin SC256_04ba SC256_04bb
+theorem AC256_04b : Good localData 407571474359497269381 IC256_04b SC256_04b :=
+  Net.plus AC256_04ba AC256_04bb (by decide +kernel)
+
+def IC256_04 : List ℕ := IC256_04a ++ IC256_04b
+noncomputable def SC256_04 : ℕ := hcSortJoin SC256_04a SC256_04b
+theorem AC256_04 : Good localData 407571474359497269381 IC256_04 SC256_04 :=
+  Net.plus AC256_04a AC256_04b (by decide +kernel)
+
+def MC256_04 : ℕ := hcMask [IC256_04_0, IC256_04_1, IC256_04_2, IC256_04_3, IC256_04_4, IC256_04_5, IC256_04_6, IC256_04_7, IC256_04_8, IC256_04_9, IC256_04_10, IC256_04_11, IC256_04_12, IC256_04_13, IC256_04_14, IC256_04_15, IC256_04_16, IC256_04_17, IC256_04_18, IC256_04_19, IC256_04_20, IC256_04_21]
+theorem FC256_04 : flags IC256_04 = MC256_04 := by decide +kernel
+theorem NC256_04 : IC256_04.length = 291 := by decide +kernel
+
+end Honeycomb.Pencil.Large

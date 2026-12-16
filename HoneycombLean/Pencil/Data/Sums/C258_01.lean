@@ -1,0 +1,233 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC258_01_0 : List ℕ := [11560200385, 6467401921, 7881320641, 7939221700, 8559679681, 9919801537, 9977702596, 10543810753, 11563346113, 6470547649]
+noncomputable def SC258_01_0 : ℕ := hcSortRow 15 IC258_01_0
+theorem AC258_01_0 : Good localData 407571474359497285763 IC258_01_0 SC258_01_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_1 : List ℕ := [7884466369, 7942367428, 8562825409, 9922947265, 9980848324, 10546956481, 11566491841, 6473693377, 7887612097, 7945513156]
+noncomputable def SC258_01_1 : ℕ := hcSortRow 15 IC258_01_1
+theorem AC258_01_1 : Good localData 407571474359497285763 IC258_01_1 SC258_01_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_2 : List ℕ := [8565971137, 9926092993, 9983994052, 10550102209, 11569637569, 6476839105, 7890757825, 7948658884, 8569116865, 9929238721]
+noncomputable def SC258_01_2 : ℕ := hcSortRow 15 IC258_01_2
+theorem AC258_01_2 : Good localData 407571474359497285763 IC258_01_2 SC258_01_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_3 : List ℕ := [9987139780, 10553247937, 11572783297, 7893903553, 7951804612, 8572262593, 9932384449, 9990285508, 7897049281, 7954950340]
+noncomputable def SC258_01_3 : ℕ := hcSortRow 15 IC258_01_3
+theorem AC258_01_3 : Good localData 407571474359497285763 IC258_01_3 SC258_01_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_4 : List ℕ := [9935530177, 9993431236, 7900195009, 7958096068, 9938675905, 9996576964, 7903340737, 7961241796, 9941821633, 9999722692]
+noncomputable def SC258_01_4 : ℕ := hcSortRow 15 IC258_01_4
+theorem AC258_01_4 : Good localData 407571474359497285763 IC258_01_4 SC258_01_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_5 : List ℕ := [7906486465, 7964387524, 9944967361, 10002868420, 7909632193, 7967533252, 9948113089, 10006014148, 7912777921, 7970678980]
+noncomputable def SC258_01_5 : ℕ := hcSortRow 15 IC258_01_5
+theorem AC258_01_5 : Good localData 407571474359497285763 IC258_01_5 SC258_01_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_6 : List ℕ := [9951258817, 10009159876, 7973824708, 10012305604, 17667250369, 17725262020, 17782573258, 19705215169, 19763189956, 19820464330, 17670396097, 17728407748, 17785718986, 19708360897, 19766335684, 19823610058, 17673541825, 17731553476, 17788864714, 19711506625, 19769481412, 19826755786, 17676687553, 17734699204, 17792010442, 19714652353, 19772627140, 19829901514, 17679833281, 17737844932, 17795156170, 19717798081, 19775772868, 19833047242, 17682979009, 17740990660, 17798301898, 19720943809, 19778918596, 19836192970, 17686124737, 17744136388, 17801447626, 19724089537]
+noncomputable def SC258_01_6 : ℕ := hcSortRow 15 IC258_01_6
+theorem AC258_01_6 : Good localData 407571474359497285763 IC258_01_6 SC258_01_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_7 : List ℕ := [19782064324, 19839338698, 17747282116, 17804593354, 19785210052, 19842484426, 17807739082, 19845630154, 6569896520, 8042601032, 8097344069, 8608696904, 10081081928, 10135824965, 10646170184, 11665705544, 6573042248]
+noncomputable def SC258_01_7 : ℕ := hcSortRow 15 IC258_01_7
+theorem AC258_01_7 : Good localData 407571474359497285763 IC258_01_7 SC258_01_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_8 : List ℕ := [8045746760, 8100489797, 8611842632, 10084227656, 10138970693, 10649315912, 11668851272, 6576187976, 8048892488, 8103635525]
+noncomputable def SC258_01_8 : ℕ := hcSortRow 15 IC258_01_8
+theorem AC258_01_8 : Good localData 407571474359497285763 IC258_01_8 SC258_01_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_9 : List ℕ := [8614988360, 10087373384, 10142116421, 10652461640, 11671997000, 6579333704, 8052038216, 8106781253, 8618134088, 10090519112]
+noncomputable def SC258_01_9 : ℕ := hcSortRow 15 IC258_01_9
+theorem AC258_01_9 : Good localData 407571474359497285763 IC258_01_9 SC258_01_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_10 : List ℕ := [10145262149, 10655607368, 11675142728, 6582479432, 8055183944, 8109926981, 8621279816, 10093664840, 10148407877, 10658753096]
+noncomputable def SC258_01_10 : ℕ := hcSortRow 15 IC258_01_10
+theorem AC258_01_10 : Good localData 407571474359497285763 IC258_01_10 SC258_01_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_11 : List ℕ := [11678288456, 6585625160, 8058329672, 8113072709, 8624425544, 10096810568, 10151553605, 10661898824, 11681434184, 6588770888]
+noncomputable def SC258_01_11 : ℕ := hcSortRow 15 IC258_01_11
+theorem AC258_01_11 : Good localData 407571474359497285763 IC258_01_11 SC258_01_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_12 : List ℕ := [8061475400, 8116218437, 8627571272, 10099956296, 10154699333, 10665044552, 11684579912, 6591916616, 8064621128, 8119364165]
+noncomputable def SC258_01_12 : ℕ := hcSortRow 15 IC258_01_12
+theorem AC258_01_12 : Good localData 407571474359497285763 IC258_01_12 SC258_01_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_13 : List ℕ := [8630717000, 10103102024, 10157845061, 10668190280, 11687725640, 6595062344, 8067766856, 8122509893, 8633862728, 10106247752, 10160990789]
+noncomputable def SC258_01_13 : ℕ := hcSortRow 15 IC258_01_13
+theorem AC258_01_13 : Good localData 407571474359497285763 IC258_01_13 SC258_01_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_14 : List ℕ := [10671336008, 11690871368, 8070912584, 8125655621, 10109393480, 10164136517, 8074058312, 8128801349, 10112539208, 10167282245, 8077204040]
+noncomputable def SC258_01_14 : ℕ := hcSortRow 15 IC258_01_14
+theorem AC258_01_14 : Good localData 407571474359497285763 IC258_01_14 SC258_01_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_15 : List ℕ := [8131947077, 10115684936, 10170427973, 8080349768, 8135092805, 10118830664, 10173573701, 8083495496, 8138238533, 10121976392]
+noncomputable def SC258_01_15 : ℕ := hcSortRow 15 IC258_01_15
+theorem AC258_01_15 : Good localData 407571474359497285763 IC258_01_15 SC258_01_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_16 : List ℕ := [10176719429, 8086641224, 8141384261, 10125122120, 10179865157, 8089786952, 8144529989, 10128267848, 10183010885, 8092932680]
+noncomputable def SC258_01_16 : ℕ := hcSortRow 15 IC258_01_16
+theorem AC258_01_16 : Good localData 407571474359497285763 IC258_01_16 SC258_01_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_17 : List ℕ := [8147675717, 10131413576, 10186156613, 8150821445, 10189302341, 17837144648, 19875035720, 17840290376, 19878181448, 17843436104, 19881327176, 17846581832, 19884472904, 17849727560, 19887618632, 17852873288, 19890764360, 17856019016, 19893910088, 17859164744, 19897055816, 17862310472, 19900201544, 17865456200, 19903347272, 6568311751, 7986432967, 8041286594, 8607112135]
+noncomputable def SC258_01_17 : ℕ := hcSortRow 15 IC258_01_17
+theorem AC258_01_17 : Good localData 407571474359497285763 IC258_01_17 SC258_01_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_18 : List ℕ := [10024913863, 10079767490, 10591169479, 11610704839, 6571457479, 7989578695, 8044432322, 8610257863, 10028059591, 10082913218]
+noncomputable def SC258_01_18 : ℕ := hcSortRow 15 IC258_01_18
+theorem AC258_01_18 : Good localData 407571474359497285763 IC258_01_18 SC258_01_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_19 : List ℕ := [10594315207, 11613850567, 6574603207, 7992724423, 8047578050, 8613403591, 10031205319, 10086058946, 10597460935, 11616996295]
+noncomputable def SC258_01_19 : ℕ := hcSortRow 15 IC258_01_19
+theorem AC258_01_19 : Good localData 407571474359497285763 IC258_01_19 SC258_01_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_20 : List ℕ := [6577748935, 7995870151, 8050723778, 8616549319, 10034351047, 10089204674, 10600606663, 11620142023, 6580894663, 7999015879]
+noncomputable def SC258_01_20 : ℕ := hcSortRow 15 IC258_01_20
+theorem AC258_01_20 : Good localData 407571474359497285763 IC258_01_20 SC258_01_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01_21 : List ℕ := [8053869506, 8619695047, 10037496775, 10092350402, 10603752391, 11623287751, 6584040391, 8002161607, 8057015234, 8622840775]
+noncomputable def SC258_01_21 : ℕ := hcSortRow 15 IC258_01_21
+theorem AC258_01_21 : Good localData 407571474359497285763 IC258_01_21 SC258_01_21 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC258_01aaa : List ℕ := IC258_01_0 ++ IC258_01_1
+noncomputable def SC258_01aaa : ℕ := hcSortJoin SC258_01_0 SC258_01_1
+theorem AC258_01aaa : Good localData 407571474359497285763 IC258_01aaa SC258_01aaa :=
+  Net.plus AC258_01_0 AC258_01_1 (by decide +kernel)
+
+def IC258_01aabb : List ℕ := IC258_01_3 ++ IC258_01_4
+noncomputable def SC258_01aabb : ℕ := hcSortJoin SC258_01_3 SC258_01_4
+theorem AC258_01aabb : Good localData 407571474359497285763 IC258_01aabb SC258_01aabb :=
+  Net.plus AC258_01_3 AC258_01_4 (by decide +kernel)
+
+def IC258_01aab : List ℕ := IC258_01_2 ++ IC258_01aabb
+noncomputable def SC258_01aab : ℕ := hcSortJoin SC258_01_2 SC258_01aabb
+theorem AC258_01aab : Good localData 407571474359497285763 IC258_01aab SC258_01aab :=
+  Net.plus AC258_01_2 AC258_01aabb (by decide +kernel)
+
+def IC258_01aa : List ℕ := IC258_01aaa ++ IC258_01aab
+noncomputable def SC258_01aa : ℕ := hcSortJoin SC258_01aaa SC258_01aab
+theorem AC258_01aa : Good localData 407571474359497285763 IC258_01aa SC258_01aa :=
+  Net.plus AC258_01aaa AC258_01aab (by decide +kernel)
+
+def IC258_01abab : List ℕ := IC258_01_6 ++ IC258_01_7
+noncomputable def SC258_01abab : ℕ := hcSortJoin SC258_01_6 SC258_01_7
+theorem AC258_01abab : Good localData 407571474359497285763 IC258_01abab SC258_01abab :=
+  Net.plus AC258_01_6 AC258_01_7 (by decide +kernel)
+
+def IC258_01aba : List ℕ := IC258_01_5 ++ IC258_01abab
+noncomputable def SC258_01aba : ℕ := hcSortJoin SC258_01_5 SC258_01abab
+theorem AC258_01aba : Good localData 407571474359497285763 IC258_01aba SC258_01aba :=
+  Net.plus AC258_01_5 AC258_01abab (by decide +kernel)
+
+def IC258_01abbb : List ℕ := IC258_01_9 ++ IC258_01_10
+noncomputable def SC258_01abbb : ℕ := hcSortJoin SC258_01_9 SC258_01_10
+theorem AC258_01abbb : Good localData 407571474359497285763 IC258_01abbb SC258_01abbb :=
+  Net.plus AC258_01_9 AC258_01_10 (by decide +kernel)
+
+def IC258_01abb : List ℕ := IC258_01_8 ++ IC258_01abbb
+noncomputable def SC258_01abb : ℕ := hcSortJoin SC258_01_8 SC258_01abbb
+theorem AC258_01abb : Good localData 407571474359497285763 IC258_01abb SC258_01abb :=
+  Net.plus AC258_01_8 AC258_01abbb (by decide +kernel)
+
+def IC258_01ab : List ℕ := IC258_01aba ++ IC258_01abb
+noncomputable def SC258_01ab : ℕ := hcSortJoin SC258_01aba SC258_01abb
+theorem AC258_01ab : Good localData 407571474359497285763 IC258_01ab SC258_01ab :=
+  Net.plus AC258_01aba AC258_01abb (by decide +kernel)
+
+def IC258_01a : List ℕ := IC258_01aa ++ IC258_01ab
+noncomputable def SC258_01a : ℕ := hcSortJoin SC258_01aa SC258_01ab
+theorem AC258_01a : Good localData 407571474359497285763 IC258_01a SC258_01a :=
+  Net.plus AC258_01aa AC258_01ab (by decide +kernel)
+
+def IC258_01baa : List ℕ := IC258_01_11 ++ IC258_01_12
+noncomputable def SC258_01baa : ℕ := hcSortJoin SC258_01_11 SC258_01_12
+theorem AC258_01baa : Good localData 407571474359497285763 IC258_01baa SC258_01baa :=
+  Net.plus AC258_01_11 AC258_01_12 (by decide +kernel)
+
+def IC258_01babb : List ℕ := IC258_01_14 ++ IC258_01_15
+noncomputable def SC258_01babb : ℕ := hcSortJoin SC258_01_14 SC258_01_15
+theorem AC258_01babb : Good localData 407571474359497285763 IC258_01babb SC258_01babb :=
+  Net.plus AC258_01_14 AC258_01_15 (by decide +kernel)
+
+def IC258_01bab : List ℕ := IC258_01_13 ++ IC258_01babb
+noncomputable def SC258_01bab : ℕ := hcSortJoin SC258_01_13 SC258_01babb
+theorem AC258_01bab : Good localData 407571474359497285763 IC258_01bab SC258_01bab :=
+  Net.plus AC258_01_13 AC258_01babb (by decide +kernel)
+
+def IC258_01ba : List ℕ := IC258_01baa ++ IC258_01bab
+noncomputable def SC258_01ba : ℕ := hcSortJoin SC258_01baa SC258_01bab
+theorem AC258_01ba : Good localData 407571474359497285763 IC258_01ba SC258_01ba :=
+  Net.plus AC258_01baa AC258_01bab (by decide +kernel)
+
+def IC258_01bbab : List ℕ := IC258_01_17 ++ IC258_01_18
+noncomputable def SC258_01bbab : ℕ := hcSortJoin SC258_01_17 SC258_01_18
+theorem AC258_01bbab : Good localData 407571474359497285763 IC258_01bbab SC258_01bbab :=
+  Net.plus AC258_01_17 AC258_01_18 (by decide +kernel)
+
+def IC258_01bba : List ℕ := IC258_01_16 ++ IC258_01bbab
+noncomputable def SC258_01bba : ℕ := hcSortJoin SC258_01_16 SC258_01bbab
+theorem AC258_01bba : Good localData 407571474359497285763 IC258_01bba SC258_01bba :=
+  Net.plus AC258_01_16 AC258_01bbab (by decide +kernel)
+
+def IC258_01bbbb : List ℕ := IC258_01_20 ++ IC258_01_21
+noncomputable def SC258_01bbbb : ℕ := hcSortJoin SC258_01_20 SC258_01_21
+theorem AC258_01bbbb : Good localData 407571474359497285763 IC258_01bbbb SC258_01bbbb :=
+  Net.plus AC258_01_20 AC258_01_21 (by decide +kernel)
+
+def IC258_01bbb : List ℕ := IC258_01_19 ++ IC258_01bbbb
+noncomputable def SC258_01bbb : ℕ := hcSortJoin SC258_01_19 SC258_01bbbb
+theorem AC258_01bbb : Good localData 407571474359497285763 IC258_01bbb SC258_01bbb :=
+  Net.plus AC258_01_19 AC258_01bbbb (by decide +kernel)
+
+def IC258_01bb : List ℕ := IC258_01bba ++ IC258_01bbb
+noncomputable def SC258_01bb : ℕ := hcSortJoin SC258_01bba SC258_01bbb
+theorem AC258_01bb : Good localData 407571474359497285763 IC258_01bb SC258_01bb :=
+  Net.plus AC258_01bba AC258_01bbb (by decide +kernel)
+
+def IC258_01b : List ℕ := IC258_01ba ++ IC258_01bb
+noncomputable def SC258_01b : ℕ := hcSortJoin SC258_01ba SC258_01bb
+theorem AC258_01b : Good localData 407571474359497285763 IC258_01b SC258_01b :=
+  Net.plus AC258_01ba AC258_01bb (by decide +kernel)
+
+def IC258_01 : List ℕ := IC258_01a ++ IC258_01b
+noncomputable def SC258_01 : ℕ := hcSortJoin SC258_01a SC258_01b
+theorem AC258_01 : Good localData 407571474359497285763 IC258_01 SC258_01 :=
+  Net.plus AC258_01a AC258_01b (by decide +kernel)
+
+def MC258_01 : ℕ := hcMask [IC258_01_0, IC258_01_1, IC258_01_2, IC258_01_3, IC258_01_4, IC258_01_5, IC258_01_6, IC258_01_7, IC258_01_8, IC258_01_9, IC258_01_10, IC258_01_11, IC258_01_12, IC258_01_13, IC258_01_14, IC258_01_15, IC258_01_16, IC258_01_17, IC258_01_18, IC258_01_19, IC258_01_20, IC258_01_21]
+theorem FC258_01 : flags IC258_01 = MC258_01 := by decide +kernel
+theorem NC258_01 : IC258_01.length = 282 := by decide +kernel
+
+end Honeycomb.Pencil.Large

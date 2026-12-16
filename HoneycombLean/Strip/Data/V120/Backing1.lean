@@ -1,0 +1,296 @@
+module
+
+public import HoneycombLean.Strip.Data.V120.DotGrid
+public import HoneycombLean.Strip.EmitIndexed
+public import HoneycombLean.Strip.Data.V120.Ox1F00End
+public import HoneycombLean.Strip.Data.V120.Ox1F01End
+public import HoneycombLean.Strip.Data.V120.Ox1F02End
+public import HoneycombLean.Strip.Data.V120.Ox1F03End
+public import HoneycombLean.Strip.Data.V120.Ox1F10End
+public import HoneycombLean.Strip.Data.V120.Ox1F11End
+public import HoneycombLean.Strip.Data.V120.Ox1F12End
+public import HoneycombLean.Strip.Data.V120.Ox1F13End
+public import HoneycombLean.Strip.Data.V120.Ox1F20End
+public import HoneycombLean.Strip.Data.V120.Ox1F21End
+public import HoneycombLean.Strip.Data.V120.Ox1F22End
+public import HoneycombLean.Strip.Data.V120.Ox1F23End
+public import HoneycombLean.Strip.Data.V120.Ox1F30End
+public import HoneycombLean.Strip.Data.V120.Ox1F31End
+public import HoneycombLean.Strip.Data.V120.Ox1F32End
+public import HoneycombLean.Strip.Data.V120.Ox1F33End
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V120
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option Elab.async false
+set_option exponentiation.threshold 4194304
+
+noncomputable def Backing1 : Slices := [Ox1F0000,Ox1F0001,Ox1F0002,Ox1F0003,Ox1F0010,Ox1F0011,Ox1F0012,Ox1F0013,Ox1F0020,Ox1F0021,Ox1F0022,Ox1F0023,Ox1F0030,Ox1F0031,Ox1F0032,Ox1F0033,Ox1F0100,Ox1F0101,Ox1F0102,Ox1F0103,Ox1F0110,Ox1F0111,Ox1F0112,Ox1F0113,Ox1F0120,Ox1F0121,Ox1F0122,Ox1F0123,Ox1F0130,Ox1F0131,Ox1F0132,Ox1F0133,Ox1F0200,Ox1F0201,Ox1F0202,Ox1F0203,Ox1F0210,Ox1F0211,Ox1F0212,Ox1F0213,Ox1F0220,Ox1F0221,Ox1F0222,Ox1F0223,Ox1F0230,Ox1F0231,Ox1F0232,Ox1F0233,Ox1F0300,Ox1F0301,Ox1F0302,Ox1F0303,Ox1F0310,Ox1F0311,Ox1F0312,Ox1F0313,Ox1F0320,Ox1F0321,Ox1F0322,Ox1F0323,Ox1F0330,Ox1F0331,Ox1F0332,Ox1F0333,Ox1F1000,Ox1F1001,Ox1F1002,Ox1F1003,Ox1F1010,Ox1F1011,Ox1F1012,Ox1F1013,Ox1F1020,Ox1F1021,Ox1F1022,Ox1F1023,Ox1F1030,Ox1F1031,Ox1F1032,Ox1F1033,Ox1F1100,Ox1F1101,Ox1F1102,Ox1F1103,Ox1F1110,Ox1F1111,Ox1F1112,Ox1F1113,Ox1F1120,Ox1F1121,Ox1F1122,Ox1F1123,Ox1F1130,Ox1F1131,Ox1F1132,Ox1F1133,Ox1F1200,Ox1F1201,Ox1F1202,Ox1F1203,Ox1F1210,Ox1F1211,Ox1F1212,Ox1F1213,Ox1F1220,Ox1F1221,Ox1F1222,Ox1F1223,Ox1F1230,Ox1F1231,Ox1F1232,Ox1F1233,Ox1F1300,Ox1F1301,Ox1F1302,Ox1F1303,Ox1F1310,Ox1F1311,Ox1F1312,Ox1F1313,Ox1F1320,Ox1F1321,Ox1F1322,Ox1F1323,Ox1F1330,Ox1F1331,Ox1F1332,Ox1F1333,Ox1F2000,Ox1F2001,Ox1F2002,Ox1F2003,Ox1F2010,Ox1F2011,Ox1F2012,Ox1F2013,Ox1F2020,Ox1F2021,Ox1F2022,Ox1F2023,Ox1F2030,Ox1F2031,Ox1F2032,Ox1F2033,Ox1F2100,Ox1F2101,Ox1F2102,Ox1F2103,Ox1F2110,Ox1F2111,Ox1F2112,Ox1F2113,Ox1F2120,Ox1F2121,Ox1F2122,Ox1F2123,Ox1F2130,Ox1F2131,Ox1F2132,Ox1F2133,Ox1F2200,Ox1F2201,Ox1F2202,Ox1F2203,Ox1F2210,Ox1F2211,Ox1F2212,Ox1F2213,Ox1F2220,Ox1F2221,Ox1F2222,Ox1F2223,Ox1F2230,Ox1F2231,Ox1F2232,Ox1F2233,Ox1F2300,Ox1F2301,Ox1F2302,Ox1F2303,Ox1F2310,Ox1F2311,Ox1F2312,Ox1F2313,Ox1F2320,Ox1F2321,Ox1F2322,Ox1F2323,Ox1F2330,Ox1F2331,Ox1F2332,Ox1F2333,Ox1F3000,Ox1F3001,Ox1F3002,Ox1F3003,Ox1F3010,Ox1F3011,Ox1F3012,Ox1F3013,Ox1F3020,Ox1F3021,Ox1F3022,Ox1F3023,Ox1F3030,Ox1F3031,Ox1F3032,Ox1F3033,Ox1F3100,Ox1F3101,Ox1F3102,Ox1F3103,Ox1F3110,Ox1F3111,Ox1F3112,Ox1F3113,Ox1F3120,Ox1F3121,Ox1F3122,Ox1F3123,Ox1F3130,Ox1F3131,Ox1F3132,Ox1F3133,Ox1F3200,Ox1F3201,Ox1F3202,Ox1F3203,Ox1F3210,Ox1F3211,Ox1F3212,Ox1F3213,Ox1F3220,Ox1F3221,Ox1F3222,Ox1F3223,Ox1F3230,Ox1F3231,Ox1F3232,Ox1F3233,Ox1F3300,Ox1F3301,Ox1F3302,Ox1F3303,Ox1F3310,Ox1F3311,Ox1F3312,Ox1F3313,Ox1F3320,Ox1F3321,Ox1F3322,Ox1F3323,Ox1F3330,Ox1F3331,Ox1F3332,Ox1F3333]
+
+theorem Backing1_ok : tailData true Backing1 := by
+  intro c d
+  fin_cases c <;> fin_cases d
+  · exact Ox1F0000_tail
+  · exact Ox1F0001_tail
+  · exact Ox1F0002_tail
+  · exact Ox1F0003_tail
+  · exact Ox1F0010_tail
+  · exact Ox1F0011_tail
+  · exact Ox1F0012_tail
+  · exact Ox1F0013_tail
+  · exact Ox1F0020_tail
+  · exact Ox1F0021_tail
+  · exact Ox1F0022_tail
+  · exact Ox1F0023_tail
+  · exact Ox1F0030_tail
+  · exact Ox1F0031_tail
+  · exact Ox1F0032_tail
+  · exact Ox1F0033_tail
+  · exact Ox1F0100_tail
+  · exact Ox1F0101_tail
+  · exact Ox1F0102_tail
+  · exact Ox1F0103_tail
+  · exact Ox1F0110_tail
+  · exact Ox1F0111_tail
+  · exact Ox1F0112_tail
+  · exact Ox1F0113_tail
+  · exact Ox1F0120_tail
+  · exact Ox1F0121_tail
+  · exact Ox1F0122_tail
+  · exact Ox1F0123_tail
+  · exact Ox1F0130_tail
+  · exact Ox1F0131_tail
+  · exact Ox1F0132_tail
+  · exact Ox1F0133_tail
+  · exact Ox1F0200_tail
+  · exact Ox1F0201_tail
+  · exact Ox1F0202_tail
+  · exact Ox1F0203_tail
+  · exact Ox1F0210_tail
+  · exact Ox1F0211_tail
+  · exact Ox1F0212_tail
+  · exact Ox1F0213_tail
+  · exact Ox1F0220_tail
+  · exact Ox1F0221_tail
+  · exact Ox1F0222_tail
+  · exact Ox1F0223_tail
+  · exact Ox1F0230_tail
+  · exact Ox1F0231_tail
+  · exact Ox1F0232_tail
+  · exact Ox1F0233_tail
+  · exact Ox1F0300_tail
+  · exact Ox1F0301_tail
+  · exact Ox1F0302_tail
+  · exact Ox1F0303_tail
+  · exact Ox1F0310_tail
+  · exact Ox1F0311_tail
+  · exact Ox1F0312_tail
+  · exact Ox1F0313_tail
+  · exact Ox1F0320_tail
+  · exact Ox1F0321_tail
+  · exact Ox1F0322_tail
+  · exact Ox1F0323_tail
+  · exact Ox1F0330_tail
+  · exact Ox1F0331_tail
+  · exact Ox1F0332_tail
+  · exact Ox1F0333_tail
+  · exact Ox1F1000_tail
+  · exact Ox1F1001_tail
+  · exact Ox1F1002_tail
+  · exact Ox1F1003_tail
+  · exact Ox1F1010_tail
+  · exact Ox1F1011_tail
+  · exact Ox1F1012_tail
+  · exact Ox1F1013_tail
+  · exact Ox1F1020_tail
+  · exact Ox1F1021_tail
+  · exact Ox1F1022_tail
+  · exact Ox1F1023_tail
+  · exact Ox1F1030_tail
+  · exact Ox1F1031_tail
+  · exact Ox1F1032_tail
+  · exact Ox1F1033_tail
+  · exact Ox1F1100_tail
+  · exact Ox1F1101_tail
+  · exact Ox1F1102_tail
+  · exact Ox1F1103_tail
+  · exact Ox1F1110_tail
+  · exact Ox1F1111_tail
+  · exact Ox1F1112_tail
+  · exact Ox1F1113_tail
+  · exact Ox1F1120_tail
+  · exact Ox1F1121_tail
+  · exact Ox1F1122_tail
+  · exact Ox1F1123_tail
+  · exact Ox1F1130_tail
+  · exact Ox1F1131_tail
+  · exact Ox1F1132_tail
+  · exact Ox1F1133_tail
+  · exact Ox1F1200_tail
+  · exact Ox1F1201_tail
+  · exact Ox1F1202_tail
+  · exact Ox1F1203_tail
+  · exact Ox1F1210_tail
+  · exact Ox1F1211_tail
+  · exact Ox1F1212_tail
+  · exact Ox1F1213_tail
+  · exact Ox1F1220_tail
+  · exact Ox1F1221_tail
+  · exact Ox1F1222_tail
+  · exact Ox1F1223_tail
+  · exact Ox1F1230_tail
+  · exact Ox1F1231_tail
+  · exact Ox1F1232_tail
+  · exact Ox1F1233_tail
+  · exact Ox1F1300_tail
+  · exact Ox1F1301_tail
+  · exact Ox1F1302_tail
+  · exact Ox1F1303_tail
+  · exact Ox1F1310_tail
+  · exact Ox1F1311_tail
+  · exact Ox1F1312_tail
+  · exact Ox1F1313_tail
+  · exact Ox1F1320_tail
+  · exact Ox1F1321_tail
+  · exact Ox1F1322_tail
+  · exact Ox1F1323_tail
+  · exact Ox1F1330_tail
+  · exact Ox1F1331_tail
+  · exact Ox1F1332_tail
+  · exact Ox1F1333_tail
+  · exact Ox1F2000_tail
+  · exact Ox1F2001_tail
+  · exact Ox1F2002_tail
+  · exact Ox1F2003_tail
+  · exact Ox1F2010_tail
+  · exact Ox1F2011_tail
+  · exact Ox1F2012_tail
+  · exact Ox1F2013_tail
+  · exact Ox1F2020_tail
+  · exact Ox1F2021_tail
+  · exact Ox1F2022_tail
+  · exact Ox1F2023_tail
+  · exact Ox1F2030_tail
+  · exact Ox1F2031_tail
+  · exact Ox1F2032_tail
+  · exact Ox1F2033_tail
+  · exact Ox1F2100_tail
+  · exact Ox1F2101_tail
+  · exact Ox1F2102_tail
+  · exact Ox1F2103_tail
+  · exact Ox1F2110_tail
+  · exact Ox1F2111_tail
+  · exact Ox1F2112_tail
+  · exact Ox1F2113_tail
+  · exact Ox1F2120_tail
+  · exact Ox1F2121_tail
+  · exact Ox1F2122_tail
+  · exact Ox1F2123_tail
+  · exact Ox1F2130_tail
+  · exact Ox1F2131_tail
+  · exact Ox1F2132_tail
+  · exact Ox1F2133_tail
+  · exact Ox1F2200_tail
+  · exact Ox1F2201_tail
+  · exact Ox1F2202_tail
+  · exact Ox1F2203_tail
+  · exact Ox1F2210_tail
+  · exact Ox1F2211_tail
+  · exact Ox1F2212_tail
+  · exact Ox1F2213_tail
+  · exact Ox1F2220_tail
+  · exact Ox1F2221_tail
+  · exact Ox1F2222_tail
+  · exact Ox1F2223_tail
+  · exact Ox1F2230_tail
+  · exact Ox1F2231_tail
+  · exact Ox1F2232_tail
+  · exact Ox1F2233_tail
+  · exact Ox1F2300_tail
+  · exact Ox1F2301_tail
+  · exact Ox1F2302_tail
+  · exact Ox1F2303_tail
+  · exact Ox1F2310_tail
+  · exact Ox1F2311_tail
+  · exact Ox1F2312_tail
+  · exact Ox1F2313_tail
+  · exact Ox1F2320_tail
+  · exact Ox1F2321_tail
+  · exact Ox1F2322_tail
+  · exact Ox1F2323_tail
+  · exact Ox1F2330_tail
+  · exact Ox1F2331_tail
+  · exact Ox1F2332_tail
+  · exact Ox1F2333_tail
+  · exact Ox1F3000_tail
+  · exact Ox1F3001_tail
+  · exact Ox1F3002_tail
+  · exact Ox1F3003_tail
+  · exact Ox1F3010_tail
+  · exact Ox1F3011_tail
+  · exact Ox1F3012_tail
+  · exact Ox1F3013_tail
+  · exact Ox1F3020_tail
+  · exact Ox1F3021_tail
+  · exact Ox1F3022_tail
+  · exact Ox1F3023_tail
+  · exact Ox1F3030_tail
+  · exact Ox1F3031_tail
+  · exact Ox1F3032_tail
+  · exact Ox1F3033_tail
+  · exact Ox1F3100_tail
+  · exact Ox1F3101_tail
+  · exact Ox1F3102_tail
+  · exact Ox1F3103_tail
+  · exact Ox1F3110_tail
+  · exact Ox1F3111_tail
+  · exact Ox1F3112_tail
+  · exact Ox1F3113_tail
+  · exact Ox1F3120_tail
+  · exact Ox1F3121_tail
+  · exact Ox1F3122_tail
+  · exact Ox1F3123_tail
+  · exact Ox1F3130_tail
+  · exact Ox1F3131_tail
+  · exact Ox1F3132_tail
+  · exact Ox1F3133_tail
+  · exact Ox1F3200_tail
+  · exact Ox1F3201_tail
+  · exact Ox1F3202_tail
+  · exact Ox1F3203_tail
+  · exact Ox1F3210_tail
+  · exact Ox1F3211_tail
+  · exact Ox1F3212_tail
+  · exact Ox1F3213_tail
+  · exact Ox1F3220_tail
+  · exact Ox1F3221_tail
+  · exact Ox1F3222_tail
+  · exact Ox1F3223_tail
+  · exact Ox1F3230_tail
+  · exact Ox1F3231_tail
+  · exact Ox1F3232_tail
+  · exact Ox1F3233_tail
+  · exact Ox1F3300_tail
+  · exact Ox1F3301_tail
+  · exact Ox1F3302_tail
+  · exact Ox1F3303_tail
+  · exact Ox1F3310_tail
+  · exact Ox1F3311_tail
+  · exact Ox1F3312_tail
+  · exact Ox1F3313_tail
+  · exact Ox1F3320_tail
+  · exact Ox1F3321_tail
+  · exact Ox1F3322_tail
+  · exact Ox1F3323_tail
+  · exact Ox1F3330_tail
+  · exact Ox1F3331_tail
+  · exact Ox1F3332_tail
+  · exact Ox1F3333_tail
+
+end Honeycomb.Strip.Data.V120

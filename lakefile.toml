@@ -1,0 +1,28 @@
+name = "honeycomb_lean"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["HoneycombLean"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "HoneycombLean"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "XXZChallenge"
+
+[[lean_lib]]
+name = "XXZSolution"

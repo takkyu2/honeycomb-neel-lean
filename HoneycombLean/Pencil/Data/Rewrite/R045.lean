@@ -1,0 +1,33 @@
+module
+
+public import HoneycombLean.Pencil.Regroup
+public import HoneycombLean.Pencil.Data.Sums.H045
+public import HoneycombLean.Pencil.Data.Contracts.All
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Coloring
+
+open Honeycomb.Pencil.Large
+
+set_option Elab.async false
+set_option maxHeartbeats 500000000
+set_option maxRecDepth 90000
+
+def P045 : List ℕ := [77664649216, 86802433, 86802434, 86802435, 429583564800, 1898774529, 2167209986, 2234318851, 2234318856, 1965883408, 86835217, 1898774552, 86835225, 86835226, 1997783531520, 13173096449, 12971769858, 14582382595, 9683435528, 1160609802, 422412299, 15387688976, 1160609809, 690847763, 17266737176, 355303449, 623738906, 16662757440, 1227718722, 355303491, 10555850880, 1227718785, 288194691, 2368569480, 86868107, 11898028224, 422412481, 355303618, 757956808, 86868170, 959283408, 86868177, 247852826624, 1026424833, 1764622338, 5388500995, 1294860296, 1227751448, 959316032, 1764622464, 5388501184, 1429078528, 1294861824, 83234816000]
+noncomputable def J045 : ℕ := hcRegroup 16 221360929460242636931 SH045
+noncomputable def V045_0 : ℕ := hcMatchRows 0 221360929460242636931 P045 J045
+noncomputable def V045_1 : ℕ := hcMatchRows 1 221360929460242636931 P045 J045
+noncomputable def V045_2 : ℕ := hcMatchRows 2 221360929460242636931 P045 J045
+noncomputable def V045_3 : ℕ := hcMatchRows 3 221360929460242636931 P045 J045
+noncomputable def V045_4 : ℕ := hcMatchRows 4 221360929460242636931 P045 J045
+noncomputable def V045_5 : ℕ := hcMatchRows 5 221360929460242636931 P045 J045
+noncomputable def V045 : Fin 6 → ℕ := ![V045_0,V045_1,V045_2,V045_3,V045_4,V045_5]
+
+theorem W045 : Rewritten 221360929460242636931 SH045 V045 :=
+  rewritten (m := 16) (grouped := J045) (s := P045)
+    rules_valid (by decide +kernel) (by decide +kernel)
+
+#print axioms W045
+
+end Honeycomb.Pencil.Coloring

@@ -1,0 +1,233 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC294_04_0 : List ℕ := [9943811934, 10001270627, 7908476766, 7965935459, 9946957662, 10004416355, 7911622494, 7969081187, 9950103390, 10007562083]
+noncomputable def SC294_04_0 : ℕ := hcSortRow 15 IC294_04_0
+theorem AC294_04_0 : Good localData 407580482657995202693 IC294_04_0 SC294_04_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_1 : List ℕ := [7972226915, 10010707811, 17612617566, 17723553635, 19650582366, 19761481571, 17615763294, 17726699363, 19653728094, 19764627299, 17618909022, 17729845091, 19656873822, 19767773027, 17622054750, 17732990819, 19660019550, 19770918755, 17625200478, 17736136547, 19663165278, 19774064483, 17628346206, 17739282275, 19666311006, 19777210211, 17742428003, 19780355939, 17745573731, 19783501667, 6513641699, 7984244963, 7985031390, 8552442083]
+noncomputable def SC294_04_1 : ℕ := hcSortRow 15 IC294_04_1
+theorem AC294_04_1 : Good localData 407580482657995202693 IC294_04_1 SC294_04_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_2 : List ℕ := [10022725859, 10023512286, 10589976803, 11609512163, 6516787427, 7987390691, 7988177118, 8555587811, 10025871587, 10026658014]
+noncomputable def SC294_04_2 : ℕ := hcSortRow 15 IC294_04_2
+theorem AC294_04_2 : Good localData 407580482657995202693 IC294_04_2 SC294_04_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_3 : List ℕ := [10593122531, 11612657891, 6519933155, 7990536419, 7991322846, 8558733539, 10029017315, 10029803742, 10596268259, 11615803619]
+noncomputable def SC294_04_3 : ℕ := hcSortRow 15 IC294_04_3
+theorem AC294_04_3 : Good localData 407580482657995202693 IC294_04_3 SC294_04_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_4 : List ℕ := [6523078883, 7993682147, 7994468574, 8561879267, 10032163043, 10032949470, 10599413987, 11618949347, 6526224611, 7996827875]
+noncomputable def SC294_04_4 : ℕ := hcSortRow 15 IC294_04_4
+theorem AC294_04_4 : Good localData 407580482657995202693 IC294_04_4 SC294_04_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_5 : List ℕ := [7997614302, 8565024995, 10035308771, 10036095198, 10602559715, 11622095075, 6529370339, 7999973603, 8000760030, 8568170723]
+noncomputable def SC294_04_5 : ℕ := hcSortRow 15 IC294_04_5
+theorem AC294_04_5 : Good localData 407580482657995202693 IC294_04_5 SC294_04_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_6 : List ℕ := [10038454499, 10039240926, 10605705443, 11625240803, 6532516067, 8003119331, 8003905758, 8571316451, 10041600227, 10042386654]
+noncomputable def SC294_04_6 : ℕ := hcSortRow 15 IC294_04_6
+theorem AC294_04_6 : Good localData 407580482657995202693 IC294_04_6 SC294_04_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_7 : List ℕ := [10608851171, 11628386531, 6535661795, 8006265059, 8007051486, 8574462179, 10044745955, 10045532382, 10611996899, 11631532259]
+noncomputable def SC294_04_7 : ℕ := hcSortRow 15 IC294_04_7
+theorem AC294_04_7 : Good localData 407580482657995202693 IC294_04_7 SC294_04_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_8 : List ℕ := [8009410787, 8010197214, 10047891683, 10048678110, 8012556515, 8013342942, 10051037411, 10051823838, 8015702243, 8016488670]
+noncomputable def SC294_04_8 : ℕ := hcSortRow 15 IC294_04_8
+theorem AC294_04_8 : Good localData 407580482657995202693 IC294_04_8 SC294_04_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_9 : List ℕ := [10054183139, 10054969566, 8018847971, 8019634398, 10057328867, 10058115294, 8021993699, 8022780126, 10060474595, 10061261022]
+noncomputable def SC294_04_9 : ℕ := hcSortRow 15 IC294_04_9
+theorem AC294_04_9 : Good localData 407580482657995202693 IC294_04_9 SC294_04_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_10 : List ℕ := [8025139427, 8025925854, 10063620323, 10064406750, 8028285155, 8029071582, 10066766051, 10067552478, 8031430883, 8032217310]
+noncomputable def SC294_04_10 : ℕ := hcSortRow 15 IC294_04_10
+theorem AC294_04_10 : Good localData 407580482657995202693 IC294_04_10 SC294_04_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_11 : List ℕ := [10069911779, 10070698206, 17779722467, 17780508894, 19764136163, 19818399966, 17782868195, 17783654622, 19767281891, 19821545694, 17786013923, 17786800350, 19770427619, 19824691422, 17789159651, 17789946078, 19773573347, 19827837150, 17792305379, 17793091806, 19776719075, 19830982878, 17795451107, 17796237534, 19779864803, 19834128606, 17798596835, 17799383262, 19783010531, 19837274334, 17801742563, 17802528990, 19786156259, 19840420062, 17804888291, 17805674718, 19843565790, 6512794200, 7873604184]
+noncomputable def SC294_04_11 : ℕ := hcSortRow 15 IC294_04_11
+theorem AC294_04_11 : Good localData 407580482657995202693 IC294_04_11 SC294_04_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_12 : List ℕ := [7928703585, 8551594584, 9912085080, 9967184481, 10589166168, 11608701528, 6515939928, 7876749912, 7931849313, 8554740312]
+noncomputable def SC294_04_12 : ℕ := hcSortRow 15 IC294_04_12
+theorem AC294_04_12 : Good localData 407580482657995202693 IC294_04_12 SC294_04_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_13 : List ℕ := [9915230808, 9970330209, 10592311896, 11611847256, 6519085656, 7879895640, 7934995041, 8557886040, 9918376536, 9973475937]
+noncomputable def SC294_04_13 : ℕ := hcSortRow 15 IC294_04_13
+theorem AC294_04_13 : Good localData 407580482657995202693 IC294_04_13 SC294_04_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_14 : List ℕ := [10595457624, 11614992984, 6522231384, 7883041368, 7938140769, 8561031768, 9921522264, 9976621665, 10598603352, 11618138712]
+noncomputable def SC294_04_14 : ℕ := hcSortRow 15 IC294_04_14
+theorem AC294_04_14 : Good localData 407580482657995202693 IC294_04_14 SC294_04_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_15 : List ℕ := [6525377112, 7886187096, 7941286497, 8564177496, 9924667992, 9979767393, 10601749080, 11621284440, 6528522840, 7889332824]
+noncomputable def SC294_04_15 : ℕ := hcSortRow 15 IC294_04_15
+theorem AC294_04_15 : Good localData 407580482657995202693 IC294_04_15 SC294_04_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_16 : List ℕ := [7944432225, 8567323224, 9927813720, 9982913121, 10604894808, 11624430168, 6531668568, 7892478552, 7947577953, 8570468952]
+noncomputable def SC294_04_16 : ℕ := hcSortRow 15 IC294_04_16
+theorem AC294_04_16 : Good localData 407580482657995202693 IC294_04_16 SC294_04_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_17 : List ℕ := [9930959448, 9986058849, 10608040536, 11627575896, 6534814296, 7895624280, 7950723681, 8573614680, 9934105176, 9989204577]
+noncomputable def SC294_04_17 : ℕ := hcSortRow 15 IC294_04_17
+theorem AC294_04_17 : Good localData 407580482657995202693 IC294_04_17 SC294_04_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_18 : List ℕ := [10611186264, 11630721624, 7898770008, 7953869409, 9937250904, 9992350305, 7901915736, 7957015137, 9940396632, 9995496033]
+noncomputable def SC294_04_18 : ℕ := hcSortRow 15 IC294_04_18
+theorem AC294_04_18 : Good localData 407580482657995202693 IC294_04_18 SC294_04_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_19 : List ℕ := [7905061464, 7960160865, 9943542360, 9998641761, 7908207192, 7963306593, 9946688088, 10001787489, 7911352920, 7966452321]
+noncomputable def SC294_04_19 : ℕ := hcSortRow 15 IC294_04_19
+theorem AC294_04_19 : Good localData 407580482657995202693 IC294_04_19 SC294_04_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_20 : List ℕ := [9949833816, 10004933217, 7914498648, 7969598049, 9952979544, 10008078945, 7972743777, 10011224673, 17668971096, 17724070497, 19706899032, 19761998433, 17672116824, 17727216225, 19710044760, 19765144161, 17675262552, 17730361953, 19713190488, 19768289889, 17678408280, 17733507681, 19716336216, 19771435617]
+noncomputable def SC294_04_20 : ℕ := hcSortRow 15 IC294_04_20
+theorem AC294_04_20 : Good localData 407580482657995202693 IC294_04_20 SC294_04_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC294_04_21 : List ℕ := [17681554008, 17736653409, 19719481944, 19774581345, 17684699736, 17739799137, 19722627672, 19777727073, 17687845464, 17742944865, 19725773400, 19780872801, 17746090593, 19784018529]
+noncomputable def SC294_04_21 : ℕ := hcSortRow 13 IC294_04_21
+theorem AC294_04_21 : Good localData 407580482657995202693 IC294_04_21 SC294_04_21 :=
+  Net.leaf (m := 13) (by decide +kernel)
+
+def IC294_04aaa : List ℕ := IC294_04_0 ++ IC294_04_1
+noncomputable def SC294_04aaa : ℕ := hcSortJoin SC294_04_0 SC294_04_1
+theorem AC294_04aaa : Good localData 407580482657995202693 IC294_04aaa SC294_04aaa :=
+  Net.plus AC294_04_0 AC294_04_1 (by decide +kernel)
+
+def IC294_04aabb : List ℕ := IC294_04_3 ++ IC294_04_4
+noncomputable def SC294_04aabb : ℕ := hcSortJoin SC294_04_3 SC294_04_4
+theorem AC294_04aabb : Good localData 407580482657995202693 IC294_04aabb SC294_04aabb :=
+  Net.plus AC294_04_3 AC294_04_4 (by decide +kernel)
+
+def IC294_04aab : List ℕ := IC294_04_2 ++ IC294_04aabb
+noncomputable def SC294_04aab : ℕ := hcSortJoin SC294_04_2 SC294_04aabb
+theorem AC294_04aab : Good localData 407580482657995202693 IC294_04aab SC294_04aab :=
+  Net.plus AC294_04_2 AC294_04aabb (by decide +kernel)
+
+def IC294_04aa : List ℕ := IC294_04aaa ++ IC294_04aab
+noncomputable def SC294_04aa : ℕ := hcSortJoin SC294_04aaa SC294_04aab
+theorem AC294_04aa : Good localData 407580482657995202693 IC294_04aa SC294_04aa :=
+  Net.plus AC294_04aaa AC294_04aab (by decide +kernel)
+
+def IC294_04abab : List ℕ := IC294_04_6 ++ IC294_04_7
+noncomputable def SC294_04abab : ℕ := hcSortJoin SC294_04_6 SC294_04_7
+theorem AC294_04abab : Good localData 407580482657995202693 IC294_04abab SC294_04abab :=
+  Net.plus AC294_04_6 AC294_04_7 (by decide +kernel)
+
+def IC294_04aba : List ℕ := IC294_04_5 ++ IC294_04abab
+noncomputable def SC294_04aba : ℕ := hcSortJoin SC294_04_5 SC294_04abab
+theorem AC294_04aba : Good localData 407580482657995202693 IC294_04aba SC294_04aba :=
+  Net.plus AC294_04_5 AC294_04abab (by decide +kernel)
+
+def IC294_04abbb : List ℕ := IC294_04_9 ++ IC294_04_10
+noncomputable def SC294_04abbb : ℕ := hcSortJoin SC294_04_9 SC294_04_10
+theorem AC294_04abbb : Good localData 407580482657995202693 IC294_04abbb SC294_04abbb :=
+  Net.plus AC294_04_9 AC294_04_10 (by decide +kernel)
+
+def IC294_04abb : List ℕ := IC294_04_8 ++ IC294_04abbb
+noncomputable def SC294_04abb : ℕ := hcSortJoin SC294_04_8 SC294_04abbb
+theorem AC294_04abb : Good localData 407580482657995202693 IC294_04abb SC294_04abb :=
+  Net.plus AC294_04_8 AC294_04abbb (by decide +kernel)
+
+def IC294_04ab : List ℕ := IC294_04aba ++ IC294_04abb
+noncomputable def SC294_04ab : ℕ := hcSortJoin SC294_04aba SC294_04abb
+theorem AC294_04ab : Good localData 407580482657995202693 IC294_04ab SC294_04ab :=
+  Net.plus AC294_04aba AC294_04abb (by decide +kernel)
+
+def IC294_04a : List ℕ := IC294_04aa ++ IC294_04ab
+noncomputable def SC294_04a : ℕ := hcSortJoin SC294_04aa SC294_04ab
+theorem AC294_04a : Good localData 407580482657995202693 IC294_04a SC294_04a :=
+  Net.plus AC294_04aa AC294_04ab (by decide +kernel)
+
+def IC294_04baa : List ℕ := IC294_04_11 ++ IC294_04_12
+noncomputable def SC294_04baa : ℕ := hcSortJoin SC294_04_11 SC294_04_12
+theorem AC294_04baa : Good localData 407580482657995202693 IC294_04baa SC294_04baa :=
+  Net.plus AC294_04_11 AC294_04_12 (by decide +kernel)
+
+def IC294_04babb : List ℕ := IC294_04_14 ++ IC294_04_15
+noncomputable def SC294_04babb : ℕ := hcSortJoin SC294_04_14 SC294_04_15
+theorem AC294_04babb : Good localData 407580482657995202693 IC294_04babb SC294_04babb :=
+  Net.plus AC294_04_14 AC294_04_15 (by decide +kernel)
+
+def IC294_04bab : List ℕ := IC294_04_13 ++ IC294_04babb
+noncomputable def SC294_04bab : ℕ := hcSortJoin SC294_04_13 SC294_04babb
+theorem AC294_04bab : Good localData 407580482657995202693 IC294_04bab SC294_04bab :=
+  Net.plus AC294_04_13 AC294_04babb (by decide +kernel)
+
+def IC294_04ba : List ℕ := IC294_04baa ++ IC294_04bab
+noncomputable def SC294_04ba : ℕ := hcSortJoin SC294_04baa SC294_04bab
+theorem AC294_04ba : Good localData 407580482657995202693 IC294_04ba SC294_04ba :=
+  Net.plus AC294_04baa AC294_04bab (by decide +kernel)
+
+def IC294_04bbab : List ℕ := IC294_04_17 ++ IC294_04_18
+noncomputable def SC294_04bbab : ℕ := hcSortJoin SC294_04_17 SC294_04_18
+theorem AC294_04bbab : Good localData 407580482657995202693 IC294_04bbab SC294_04bbab :=
+  Net.plus AC294_04_17 AC294_04_18 (by decide +kernel)
+
+def IC294_04bba : List ℕ := IC294_04_16 ++ IC294_04bbab
+noncomputable def SC294_04bba : ℕ := hcSortJoin SC294_04_16 SC294_04bbab
+theorem AC294_04bba : Good localData 407580482657995202693 IC294_04bba SC294_04bba :=
+  Net.plus AC294_04_16 AC294_04bbab (by decide +kernel)
+
+def IC294_04bbbb : List ℕ := IC294_04_20 ++ IC294_04_21
+noncomputable def SC294_04bbbb : ℕ := hcSortJoin SC294_04_20 SC294_04_21
+theorem AC294_04bbbb : Good localData 407580482657995202693 IC294_04bbbb SC294_04bbbb :=
+  Net.plus AC294_04_20 AC294_04_21 (by decide +kernel)
+
+def IC294_04bbb : List ℕ := IC294_04_19 ++ IC294_04bbbb
+noncomputable def SC294_04bbb : ℕ := hcSortJoin SC294_04_19 SC294_04bbbb
+theorem AC294_04bbb : Good localData 407580482657995202693 IC294_04bbb SC294_04bbb :=
+  Net.plus AC294_04_19 AC294_04bbbb (by decide +kernel)
+
+def IC294_04bb : List ℕ := IC294_04bba ++ IC294_04bbb
+noncomputable def SC294_04bb : ℕ := hcSortJoin SC294_04bba SC294_04bbb
+theorem AC294_04bb : Good localData 407580482657995202693 IC294_04bb SC294_04bb :=
+  Net.plus AC294_04bba AC294_04bbb (by decide +kernel)
+
+def IC294_04b : List ℕ := IC294_04ba ++ IC294_04bb
+noncomputable def SC294_04b : ℕ := hcSortJoin SC294_04ba SC294_04bb
+theorem AC294_04b : Good localData 407580482657995202693 IC294_04b SC294_04b :=
+  Net.plus AC294_04ba AC294_04bb (by decide +kernel)
+
+def IC294_04 : List ℕ := IC294_04a ++ IC294_04b
+noncomputable def SC294_04 : ℕ := hcSortJoin SC294_04a SC294_04b
+theorem AC294_04 : Good localData 407580482657995202693 IC294_04 SC294_04 :=
+  Net.plus AC294_04a AC294_04b (by decide +kernel)
+
+def MC294_04 : ℕ := hcMask [IC294_04_0, IC294_04_1, IC294_04_2, IC294_04_3, IC294_04_4, IC294_04_5, IC294_04_6, IC294_04_7, IC294_04_8, IC294_04_9, IC294_04_10, IC294_04_11, IC294_04_12, IC294_04_13, IC294_04_14, IC294_04_15, IC294_04_16, IC294_04_17, IC294_04_18, IC294_04_19, IC294_04_20, IC294_04_21]
+theorem FC294_04 : flags IC294_04 = MC294_04 := by decide +kernel
+theorem NC294_04 : IC294_04.length = 291 := by decide +kernel
+
+end Honeycomb.Pencil.Large

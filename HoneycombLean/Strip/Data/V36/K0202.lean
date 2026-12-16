@@ -1,0 +1,31 @@
+module
+
+public import HoneycombLean.Strip.Operations
+public import HoneycombLean.Strip.Data.V36.Q02
+
+@[expose] public section
+
+namespace Honeycomb.Strip.Data.V36
+
+open Honeycomb.Strip.Lanes
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+
+set_option exponentiation.threshold 524288
+
+noncomputable def K0202num : List ℕ := stripWeighted 54 176 240 8 60 30 weights0 Q02
+
+theorem K0202num_eq : weightedPart 54 176 240 8 60 30 weights0 Q02 = K0202num := by decide +kernel
+
+noncomputable def K0202 : List ℕ := stripFloor 176 58 50 1 weights0 60 K0202num
+
+theorem K0202_length : K0202.length = 30 := by rfl
+
+theorem K0202_eq : checkRows 176 58 (2^50) true weights0 K0202num
+    (weights0.drop 60) K0202 = true := by decide +kernel
+
+theorem K0202_size : within 58 72 240 (60 * 2^50)
+    (expanded 58 72 8 240 K0202) = true := by decide +kernel
+
+end Honeycomb.Strip.Data.V36

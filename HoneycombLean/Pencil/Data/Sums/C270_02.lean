@@ -1,0 +1,233 @@
+module
+
+public import HoneycombLean.Pencil.Net
+public import HoneycombLean.Pencil.Data.Dual.LocalData
+
+@[expose] public section
+
+namespace Honeycomb.Pencil.Large
+
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 50000
+set_option Elab.async false
+
+def IC270_02_0 : List ℕ := [1432577891, 3414521694, 3470948195, 1379297118, 1435723619, 3417667422, 3474093923, 1438869347, 3477239651, 13309384542, 13365983075, 13366044505, 15347939166, 15404549987, 15404611417, 13312530270, 13369128803, 13369190233, 15351084894]
+noncomputable def SC270_02_0 : ℕ := hcSortRow 15 IC270_02_0
+theorem AC270_02_0 : Good localData 407580343003243356292 IC270_02_0 SC270_02_0 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_1 : List ℕ := [15407695715, 15407757145, 13372274531, 13372335961, 15410841443, 15410902873, 227051747, 1472366819, 1473005790, 2265016547, 3510737123, 3511376094, 4303558883, 5268904163, 230197475]
+noncomputable def SC270_02_1 : ℕ := hcSortRow 15 IC270_02_1
+theorem AC270_02_1 : Good localData 407580343003243356292 IC270_02_1 SC270_02_1 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_2 : List ℕ := [1475512547, 1476151518, 2268162275, 3513882851, 3514521822, 4306704611, 5272049891, 233343203, 1478658275, 1479297246]
+noncomputable def SC270_02_2 : ℕ := hcSortRow 15 IC270_02_2
+theorem AC270_02_2 : Good localData 407580343003243356292 IC270_02_2 SC270_02_2 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_3 : List ℕ := [2271308003, 3517028579, 3517667550, 4309850339, 5275195619, 236488931, 1481804003, 1482442974, 2274453731, 3520174307]
+noncomputable def SC270_02_3 : ℕ := hcSortRow 15 IC270_02_3
+theorem AC270_02_3 : Good localData 407580343003243356292 IC270_02_3 SC270_02_3 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_4 : List ℕ := [3520813278, 4312996067, 5278341347, 239634659, 1484949731, 1485588702, 2277599459, 3523320035, 3523959006, 4316141795, 1488095459, 1488734430]
+noncomputable def SC270_02_4 : ℕ := hcSortRow 15 IC270_02_4
+theorem AC270_02_4 : Good localData 407580343003243356292 IC270_02_4 SC270_02_4 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_5 : List ℕ := [3526465763, 3527104734, 1491241187, 1491880158, 3529611491, 3530250462, 1494386915, 1495025886, 3532757219, 3533396190]
+noncomputable def SC270_02_5 : ℕ := hcSortRow 15 IC270_02_5
+theorem AC270_02_5 : Good localData 407580343003243356292 IC270_02_5 SC270_02_5 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_6 : List ℕ := [1497532643, 1498171614, 3535902947, 3536541918, 13421230307, 13421869278, 15459821795, 15460460766, 13424376035, 13425015006, 15462967523, 15463606494, 13427521763, 13428160734, 15466113251, 15466752222, 13430667491, 13431306462, 15469258979, 15469897950, 226794072, 1418201688, 1418447457, 2211281496]
+noncomputable def SC270_02_6 : ℕ := hcSortRow 15 IC270_02_6
+theorem AC270_02_6 : Good localData 407580343003243356292 IC270_02_6 SC270_02_6 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_7 : List ℕ := [3456571992, 3456817761, 4249823832, 5268646488, 229939800, 1421347416, 1421593185, 2214427224, 3459717720, 3459963489]
+noncomputable def SC270_02_7 : ℕ := hcSortRow 15 IC270_02_7
+theorem AC270_02_7 : Good localData 407580343003243356292 IC270_02_7 SC270_02_7 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_8 : List ℕ := [4252969560, 5271792216, 233085528, 1424493144, 1424738913, 2217572952, 3462863448, 3463109217, 4256115288, 5274937944]
+noncomputable def SC270_02_8 : ℕ := hcSortRow 15 IC270_02_8
+theorem AC270_02_8 : Good localData 407580343003243356292 IC270_02_8 SC270_02_8 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_9 : List ℕ := [236231256, 1427638872, 1427884641, 2220718680, 3466009176, 3466254945, 4259261016, 5278083672, 239376984, 1430784600, 1431030369]
+noncomputable def SC270_02_9 : ℕ := hcSortRow 15 IC270_02_9
+theorem AC270_02_9 : Good localData 407580343003243356292 IC270_02_9 SC270_02_9 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_10 : List ℕ := [3469154904, 3469400673, 1433930328, 1434176097, 3472300632, 3472546401, 1437076056, 1437321825, 3475446360, 3475692129]
+noncomputable def SC270_02_10 : ℕ := hcSortRow 15 IC270_02_10
+theorem AC270_02_10 : Good localData 407580343003243356292 IC270_02_10 SC270_02_10 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_11 : List ℕ := [1440221784, 1440467553, 3478592088, 3478837857, 13420616280, 13420984929, 15459207768, 15459576417, 13423762008, 13424130657, 15462353496, 15462722145, 13426907736, 13427276385, 15465499224, 15465867873, 13430053464, 13430422113, 15468644952, 15469013601, 170798040, 1359723480, 1416457183, 2208762840]
+noncomputable def SC270_02_11 : ℕ := hcSortRow 15 IC270_02_11
+theorem AC270_02_11 : Good localData 407580343003243356292 IC270_02_11 SC270_02_11 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_12 : List ℕ := [3398093784, 3454827487, 4247256024, 5266078680, 173943768, 1362869208, 1419602911, 2211908568, 3401239512, 3457973215]
+noncomputable def SC270_02_12 : ℕ := hcSortRow 15 IC270_02_12
+theorem AC270_02_12 : Good localData 407580343003243356292 IC270_02_12 SC270_02_12 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_13 : List ℕ := [4250401752, 5269224408, 177089496, 1366014936, 1422748639, 2215054296, 3404385240, 3461118943, 4253547480, 5272370136]
+noncomputable def SC270_02_13 : ℕ := hcSortRow 15 IC270_02_13
+theorem AC270_02_13 : Good localData 407580343003243356292 IC270_02_13 SC270_02_13 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_14 : List ℕ := [180235224, 1369160664, 1425894367, 2218200024, 3407530968, 3464264671, 4256693208, 5275515864, 1372306392, 1429040095]
+noncomputable def SC270_02_14 : ℕ := hcSortRow 15 IC270_02_14
+theorem AC270_02_14 : Good localData 407580343003243356292 IC270_02_14 SC270_02_14 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_15 : List ℕ := [3410676696, 3467410399, 1375452120, 1432185823, 3413822424, 3470556127, 1378597848, 1435331551, 3416968152, 3473701855]
+noncomputable def SC270_02_15 : ℕ := hcSortRow 15 IC270_02_15
+theorem AC270_02_15 : Good localData 407580343003243356292 IC270_02_15 SC270_02_15 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_16 : List ℕ := [1438477279, 3476847583, 13308685272, 13365418975, 13365861345, 15347227608, 15403985887, 15404428257, 13311831000, 13368564703, 13369007073, 15350373336, 15407131615, 15407573985, 13371710431, 13372152801, 15410277343, 15410719713, 171018477, 1359943917, 1416591588, 2208983277, 3398314221, 3454961892]
+noncomputable def SC270_02_16 : ℕ := hcSortRow 15 IC270_02_16
+theorem AC270_02_16 : Good localData 407580343003243356292 IC270_02_16 SC270_02_16 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_17 : List ℕ := [4247476461, 5266299117, 174164205, 1363089645, 1419737316, 2212129005, 3401459949, 3458107620, 4250622189, 5269444845]
+noncomputable def SC270_02_17 : ℕ := hcSortRow 15 IC270_02_17
+theorem AC270_02_17 : Good localData 407580343003243356292 IC270_02_17 SC270_02_17 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_18 : List ℕ := [177309933, 1366235373, 1422883044, 2215274733, 3404605677, 3461253348, 4253767917, 5272590573, 180455661, 1369381101]
+noncomputable def SC270_02_18 : ℕ := hcSortRow 15 IC270_02_18
+theorem AC270_02_18 : Good localData 407580343003243356292 IC270_02_18 SC270_02_18 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_19 : List ℕ := [1426028772, 2218420461, 3407751405, 3464399076, 4256913645, 5275736301, 1372526829, 1429174500, 3410897133, 3467544804]
+noncomputable def SC270_02_19 : ℕ := hcSortRow 15 IC270_02_19
+theorem AC270_02_19 : Good localData 407580343003243356292 IC270_02_19 SC270_02_19 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_20 : List ℕ := [1375672557, 1432320228, 3414042861, 3470690532, 1378818285, 1435465956, 3417188589, 3473836260, 1438611684, 3476981988, 13308905709, 13365602532, 13421623530, 15347448045]
+noncomputable def SC270_02_20 : ℕ := hcSortRow 15 IC270_02_20
+theorem AC270_02_20 : Good localData 407580343003243356292 IC270_02_20 SC270_02_20 :=
+  Net.leaf (m := 15) (by decide +kernel)
+
+def IC270_02_21 : List ℕ := [15404169444, 15460215018, 13312051437, 13368748260, 13424769258, 15350593773, 15407315172, 15463360746, 13371893988, 13427914986, 15410460900, 15466506474, 13431060714, 15469652202]
+noncomputable def SC270_02_21 : ℕ := hcSortRow 13 IC270_02_21
+theorem AC270_02_21 : Good localData 407580343003243356292 IC270_02_21 SC270_02_21 :=
+  Net.leaf (m := 13) (by decide +kernel)
+
+def IC270_02aaa : List ℕ := IC270_02_0 ++ IC270_02_1
+noncomputable def SC270_02aaa : ℕ := hcSortJoin SC270_02_0 SC270_02_1
+theorem AC270_02aaa : Good localData 407580343003243356292 IC270_02aaa SC270_02aaa :=
+  Net.plus AC270_02_0 AC270_02_1 (by decide +kernel)
+
+def IC270_02aabb : List ℕ := IC270_02_3 ++ IC270_02_4
+noncomputable def SC270_02aabb : ℕ := hcSortJoin SC270_02_3 SC270_02_4
+theorem AC270_02aabb : Good localData 407580343003243356292 IC270_02aabb SC270_02aabb :=
+  Net.plus AC270_02_3 AC270_02_4 (by decide +kernel)
+
+def IC270_02aab : List ℕ := IC270_02_2 ++ IC270_02aabb
+noncomputable def SC270_02aab : ℕ := hcSortJoin SC270_02_2 SC270_02aabb
+theorem AC270_02aab : Good localData 407580343003243356292 IC270_02aab SC270_02aab :=
+  Net.plus AC270_02_2 AC270_02aabb (by decide +kernel)
+
+def IC270_02aa : List ℕ := IC270_02aaa ++ IC270_02aab
+noncomputable def SC270_02aa : ℕ := hcSortJoin SC270_02aaa SC270_02aab
+theorem AC270_02aa : Good localData 407580343003243356292 IC270_02aa SC270_02aa :=
+  Net.plus AC270_02aaa AC270_02aab (by decide +kernel)
+
+def IC270_02abab : List ℕ := IC270_02_6 ++ IC270_02_7
+noncomputable def SC270_02abab : ℕ := hcSortJoin SC270_02_6 SC270_02_7
+theorem AC270_02abab : Good localData 407580343003243356292 IC270_02abab SC270_02abab :=
+  Net.plus AC270_02_6 AC270_02_7 (by decide +kernel)
+
+def IC270_02aba : List ℕ := IC270_02_5 ++ IC270_02abab
+noncomputable def SC270_02aba : ℕ := hcSortJoin SC270_02_5 SC270_02abab
+theorem AC270_02aba : Good localData 407580343003243356292 IC270_02aba SC270_02aba :=
+  Net.plus AC270_02_5 AC270_02abab (by decide +kernel)
+
+def IC270_02abbb : List ℕ := IC270_02_9 ++ IC270_02_10
+noncomputable def SC270_02abbb : ℕ := hcSortJoin SC270_02_9 SC270_02_10
+theorem AC270_02abbb : Good localData 407580343003243356292 IC270_02abbb SC270_02abbb :=
+  Net.plus AC270_02_9 AC270_02_10 (by decide +kernel)
+
+def IC270_02abb : List ℕ := IC270_02_8 ++ IC270_02abbb
+noncomputable def SC270_02abb : ℕ := hcSortJoin SC270_02_8 SC270_02abbb
+theorem AC270_02abb : Good localData 407580343003243356292 IC270_02abb SC270_02abb :=
+  Net.plus AC270_02_8 AC270_02abbb (by decide +kernel)
+
+def IC270_02ab : List ℕ := IC270_02aba ++ IC270_02abb
+noncomputable def SC270_02ab : ℕ := hcSortJoin SC270_02aba SC270_02abb
+theorem AC270_02ab : Good localData 407580343003243356292 IC270_02ab SC270_02ab :=
+  Net.plus AC270_02aba AC270_02abb (by decide +kernel)
+
+def IC270_02a : List ℕ := IC270_02aa ++ IC270_02ab
+noncomputable def SC270_02a : ℕ := hcSortJoin SC270_02aa SC270_02ab
+theorem AC270_02a : Good localData 407580343003243356292 IC270_02a SC270_02a :=
+  Net.plus AC270_02aa AC270_02ab (by decide +kernel)
+
+def IC270_02baa : List ℕ := IC270_02_11 ++ IC270_02_12
+noncomputable def SC270_02baa : ℕ := hcSortJoin SC270_02_11 SC270_02_12
+theorem AC270_02baa : Good localData 407580343003243356292 IC270_02baa SC270_02baa :=
+  Net.plus AC270_02_11 AC270_02_12 (by decide +kernel)
+
+def IC270_02babb : List ℕ := IC270_02_14 ++ IC270_02_15
+noncomputable def SC270_02babb : ℕ := hcSortJoin SC270_02_14 SC270_02_15
+theorem AC270_02babb : Good localData 407580343003243356292 IC270_02babb SC270_02babb :=
+  Net.plus AC270_02_14 AC270_02_15 (by decide +kernel)
+
+def IC270_02bab : List ℕ := IC270_02_13 ++ IC270_02babb
+noncomputable def SC270_02bab : ℕ := hcSortJoin SC270_02_13 SC270_02babb
+theorem AC270_02bab : Good localData 407580343003243356292 IC270_02bab SC270_02bab :=
+  Net.plus AC270_02_13 AC270_02babb (by decide +kernel)
+
+def IC270_02ba : List ℕ := IC270_02baa ++ IC270_02bab
+noncomputable def SC270_02ba : ℕ := hcSortJoin SC270_02baa SC270_02bab
+theorem AC270_02ba : Good localData 407580343003243356292 IC270_02ba SC270_02ba :=
+  Net.plus AC270_02baa AC270_02bab (by decide +kernel)
+
+def IC270_02bbab : List ℕ := IC270_02_17 ++ IC270_02_18
+noncomputable def SC270_02bbab : ℕ := hcSortJoin SC270_02_17 SC270_02_18
+theorem AC270_02bbab : Good localData 407580343003243356292 IC270_02bbab SC270_02bbab :=
+  Net.plus AC270_02_17 AC270_02_18 (by decide +kernel)
+
+def IC270_02bba : List ℕ := IC270_02_16 ++ IC270_02bbab
+noncomputable def SC270_02bba : ℕ := hcSortJoin SC270_02_16 SC270_02bbab
+theorem AC270_02bba : Good localData 407580343003243356292 IC270_02bba SC270_02bba :=
+  Net.plus AC270_02_16 AC270_02bbab (by decide +kernel)
+
+def IC270_02bbbb : List ℕ := IC270_02_20 ++ IC270_02_21
+noncomputable def SC270_02bbbb : ℕ := hcSortJoin SC270_02_20 SC270_02_21
+theorem AC270_02bbbb : Good localData 407580343003243356292 IC270_02bbbb SC270_02bbbb :=
+  Net.plus AC270_02_20 AC270_02_21 (by decide +kernel)
+
+def IC270_02bbb : List ℕ := IC270_02_19 ++ IC270_02bbbb
+noncomputable def SC270_02bbb : ℕ := hcSortJoin SC270_02_19 SC270_02bbbb
+theorem AC270_02bbb : Good localData 407580343003243356292 IC270_02bbb SC270_02bbb :=
+  Net.plus AC270_02_19 AC270_02bbbb (by decide +kernel)
+
+def IC270_02bb : List ℕ := IC270_02bba ++ IC270_02bbb
+noncomputable def SC270_02bb : ℕ := hcSortJoin SC270_02bba SC270_02bbb
+theorem AC270_02bb : Good localData 407580343003243356292 IC270_02bb SC270_02bb :=
+  Net.plus AC270_02bba AC270_02bbb (by decide +kernel)
+
+def IC270_02b : List ℕ := IC270_02ba ++ IC270_02bb
+noncomputable def SC270_02b : ℕ := hcSortJoin SC270_02ba SC270_02bb
+theorem AC270_02b : Good localData 407580343003243356292 IC270_02b SC270_02b :=
+  Net.plus AC270_02ba AC270_02bb (by decide +kernel)
+
+def IC270_02 : List ℕ := IC270_02a ++ IC270_02b
+noncomputable def SC270_02 : ℕ := hcSortJoin SC270_02a SC270_02b
+theorem AC270_02 : Good localData 407580343003243356292 IC270_02 SC270_02 :=
+  Net.plus AC270_02a AC270_02b (by decide +kernel)
+
+def MC270_02 : ℕ := hcMask [IC270_02_0, IC270_02_1, IC270_02_2, IC270_02_3, IC270_02_4, IC270_02_5, IC270_02_6, IC270_02_7, IC270_02_8, IC270_02_9, IC270_02_10, IC270_02_11, IC270_02_12, IC270_02_13, IC270_02_14, IC270_02_15, IC270_02_16, IC270_02_17, IC270_02_18, IC270_02_19, IC270_02_20, IC270_02_21]
+theorem FC270_02 : flags IC270_02 = MC270_02 := by decide +kernel
+theorem NC270_02 : IC270_02.length = 287 := by decide +kernel
+
+end Honeycomb.Pencil.Large

@@ -1,0 +1,22 @@
+module
+
+public import HoneycombLean.Pencil.High.Data.Geometry.A256
+public import HoneycombLean.Pencil.High.Data.Shared.Basis
+public import HoneycombLean.Pencil.High.Data.Shared.Masks
+public import HoneycombLean.Pencil.High.Panel
+
+@[expose] public section
+
+namespace Honeycomb.HighSpectrum.Data.Shared
+
+open Honeycomb.Pencil
+
+open Honeycomb.HighSpectrum.Data.Geometry
+
+set_option maxHeartbeats 16000000
+
+def tile2448 : Tile := ⟨basis, x_256_254, y_256_254, err_256,
+  hcPanel "f/+EsI00pgI+EsI00pkIwlhGmdMhH4UwhTOmQi2DdArhVARvUrbYut17VYO7ZC24QxJdhx2uqV37u2rn0PUKO/kQcnuqu0DgAAM9yBqMusxgoKRUauSjM/nsWhw5nX7rol2VTEkdWsYHt8p1lbxSwGGjTv/rvDl03er0AAKmGBOR3fyB1YZ2aKYXUDGHPSd9TT75HZ949TzenK+OCxfDkehWMwCn4IRsaKg9qYAAY0CCaiXhClz95fL6YCEcUYuA4ayM0CC4s4rP04pmNJ1s2a+4FoW5Rf3xXAajkGI0S6KoFikLPi3NjQkHr6EnHCQmRZ6E3Ivv+dXc8FRtv4ubYG3WvKhFyfauQ/ran2l8NvrYbZhgUF21rUZ3ZL7T2iwiFXSFtMyjo+xlJj4a8Ev2TBITh0Q2cRD99zXIn2t0Ok0dkh73lYOMJ/vDQhBn4lHtuXZkyS6xvundNTPrBXWUwTlmoKrYJousXJpaTuA7yfPysJy6wa8dlAPDZWo4+ISuPEWhCFwKctxc6gNMm8y+LdoJkyDw2oyfeILw2ZObJMCDUBfg0bA5Eh2jMaTMMCb4w6JKPWQSRIRmEqThgPTuLQHTSxIDbJdkBoO9F9mqaUyKvrgA6APMXE/EOl0BmMKLRVQn88GWxYzsxAkIXmtcrpTs4/BiFIUwLt3sHr5BeawGD5AX18DlGXBQhUOBQjw9ZQvdo5Q5AchuIo6jsUeuVYaQyOUUHjKnHxo7XMdxu9OdsgTqcNl7RSxjQpsylErhZ6xuVeh+FC01acypPAdHu+2nj7HuNaNOttZQfitYREQtXGM8TRnkZg6o9fJ1perVozM0AAAAArCEhHVxbnjxcPAPj4IuIhoF+aQjCY4ed9L7oRQZgAAAShBBcC7OLc8aMhoB8e/FxELAPzSEYTHDzPmfXB+C0AAACU8ILLn"⟩
+def certified2448 : Receipt tile2448 := .plain (by decide +kernel)
+
+end Honeycomb.HighSpectrum.Data.Shared
