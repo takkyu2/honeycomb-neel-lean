@@ -11,7 +11,7 @@ theorems in the two specifications and 7 additional results. The
 [axiom report](docs/public-axioms.txt) lists only `propext`,
 `Classical.choice` and `Quot.sound` for each of the 23 results.
 
-[Definitions and bounds](#model-and-observables) · [Optical response](#optical-response) · [Theorem index](#theorem-index) · [Verification](#verification) · [Proof map](docs/ProofMap.md)
+[Preprint (hexagon:2612.03256v1)](https://hexagonmath.org/2612.03256v1) · [Zenodo (10.5281/zenodo.25307449)](https://doi.org/10.5281/zenodo.25307449) · [Definitions and bounds](#model-and-observables) · [Optical response](#optical-response) · [Theorem index](#theorem-index) · [Verification](#verification) · [Proof map](docs/ProofMap.md)
 
 ## Model and observables
 
@@ -261,6 +261,7 @@ Under the author's research direction and specification review, Codex
 (GPT-6.3 Astra) was used to develop the Lean proofs, integer witness
 converters and verification scripts, and to run the build and kernel checks.
 
-See [CITATION.cff](CITATION.cff) for authorship and citation metadata,
-[Zenodo (10.5281/zenodo.25307449)](https://doi.org/10.5281/zenodo.25307449)
+See [HexagonMath (hexagon:2612.03256v1)](https://hexagonmath.org/2612.03256v1)
+for the companion preprint, [CITATION.cff](CITATION.cff) for authorship and
+citation metadata, [Zenodo (10.5281/zenodo.25307449)](https://doi.org/10.5281/zenodo.25307449)
 for the archival snapshot, and [LICENSE](LICENSE) for the Apache License 2.0.

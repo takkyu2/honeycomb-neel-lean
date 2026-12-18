@@ -20,3 +20,17 @@ keywords:
   - XXZ model
   - Neel order
   - optical Drude weight
+references:
+  - type: unpublished
+    title: "Ground-State Néel Order and Ballistic Spin Transport in the Spin-1/2 Honeycomb Heisenberg and XXZ Antiferromagnets"
+    authors:
+      - family-names: Misaki
+        given-names: Kou
+        affiliation: "Sakana AI"
+        orcid: "https://orcid.org/0009-0002-7439-7066"
+    year: 2026
+    url: "https://hexagonmath.org/2612.03256v1"
+    identifiers:
+      - type: url
+        value: "https://hexagonmath.org/2612.03256v1"
+        description: "Companion HexagonMath preprint (hexagon:2612.03256v1)"

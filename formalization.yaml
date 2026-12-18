@@ -20,7 +20,7 @@ sources:
   - title: "Ground-State Néel Order and Ballistic Spin Transport in the Spin-1/2 Honeycomb Heisenberg and XXZ Antiferromagnets"
     authors: ["Kou Misaki"]
     type: "preprint"
-    location: "Companion HexagonMath preprint (Proposition 1 and Theorems 1–3)"
+    location: "https://hexagonmath.org/2612.03256v1 (hexagon:2612.03256v1; Proposition 1 and Theorems 1–3)"
     relationship: "formalizes"
     note: >-
       The optical result concerns the ordered limits of the
